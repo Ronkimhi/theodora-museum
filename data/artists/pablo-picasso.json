@@ -1,0 +1,198 @@
+{
+ "slug": "pablo-picasso",
+ "name": "Pablo Picasso",
+ "qid": "Q5593",
+ "born": 1881,
+ "died": 1973,
+ "periods": [
+  "cubism"
+ ],
+ "oneLiner": "Spanish painter and sculptor (1881–1973)",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Pablo_picasso_1.jpg/330px-Pablo_picasso_1.jpg"
+ },
+ "bio": {
+  "extract": "Pablo Ruiz Picasso was a Spanish painter and sculptor who spent most of his adult life in France. One of the most influential artists of the 20th century, he is known for co-founding the Cubist movement, the invention of constructed sculpture, the co-invention of collage, and for the wide variety of styles that he helped develop and explore. Among his most famous works are the proto-Cubist Les Demoiselles d'Avignon (1907) and the anti-war painting Guernica (1937), a dramatic portrayal of the bombing of Guernica by German and Italian air forces during the Spanish Civil War. His career spanned more than 76 years, from his late teens to his death in 1973.",
+  "source": "https://en.wikipedia.org/wiki/Pablo_Picasso"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Pablo_Picasso",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": "Q4429116",
+   "title": "The Magpie",
+   "year": 1868,
+   "image": {
+    "file": "File:Claude Monet - The Magpie - Google Art Project.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/960px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg/1920px-Claude_Monet_-_The_Magpie_-_Google_Art_Project.jpg",
+    "pxW": 4289,
+    "pxH": 2909
+   },
+   "cm": {
+    "w": 130,
+    "h": 89
+   },
+   "collection": "Musée d'Orsay",
+   "story": {
+    "extract": "The Magpie is an oil-on-canvas landscape painting by the French Impressionist Claude Monet, created during the winter of 1868–1869 near the commune of Étretat in Normandy. Monet's patron, Louis Joachim Gaudibert, helped arrange a house in Étretat for Monet's girlfriend Camille Doncieux and their newborn son, allowing Monet to paint in relative comfort, surrounded by his family.",
+    "source": "https://en.wikipedia.org/wiki/The_Magpie_%28Monet%29"
+   },
+   "facts": [
+    {
+     "text": "Thor Carlander collection, Paris (1918) Durand-Ruel collection, Paris (1941) Guerlain collection, Paris (1946) Louvre, Paris (1984) Musée d'Orsay, Paris (1984)",
+     "section": "Provenance",
+     "source": "https://en.wikipedia.org/wiki/The_Magpie_%28Monet%29#Provenance"
+    },
+    {
+     "text": "In the late 1850s, French landscape painter Eugène Boudin (1824–1898) introduced Monet (1840–1926) to the art of painting en plein air—\"in the open air\", using natural light. The invention of the collapsible metal paint tube (1841) and portable easel brought painting, formerly confined to studios, into the outdoors.",
+     "section": "Background",
+     "source": "https://en.wikipedia.org/wiki/The_Magpie_%28Monet%29#Background"
+    },
+    {
+     "text": "In 1867, Monet's girlfriend, Camille Doncieux (1847–1879), gave birth to their son Jean in Paris. Lacking money, Monet returned to his father's house in Sainte-Adresse and lived with his aunt, leaving Doncieux and their child in Paris.",
+     "section": "First Étretat campaign",
+     "source": "https://en.wikipedia.org/wiki/The_Magpie_%28Monet%29#First_%C3%89tretat_campaign"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Claude Monet"
+   }
+  },
+  {
+   "qid": "Q5792254",
+   "title": "Mountains of Málaga",
+   "year": 1896,
+   "image": {
+    "file": "File:Montes de Málaga.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Montes_de_M%C3%A1laga.jpg/960px-Montes_de_M%C3%A1laga.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Montes_de_M%C3%A1laga.jpg",
+    "pxW": 1024,
+    "pxH": 768
+   },
+   "cm": {
+    "w": 82,
+    "h": 60
+   },
+   "collection": "Museu Picasso",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY 2.0",
+    "credit": "Por los caminos de Málaga"
+   }
+  },
+  {
+   "qid": "Q60935829",
+   "title": "Buste de femme",
+   "year": 1926,
+   "image": {
+    "file": "File:Strasbourg Musée d'art moderne et contemporain février 2014-22.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014-22.jpg/960px-Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014-22.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014-22.jpg/1920px-Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014-22.jpg",
+    "pxW": 5460,
+    "pxH": 3640
+   },
+   "cm": {
+    "w": 65,
+    "h": 81
+   },
+   "collection": "Strasbourg Museum of Modern and Contemporary Art",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Photo Claude TRUONG-NGOC"
+   }
+  },
+  {
+   "qid": "Q175036",
+   "title": "Guernica",
+   "year": 1937,
+   "image": {
+    "file": "File:Mural del \"Guernica\" de Picasso.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Mural_del_%22Guernica%22_de_Picasso.jpg/960px-Mural_del_%22Guernica%22_de_Picasso.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Mural_del_%22Guernica%22_de_Picasso.jpg/1920px-Mural_del_%22Guernica%22_de_Picasso.jpg",
+    "pxW": 4520,
+    "pxH": 2060
+   },
+   "cm": {
+    "w": 776,
+    "h": 349
+   },
+   "collection": "Museo Nacional Centro de Arte Reina Sofía",
+   "story": {
+    "extract": "Guernica is a large 1937 oil painting by Spanish artist Pablo Picasso. It is one of his best-known works, regarded by many art critics as the most moving and powerful anti-war painting in history. It is exhibited in the Museo Reina Sofía in Madrid.",
+    "source": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29"
+   },
+   "facts": [
+    {
+     "text": "In January 1937, while Pablo Picasso was living in Paris on Rue des Grands Augustins, he was commissioned by the Spanish Republican government to create a large artwork for the Spanish pavilion at the Exposition Internationale des Arts et Techniques dans la Vie Moderne, a 1937 Paris International Exposition.",
+     "section": "Commission",
+     "source": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29#Commission"
+    },
+    {
+     "text": "On 26 April 1937, during the Spanish Civil War, the town of Guernica was razed to the ground by German aircraft belonging to the Condor Legion, sent by Adolf Hitler to support General Francisco Franco's troops. Bombs rained down on Guernica for hours in an \"experiment\" for the blitzkrieg tactics and bombing of civilians seen in later wars.",
+     "section": "Bombing of 26 April 1937",
+     "source": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29#Bombing_of_26_April_1937"
+    },
+    {
+     "text": "The Times journalist George Steer propelled this event onto the international scene, and brought it to Pablo Picasso's attention, in an eyewitness account published on 28 April in both The Times and The New York Times. On the 29th it appeared in L'Humanité.",
+     "section": "Aftermath",
+     "source": "https://en.wikipedia.org/wiki/Guernica_%28Picasso%29#Aftermath"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Jules Verne Times Two"
+   }
+  },
+  {
+   "qid": "Q3713986",
+   "title": "Women of Algiers, O version",
+   "year": 1955,
+   "image": {
+    "file": "File:Women of Algiers in Lagunillas.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Women_of_Algiers_in_Lagunillas.jpg/960px-Women_of_Algiers_in_Lagunillas.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Women_of_Algiers_in_Lagunillas.jpg/1920px-Women_of_Algiers_in_Lagunillas.jpg",
+    "pxW": 4000,
+    "pxH": 3000
+   },
+   "cm": {
+    "w": 146,
+    "h": 114
+   },
+   "collection": "http://www.wikidata.org/.well-known/genid/f060d311fed276266bd25f08333e2bca",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Daniel Capilla"
+   }
+  },
+  {
+   "qid": "Q112679010",
+   "title": "Personnage cueillant des fleurs",
+   "year": 1958,
+   "image": {
+    "file": "File:Strasbourg Musée d'art moderne et contemporain février 2014 07.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014_07.jpg/960px-Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014_07.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014_07.jpg/1920px-Strasbourg_Mus%C3%A9e_d%27art_moderne_et_contemporain_f%C3%A9vrier_2014_07.jpg",
+    "pxW": 5760,
+    "pxH": 3840
+   },
+   "cm": {
+    "w": 202,
+    "h": 200
+   },
+   "collection": "Strasbourg Museum of Modern and Contemporary Art",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Photo Claude TRUONG-NGOC"
+   }
+  }
+ ]
+}

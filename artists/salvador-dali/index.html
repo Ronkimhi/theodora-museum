@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salvador Dalí · The Museum · THEODORA</title>
+<meta name="description" content="Salvador Dalí (1904 to 1989) was a Spanish artist.">
+<link rel="canonical" href="https://museum.stavtheodor.com/artists/salvador-dali/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta property="og:title" content="Salvador Dalí · The Museum · THEODORA">
+<meta property="og:description" content="Salvador Dalí (1904 to 1989) was a Spanish artist.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://museum.stavtheodor.com/artists/salvador-dali/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Madrid_%2849191190833%29.jpg/1920px-Madrid_%2849191190833%29.jpg">
+<meta property="og:site_name" content="THEODORA">
+<link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="stylesheet" href="/css/cormorant-garamond.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('museumTheme') || 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<script>
+function workSized(e) {
+  var t = e.target;
+  if (t.tagName === 'IMG' && t.parentNode && t.parentNode.className === 'work') {
+    t.removeAttribute('width'); t.removeAttribute('height');
+  }
+}
+document.addEventListener('load', workSized, true);
+document.addEventListener('error', workSized, true);
+</script>
+<link rel="stylesheet" href="/css/museum-core.css">
+<style>
+  body { max-width: 760px; margin: 0 auto; padding: 92px 24px 80px; }
+  .crumb { font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; }
+  .crumb a { text-decoration: none; color: var(--ink-soft); }
+  .crumb a:hover { color: var(--bronze); }
+  h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 500; letter-spacing: 0.08em;
+       text-transform: uppercase; margin-top: 18px; line-height: 1.15; }
+  .lede { font-style: italic; color: var(--ink-soft); margin-top: 6px; font-size: 18px; }
+  .portrait { width: 132px; height: 156px; object-fit: cover; border: 1px solid var(--hairline);
+              filter: grayscale(55%) sepia(6%); float: right; margin: 8px 0 14px 22px; }
+  .bio { margin-top: 26px; font-size: 17.5px; line-height: 1.65; color: var(--ink-soft); }
+  .ctas { margin: 28px 0 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .cta { display: inline-block; padding: 12px 24px; border: 1px solid var(--bronze);
+         color: var(--bronze); text-decoration: none; font-size: 13.5px;
+         letter-spacing: 0.18em; text-transform: uppercase; }
+  .cta:hover { background: var(--bronze); color: var(--ivory); }
+  button.cta { background: none; font: inherit; font-size: 13.5px; line-height: inherit; cursor: pointer; }
+  .credit { margin: 0 0 10px; font-size: 13px; letter-spacing: 0.08em; }
+  .credit a { color: var(--ink-soft); }
+  .copyright-note { margin-top: 24px; font-style: italic; color: var(--ink-soft); }
+  .work { margin-top: 54px; border-top: 1px solid var(--hairline); padding-top: 34px; }
+  /* width and height are the served file's own (they reserve the space before it loads); content-box with
+     100% less the 2px border keeps every work exactly the size it had without them */
+  .work img { max-width: calc(100% - 2px); height: auto; box-sizing: content-box;
+              border: 1px solid var(--hairline); background: rgba(var(--paper), 1); }
+  .work h2 { font-size: 25px; font-weight: 500; font-style: italic; margin-top: 16px; }
+  .meta { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .work p { margin-top: 12px; font-size: 16.5px; line-height: 1.62; color: var(--ink-soft); }
+  .fact { margin-top: 10px; }
+  .fact a { font-size: 13px; font-style: italic; white-space: nowrap; }
+  .work-attr { font-size: 12px !important; opacity: 0.7; }
+  .work-attr a { color: inherit; }
+  .attr { margin-top: 60px; font-size: 12.5px; color: var(--ink-soft); opacity: 0.8; }
+  .attr a { color: inherit; }
+  /* directory */
+  .period { margin-top: 46px; border-top: 1px solid var(--hairline); padding-top: 26px; }
+  .period h2 { font-size: 20px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+  .period .years { color: var(--bronze); font-size: 14px; letter-spacing: 0.12em; }
+  .period p { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+  .period ul { margin: 14px 0 0 0; padding: 0; list-style: none; }
+  .period li { padding: 7px 0; border-bottom: 1px dotted var(--hairline); font-size: 17px; }
+  .period li a { text-decoration: none; color: var(--ink); }
+  .period li a:hover { color: var(--bronze); }
+  .period li .sub { color: var(--ink-soft); font-size: 14px; font-style: italic; }
+  .crumb .call { float: right; letter-spacing: 0.08em; }
+  .nap-foot { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+  .nap { font-style: normal; font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); }
+  .nap a { color: inherit; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4300MN0Q97"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.webdriver) {
+    gtag('js', new Date());
+    gtag('config', 'G-4300MN0Q97');
+  }
+</script>
+<!-- Microsoft Clarity -->
+<script>
+  if (!navigator.webdriver) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zgafbftl66");
+  }
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://stavtheodor.com/#org", "name": "THEODORA Art Advisory by Stav Theodor", "alternateName": ["THEODORA", "THEODORA Art Advisory", "THEODORA by Stav Theodor"], "description": "Fine art advisory and curation led by Stav Theodor in Tenafly, New Jersey: art concept, sourcing, commissions, framing and installation for homes, interior designers, offices, practices, restaurants and hotels across Tenafly, Bergen County, New Jersey, New York City and California, and online with clients anywhere.", "disambiguatingDescription": "THEODORA Art Advisory by Stav Theodor is based in Tenafly, New Jersey, and is not affiliated with Theadora Art Advisory (Los Angeles) or TSG Art Advisory.", "url": "https://stavtheodor.com/", "logo": {"@type": "ImageObject", "url": "https://stavtheodor.com/images/theodora-logo.png"}, "image": ["https://stavtheodor.com/og-home.jpg", "https://stavtheodor.com/images/stav-portrait.jpg"], "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "founder": {"@id": "https://stavtheodor.com/#stav"}, "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "postalCode": "07670", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Tenafly, New Jersey"}, {"@type": "AdministrativeArea", "name": "Bergen County, New Jersey"}, {"@type": "State", "name": "New Jersey"}, {"@type": "City", "name": "New York City"}, {"@type": "State", "name": "California"}], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "availableLanguage": ["English", "Hebrew"], "areaServed": "US"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art advisory", "Art consulting", "Art curation for private homes", "Art curation for interior designers", "Corporate and office art", "Hospitality art", "Art commissions", "Framing and installation", "Contemporary art", "Israeli art"], "hasMap": "https://www.google.com/maps?cid=607964109580327893", "sameAs": ["https://www.google.com/maps?cid=607964109580327893", "https://www.instagram.com/theodorafineart/", "https://www.facebook.com/profile.php?id=61594952339047", "https://www.youtube.com/@theodorafineart", "https://www.linkedin.com/company/theodora/", "https://www.yelp.com/biz/the-odora-tenafly", "https://www.behance.net/stavtheodor", "https://www.trustpilot.com/review/stavtheodor.com", "https://www.merchantcircle.com/theodora-tenafly-nj", "https://www.alignable.com/tenafly-nj/theodora", "https://www.houzz.com/pro/stav-theodor3/theodora", "https://www.pinterest.com/theodorafineart/", "https://www.manta.com/c/m1hjj31/theodora", "https://nextdoor.com/page/theodora-tenafly-nj/", "https://www.tupalo.co/tenafly-new-jersey/theodora", "https://www.codaworx.com/profile/theodora", "https://artradar.substack.com/"]}, {"@type": "Person", "@id": "https://stavtheodor.com/#stav", "name": "Stav Theodor", "alternateName": ["Stav Theodor-Kimhi", "Stav Theodor Kimhi"], "jobTitle": "Art Curator, Art Advisor and Art Consultant", "description": "Art curator and advisor with more than 15 years of experience across museums, galleries and international hospitality. Founder of THEODORA Art Advisory by Stav Theodor in Tenafly, New Jersey.", "url": "https://stavtheodor.com/", "image": "https://stavtheodor.com/images/stav-portrait.jpg", "email": "stav@stavtheodor.com", "telephone": "+1-201-351-8367", "worksFor": {"@id": "https://stavtheodor.com/#org"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art curation", "Art advisory", "Contemporary art", "Israeli art", "Hospitality art", "Private art collections"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev", "url": "https://www.bgu.ac.il/"}, {"@type": "CollegeOrUniversity", "name": "Tel Aviv University", "url": "https://www.tau.ac.il/"}], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.A. in Art History", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Diploma in Curatorial and Museum Studies", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}}], "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/stavtheodor/", "https://www.instagram.com/theodorafineart/", "https://substack.com/@stavtheodor", "https://www.artconnect.com/stav-theodor-1o1nKO32412m9IX7qUiHS"]}, {"@type": "WebSite", "@id": "https://stavtheodor.com/#site", "name": "THEODORA", "alternateName": ["THEODORA Art Advisory by Stav Theodor", "stavtheodor.com"], "url": "https://stavtheodor.com/", "description": "Art advisory and curation by Stav Theodor in Tenafly, New Jersey, with Art Radar, weekly exhibition picks for New York, New Jersey and Tel Aviv.", "publisher": {"@id": "https://stavtheodor.com/#org"}, "inLanguage": ["en", "he"]}, {"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Salvador Dalí", "description": "Spanish artist", "birthDate": "1904", "deathDate": "1989", "sameAs": "https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/330px-Salvador_Dal%C3%AD_1939.jpg"}, "hasPart": [{"@type": "VisualArtwork", "name": "Portrait of Luis Buñuel", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Madrid_%2849191190833%29.jpg/1920px-Madrid_%2849191190833%29.jpg", "dateCreated": "1924"}, {"@type": "VisualArtwork", "name": "The Great Masturbator", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/El_gran_masturbador.jpg/1920px-El_gran_masturbador.jpg", "dateCreated": "1929", "description": "The Great Masturbator (1929) is a painting by Salvador Dalí, painted during the surrealist movement. It is currently displayed at the Museo Nacional Centro de Arte Reina Sofía, Madrid."}, {"@type": "VisualArtwork", "name": "The Spectre of Sex-Appeal", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Salvador_Dali_-_Le_spectre_du_sex-appeal.jpg", "dateCreated": "1934"}, {"@type": "VisualArtwork", "name": "Lobster Telephone", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lobster_Telephone_Photo.jpg", "dateCreated": "1936", "description": "Lobster Telephone is a Surrealist object, created by Salvador Dalí in 1936 for the English poet Edward James (1907 to 1984), a leading collector of surrealist art. In his 1942 book The Secret Life of Salvador Dalí, Dalí wrote teasingly of his demand to know why, when he asked for a grilled lobster in a"}, {"@type": "VisualArtwork", "name": "Mae West Lips Sofa", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Salvador_dal%C3%AC%2C_divano_labbra_di_mae_west%2C_1938.jpg/1920px-Salvador_dal%C3%AC%2C_divano_labbra_di_mae_west%2C_1938.jpg", "dateCreated": "1938", "description": "The Mae West Lips Sofa is a surrealist sculpture in the form of a sofa by Salvador Dalí. The light red, 110 cm × 183 cm × 81.5 cm sized seating furniture made of polyurethane foam coated with a red polidur coating was shaped after the lips of actress Mae West, whom Dalí apparently found fascinating."}, {"@type": "VisualArtwork", "name": "The Face of War", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dal%C3%AD_en_el_palacio_de_BA_02.jpg/1920px-Dal%C3%AD_en_el_palacio_de_BA_02.jpg", "dateCreated": "1940", "description": "The Face of War is an oil painting by the Spanish surrealist Salvador Dalí, from 1940. It was painted during a brief period when the artist lived in California. The painting is owned by the Museum Boijmans Van Beuningen, in Rotterdam"}, {"@type": "VisualArtwork", "name": "Saint-Georges et le Dragon de Salvador Dalí", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pommard2.jpg/1920px-Pommard2.jpg", "dateCreated": "1984"}, {"@type": "VisualArtwork", "name": "Dolmen de Dalí", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Plaza_de_Dal%C3%AD.jpg", "dateCreated": "1986"}, {"@type": "VisualArtwork", "name": "Hombre sobre delfín", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Estacion_de_Oviedo._Acceso_superior.jpg/1920px-Estacion_de_Oviedo._Acceso_superior.jpg"}, {"@type": "VisualArtwork", "name": "Sundial by Salvador Dalí, Paris", "creator": {"@type": "Person", "name": "Salvador Dalí"}, "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Dali_Sundial_in_Paris.jpg"}], "isPartOf": {"@type": "CollectionPage", "name": "The Museum", "url": "https://museum.stavtheodor.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}]}</script>
+</head>
+<body>
+<nav class="crumb"><a class="call" href="tel:+12013518367" data-loc="header" aria-label="Call THEODORA at (201) 351-8367">(201) 351-8367</a><a href="https://stavtheodor.com/">THEODORA</a> · <a href="/">The Museum</a> · <a href="/artists/">The Collection</a> · <span>Salvador Dalí</span></nav>
+<img class="portrait" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/330px-Salvador_Dal%C3%AD_1939.jpg" alt="Portrait of Salvador Dalí">
+<h1>Salvador Dalí</h1>
+<p class="lede">Spanish artist, 1904 to 1989</p>
+<div class="bio">Salvador Domingo Felipe Jacinto Dalí i Domènech, Marquess of Dalí de Púbol, known as Salvador Dalí, was a Spanish surrealist artist renowned for his technical skill, precise draftsmanship, and the striking and bizarre images in his work.</div>
+<div class="ctas"><button type="button" class="cta" data-gallery="/gallery/?artist=salvador-dali">Walk the 3D gallery · 10 works →</button><a class="cta" href="/#artist=salvador-dali">See on the timeline</a></div>
+<section class="work">
+<img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Madrid_%2849191190833%29.jpg/960px-Madrid_%2849191190833%29.jpg" width="960" height="640" alt="Portrait of Luis Buñuel">
+<h2>Portrait of Luis Buñuel</h2>
+<div class="meta"><span>1924</span><span>70 × 60 cm</span><span>Museo Nacional Centro de Arte Reina Sofía</span></div>
+
+<p class="work-attr">Jeremy Thompson from Los Angeles, California · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Madrid%20%2849191190833%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/El_gran_masturbador.jpg/960px-El_gran_masturbador.jpg" width="960" height="720" alt="The Great Masturbator">
+<h2>The Great Masturbator</h2>
+<div class="meta"><span>1929</span><span>110 × 150 cm</span><span>Museo Nacional Centro de Arte Reina Sofía</span></div>
+<p>The Great Masturbator (1929) is a painting by Salvador Dalí, painted during the surrealist movement. It is currently displayed at the Museo Nacional Centro de Arte Reina Sofía, Madrid.</p><p class="fact">Dalí kept the painting in his personal collection, and displayed at the Dalí Theatre and Museum in Figueres. He bequeathed it to the national collection of Spain upon his death, when it was removed to the Madrid museum. <a href="https://en.wikipedia.org/wiki/The_Great_Masturbator#History" target="_blank" rel="noopener">History →</a></p><p class="fact">The painting may represent Dalí&#x27;s severely conflicted attitudes towards sexual intercourse. In Dalí&#x27;s youth, his father had left out a book with explicit photos of people suffering advanced untreated venereal diseases to &quot;educate&quot; the boy. <a href="https://en.wikipedia.org/wiki/The_Great_Masturbator#Interpretation" target="_blank" rel="noopener">Interpretation →</a></p><p class="fact">In the centre of the painting there is a distorted human face in profile looking downwards, based on the shape of a natural rock formation at Cap de Creus along the sea-shore of Catalonia. A similar profile is seen in Dalí&#x27;s more famous painting from two years later, The Persistence of Memory. <a href="https://en.wikipedia.org/wiki/The_Great_Masturbator#Description" target="_blank" rel="noopener">Description →</a></p>
+<p class="work-attr">Wolf Gang · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:El%20gran%20masturbador.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Salvador_Dali_-_Le_spectre_du_sex-appeal.jpg/960px-Salvador_Dali_-_Le_spectre_du_sex-appeal.jpg" width="960" height="1219" alt="The Spectre of Sex-Appeal">
+<h2>The Spectre of Sex-Appeal</h2>
+<div class="meta"><span>1934</span><span>18 × 14 cm</span><span>Gala-Salvador Dalí Foundation</span></div>
+
+<p class="work-attr">Salvador Dali · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Salvador%20Dali%20-%20Le%20spectre%20du%20sex-appeal.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Lobster_Telephone_Photo.jpg/960px-Lobster_Telephone_Photo.jpg" width="960" height="697" alt="Lobster Telephone">
+<h2>Lobster Telephone</h2>
+<div class="meta"><span>1936</span><span>Minneapolis Institute of Art</span></div>
+<p>Lobster Telephone is a Surrealist object, created by Salvador Dalí in 1936 for the English poet Edward James (1907 to 1984), a leading collector of surrealist art. In his 1942 book The Secret Life of Salvador Dalí, Dalí wrote teasingly of his demand to know why, when he asked for a grilled lobster in a restaurant, he was never presented with a boiled telephone.</p><p class="fact">The work is a composite of an ordinary working telephone and a lobster made of plaster. It is approximately 15 × 30 × 17 cm (6 × 12 × 6.6 inches) in size. <a href="https://en.wikipedia.org/wiki/Lobster_Telephone#Description" target="_blank" rel="noopener">Description →</a></p><p class="fact">Dalí produced four examples of the color version of his lobster telephone, currently displayed as part of the four following collections: Museum für Kommunikation Frankfurt, Germany National Gallery of Australia Tate Modern, London West Dean College, UK <a href="https://en.wikipedia.org/wiki/Lobster_Telephone#Present_locations" target="_blank" rel="noopener">Present locations →</a></p><p class="fact">Dalí also produced an off-white version of his telephone. The six examples are displayed as following: Salvador Dalí Museum in St. <a href="https://en.wikipedia.org/wiki/Lobster_Telephone#Off-white_versions" target="_blank" rel="noopener">Off-white versions →</a></p>
+<p class="work-attr">Nacaru · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Lobster%20Telephone%20Photo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Salvador_dal%C3%AC%2C_divano_labbra_di_mae_west%2C_1938.jpg/960px-Salvador_dal%C3%AC%2C_divano_labbra_di_mae_west%2C_1938.jpg" width="960" height="614" alt="Mae West Lips Sofa">
+<h2>Mae West Lips Sofa</h2>
+<div class="meta"><span>1938</span><span>Museum Boijmans Van Beuningen</span></div>
+<p>The Mae West Lips Sofa is a surrealist sculpture in the form of a sofa by Salvador Dalí. The light red, 110 cm × 183 cm × 81.5 cm sized seating furniture made of polyurethane foam coated with a red polidur coating was shaped after the lips of actress Mae West, whom Dalí apparently found fascinating. Dalí never intended for the sofa to serve a functional use.</p>
+<p class="work-attr">Sailko · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvador%20dal%C3%AC%2C%20divano%20labbra%20di%20mae%20west%2C%201938.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Dal%C3%AD_en_el_palacio_de_BA_02.jpg/960px-Dal%C3%AD_en_el_palacio_de_BA_02.jpg" width="960" height="1280" alt="The Face of War">
+<h2>The Face of War</h2>
+<div class="meta"><span>1940</span><span>64 × 79 cm</span><span>Museum Boijmans Van Beuningen</span></div>
+<p>The Face of War is an oil painting by the Spanish surrealist Salvador Dalí, from 1940. It was painted during a brief period when the artist lived in California. The painting is owned by the Museum Boijmans Van Beuningen, in Rotterdam</p><p class="fact">The trauma and the view of war had often served as inspiration for Dalí&#x27;s work. He sometimes believed his artistic vision to be premonitions of war. <a href="https://en.wikipedia.org/wiki/The_Face_of_War#History_and_description" target="_blank" rel="noopener">History and description →</a></p>
+<p class="work-attr">Ferfive · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Dal%C3%AD%20en%20el%20palacio%20de%20BA%2002.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pommard2.jpg/960px-Pommard2.jpg" width="960" height="660" alt="Saint-Georges et le Dragon de Salvador Dalí">
+<h2>Saint-Georges et le Dragon de Salvador Dalí</h2>
+<div class="meta"><span>1984</span><span>Château de Pommard</span></div>
+
+<p class="work-attr">Jebulon · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Pommard2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Plaza_de_Dal%C3%AD.jpg/960px-Plaza_de_Dal%C3%AD.jpg" width="960" height="1440" alt="Dolmen de Dalí">
+<h2>Dolmen de Dalí</h2>
+<div class="meta"><span>1986</span></div>
+
+<p class="work-attr">Felipe Gabaldón · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Plaza%20de%20Dal%C3%AD.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Estacion_de_Oviedo._Acceso_superior.jpg/960px-Estacion_de_Oviedo._Acceso_superior.jpg" width="960" height="720" alt="Hombre sobre delfín">
+<h2>Hombre sobre delfín</h2>
+<div class="meta"></div>
+
+<p class="work-attr">AdelosRM · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Estacion%20de%20Oviedo.%20Acceso%20superior.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dali_Sundial_in_Paris.jpg/960px-Dali_Sundial_in_Paris.jpg" width="960" height="715" alt="Sundial by Salvador Dalí, Paris">
+<h2>Sundial by Salvador Dalí, Paris</h2>
+<div class="meta"></div>
+
+<p class="work-attr">Ken Eckert · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Dali%20Sundial%20in%20Paris.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section>
+<p class="attr">Text: <a href="https://en.wikipedia.org/wiki/Salvador_Dal%C3%AD"
+target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0) ·
+Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>,
+public domain or Creative Commons (attribution with each work) ·
+Part of <a href="/">The Museum</a> at THEODORA</p>
+<footer class="nap-foot"><p class="credit"><a href="https://stavtheodor.com/">Created by THEODORA Art Advisory</a></p><address class="nap">THEODORA · Stav Theodor, art advisor and consultant<br>Tenafly, New Jersey 07670 · Serving Tenafly, Bergen County, New Jersey and New York City, with projects in Tel Aviv, and online with clients anywhere<br><a href="tel:+12013518367" data-loc="footer">(201) 351-8367</a> · <a href="mailto:stav@stavtheodor.com" data-loc="footer">stav@stavtheodor.com</a> · <a href="https://stavtheodor.com/privacy/">Privacy</a></address></footer>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_phone', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_email', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-gallery]') : null;
+  if (b) { location.href = b.getAttribute('data-gallery'); }
+});
+</script>
+</body>
+</html>

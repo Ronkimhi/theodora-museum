@@ -1,0 +1,256 @@
+{
+ "slug": "lascaux",
+ "name": "Lascaux",
+ "qid": "Q172125",
+ "born": -15000,
+ "died": null,
+ "periods": [
+  "prehistoric-art"
+ ],
+ "oneLiner": "cave in southwestern France famous for its Paleolithic cave paintings",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Lascaux_painting.jpg/330px-Lascaux_painting.jpg"
+ },
+ "bio": {
+  "extract": "Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave. The paintings represent primarily large animals, typical local contemporary fauna that correspond with the fossil record of the Upper Paleolithic in the area. They are the combined effort of many generations.",
+  "source": "https://en.wikipedia.org/wiki/Lascaux"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Lascaux",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": null,
+   "title": "Lascaux, Megaloceros",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux, Megaloceros.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Lascaux%2C_Megaloceros.jpg/960px-Lascaux%2C_Megaloceros.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Lascaux%2C_Megaloceros.jpg",
+    "pxW": 1775,
+    "pxH": 1744
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Irish elk (Megaloceros giganteus) with line of dots. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "HTO"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Lascaux-IV 01",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux-IV 01.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Lascaux-IV_01.jpg/960px-Lascaux-IV_01.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Lascaux-IV_01.jpg/1920px-Lascaux-IV_01.jpg",
+    "pxW": 4288,
+    "pxH": 2848
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Part of Lascaux IV. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Traumrune"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Lascaux2",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux2.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lascaux2.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/0/07/Lascaux2.jpg",
+    "pxW": 598,
+    "pxH": 450
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Cave painting of a dun horse (Equus ferus) at Lascaux. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": ""
+   }
+  },
+  {
+   "qid": null,
+   "title": "Lascaux II",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux II.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lascaux_II.jpg/960px-Lascaux_II.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lascaux_II.jpg/1920px-Lascaux_II.jpg",
+    "pxW": 2748,
+    "pxH": 1827
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Reproduction of Lascaux artwork in Lascaux II. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "CC BY 2.0",
+    "credit": "Jack Versloot"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Lascaux entrance",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux entrance.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Lascaux_entrance.jpg/960px-Lascaux_entrance.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Lascaux_entrance.jpg",
+    "pxW": 1552,
+    "pxH": 2592
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Modern entrance to the Lascaux cave. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Ethan Doyle White"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Lascaux painting",
+   "year": null,
+   "image": {
+    "file": "File:Lascaux painting.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg",
+    "pxW": 720,
+    "pxH": 472
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Aurochs, horses and deer painted on a cave. Lascaux is a network of caves near the village of Montignac, in the department of Dordogne in southwestern France. Over 600 parietal wall paintings cover the interior walls and ceilings of the cave.",
+    "source": "https://en.wikipedia.org/wiki/Lascaux"
+   },
+   "facts": [
+    {
+     "text": "The interpretation of Palaeolithic Art is problematic, as it can be influenced by our own prejudices and beliefs. Some anthropologists and art historians theorize the paintings could be an account of past hunting success, or could represent a mystical ritual in order to improve future hunting endeavors.",
+     "section": "Interpretation",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Interpretation"
+    },
+    {
+     "text": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the cave).",
+     "section": "History since rediscovery",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#History_since_rediscovery"
+    },
+    {
+     "text": "Conservation problems, such as protecting crystal growth and conserving the paintings in the original cave, have made the creation of replicas open to the public more important.",
+     "section": "Replicas",
+     "source": "https://en.wikipedia.org/wiki/Lascaux#Replicas"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "EU"
+   }
+  }
+ ]
+}

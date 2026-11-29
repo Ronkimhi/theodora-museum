@@ -1,0 +1,183 @@
+{
+ "slug": "andy-warhol",
+ "name": "Andy Warhol",
+ "qid": "Q5603",
+ "born": 1928,
+ "died": 1987,
+ "periods": [
+  "pop-art"
+ ],
+ "oneLiner": "American artist, film director, and producer (1928–1987)",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg/330px-Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg"
+ },
+ "bio": {
+  "extract": "Andy Warhol was an American artist and filmmaker. Widely regarded as the most important artist of the second half of the 20th century, Warhol's practice spanned various media, including painting, filmmaking, photography, publishing, and performance art. A leading figure in the Pop art movement, his work explores the relationship between advertising, consumerism, mass media, and celebrity culture. His embrace of mechanical reproduction challenged traditional boundaries between high and low culture.",
+  "source": "https://en.wikipedia.org/wiki/Andy_Warhol"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Andy_Warhol",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": "Q2697937",
+   "title": "Campbell's Soup Cans",
+   "year": 1962,
+   "image": {
+    "file": "File:Campbell's Soup Cans by Andy Warhol.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg/960px-Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg/1920px-Campbell%27s_Soup_Cans_by_Andy_Warhol.jpg",
+    "pxW": 2604,
+    "pxH": 1514
+   },
+   "cm": {
+    "w": 414,
+    "h": 246
+   },
+   "collection": "Museum of Modern Art",
+   "story": {
+    "extract": "Campbell's Soup Cans is a series of 32 paintings produced by American artist Andy Warhol between 1961 and 1962. Each painting depicts a different variety of Campbell's soup cans in a uniform 20-by-16-inch format. First exhibited in July 1962 at the Ferus Gallery in Los Angeles, the pop art works challenged traditional distinctions between fine art and commercial imagery.",
+    "source": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans"
+   },
+   "facts": [
+    {
+     "text": "In retrospect, the debut of Warhol's Campbell's Soup Can paintings is regarded as a pivotal moment in the rise of Pop art. At the time, however, it generated little fanfare.",
+     "section": "Legacy",
+     "source": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans#Legacy"
+    },
+    {
+     "text": "Warhol moved to New York City in 1949 after studying at the Carnegie Institute of Technology in Pittsburgh, and quickly found success as a commercial illustrator, with his first published drawing appearing in Glamour that same year.",
+     "section": "Background",
+     "source": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans#Background"
+    },
+    {
+     "text": "In late 1961, Warhol began working on Campbell's Soup Cans at his home studio at 1342 Lexington Avenue in New York. The series consisted of 32 hand-painted canvases, each depicting a different variety of Campbell's soup.",
+     "section": "Production",
+     "source": "https://en.wikipedia.org/wiki/Campbell%27s_Soup_Cans#Production"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Brandon Fick"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Warhol and the Factory",
+   "year": 1969,
+   "image": {
+    "file": "File:Andy Warhol and the Factory 1969.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Andy_Warhol_and_the_Factory_1969.jpg/960px-Andy_Warhol_and_the_Factory_1969.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Andy_Warhol_and_the_Factory_1969.jpg",
+    "pxW": 1172,
+    "pxH": 1035
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "Public domain",
+    "credit": "Claude Picasso"
+   }
+  },
+  {
+   "qid": "Q917210",
+   "title": "Brillo Box",
+   "year": null,
+   "image": {
+    "file": "File:Brillo soap pads.JPG",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Brillo_soap_pads.JPG/960px-Brillo_soap_pads.JPG",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Brillo_soap_pads.JPG/1920px-Brillo_soap_pads.JPG",
+    "pxW": 2560,
+    "pxH": 1920
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Brillo Boxes is a series of sculptures by American artist Andy Warhol. Produced between 1963 and 1969, they consist of life-size replicas of commercial Brillo Pad cartons, rendered in painted wood and silkscreened with authentic product graphics. The works exemplify Warhol's interest in consumer culture, mass production, and the blurring of boundaries between everyday objects and fine art.",
+    "source": "https://en.wikipedia.org/wiki/Brillo_Boxes"
+   },
+   "facts": [
+    {
+     "text": "Warhol's choice to replicate mass-market packaging reflects his engagement with consumer culture and the idea of artistic reproduction. By presenting a familiar commercial object as sculpture, the Brillo Boxes challenge traditional distinctions between ordinary manufactured goods and fine art.",
+     "section": "Production",
+     "source": "https://en.wikipedia.org/wiki/Brillo_Boxes#Production"
+    },
+    {
+     "text": "The Brillo Boxes initially provoked controversy among critics, some of whom questioned whether everyday objects could be considered art, and others who praised its ingenuity.",
+     "section": "Critical reception",
+     "source": "https://en.wikipedia.org/wiki/Brillo_Boxes#Critical_reception"
+    },
+    {
+     "text": "Examples of Warhol's Brillo Boxes are held in major museum collections, including the Museum of Modern Art in New York, the Philadelphia Museum of Art in Philadelphia, and the Princeton University Art Museum in Princeton.",
+     "section": "Collections",
+     "source": "https://en.wikipedia.org/wiki/Brillo_Boxes#Collections"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Users Iain, KF on en.wikipedia"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Shadows, installation view",
+   "year": null,
+   "image": {
+    "file": "File:Andy Warhol Shadows.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Andy_Warhol_Shadows.jpg/960px-Andy_Warhol_Shadows.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Andy_Warhol_Shadows.jpg/1920px-Andy_Warhol_Shadows.jpg",
+    "pxW": 10501,
+    "pxH": 2823
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Tiia Monto"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Warhol exhibition at the Royal Scottish Academy, Edinburgh",
+   "year": null,
+   "image": {
+    "file": "File:RSAWarhol.JPG",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/RSAWarhol.JPG/960px-RSAWarhol.JPG",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/RSAWarhol.JPG/1920px-RSAWarhol.JPG",
+    "pxW": 2592,
+    "pxH": 1944
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "SixSigma"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Andy Warhol at the Jewish Museum, New York",
+   "year": null,
+   "image": {
+    "file": "File:Andy Warhol at the Jewish Museum (LOC).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Andy_Warhol_at_the_Jewish_Museum_%28LOC%29.jpg/960px-Andy_Warhol_at_the_Jewish_Museum_%28LOC%29.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Andy_Warhol_at_the_Jewish_Museum_%28LOC%29.jpg/1920px-Andy_Warhol_at_the_Jewish_Museum_%28LOC%29.jpg",
+    "pxW": 3336,
+    "pxH": 4907
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "Public domain",
+    "credit": "Bernard Gotfryd"
+   }
+  }
+ ]
+}

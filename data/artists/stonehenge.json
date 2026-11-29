@@ -1,0 +1,412 @@
+{
+ "slug": "stonehenge",
+ "name": "Stonehenge",
+ "qid": "Q39671",
+ "born": -3000,
+ "died": -2000,
+ "periods": [
+  "prehistoric-art"
+ ],
+ "oneLiner": "Neolithic henge monument in Amesbury, Wiltshire, England, UK",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/330px-Stonehenge2007_07_30.jpg"
+ },
+ "bio": {
+  "extract": "Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury. It consists of an outer ring of vertical sarsen standing stones, each around 13 feet (4.0 m) high, seven feet (2.1 m) wide, and weighing around 25 tons, topped by connecting horizontal lintel stones which are held in place with mortise and tenon joints—a feature unique among contemporary monuments. Inside is a ring of smaller bluestones. Inside these are free-standing trilithons: two bulkier vertical sarsens joined by a single lintel.",
+  "source": "https://en.wikipedia.org/wiki/Stonehenge"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Stonehenge",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": null,
+   "title": "The oldest known depiction of Stonehenge, from the second quarter of the 14th…",
+   "year": null,
+   "image": {
+    "file": "File:BLEgerton3028Fol30rStonehengeCropped.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/a/a4/BLEgerton3028Fol30rStonehengeCropped.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/a/a4/BLEgerton3028Fol30rStonehengeCropped.jpg",
+    "pxW": 613,
+    "pxH": 645
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "The oldest known depiction of Stonehenge, from the second quarter of the 14th century. A giant helps Merlin build Stonehenge. From a manuscript of the Roman de Brut by Wace in the British Library (Egerton 3028). Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Unknown artistUnknown artist"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge, by John Constable, 1835",
+   "year": null,
+   "image": {
+    "file": "File:Constable - Stonehenge, 1629-1888, 2006AK8142.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg/960px-Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg/1920px-Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg",
+    "pxW": 2500,
+    "pxH": 1657
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Stonehenge, by John Constable, 1835. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "John Constable"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Expansion of farming in western Eurasia, 9600–4000 BCE",
+   "year": null,
+   "image": {
+    "file": "File:Expansion of farming in western Eurasia, 9600–4000 BCE.png",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png/960px-Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png/1920px-Expansion_of_farming_in_western_Eurasia%2C_9600%E2%80%934000_BCE.png",
+    "pxW": 3492,
+    "pxH": 2202
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "The ancestors of the people who built Stonehenge I and II were Neolithic farmers originating from Anatolia who brought agriculture to Europe.[63]. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "CC BY 4.0",
+    "credit": "Detlef Gronenborn, Barbara Horejs, Börner, Ober"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stone Henge 1920 restoration - newspaperphoto",
+   "year": null,
+   "image": {
+    "file": "File:Stone Henge 1920 restoration - newspaperphoto.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Stone_Henge_1920_restoration_-_newspaperphoto.jpg/960px-Stone_Henge_1920_restoration_-_newspaperphoto.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Stone_Henge_1920_restoration_-_newspaperphoto.jpg/1920px-Stone_Henge_1920_restoration_-_newspaperphoto.jpg",
+    "pxW": 5734,
+    "pxH": 2073
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "A contemporary newspaper depiction of the 1920 restoration. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Richmond times-dispatch"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stone Plan",
+   "year": null,
+   "image": {
+    "file": "File:Stone Plan.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Stone_Plan.jpg/960px-Stone_Plan.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Stone_Plan.jpg/1920px-Stone_Plan.jpg",
+    "pxW": 4016,
+    "pxH": 4252
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Plan of the central stone structure today; after Johnson 2008. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "CC BY 3.0",
+    "credit": "Anthony Johnson"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge, from Gough’s edition of Britannia, 1789",
+   "year": null,
+   "image": {
+    "file": "File:Stonehenge, from Gough’s edition of Britannia, 1789.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/7/72/Stonehenge%2C_from_Gough%E2%80%99s_edition_of_Britannia%2C_1789.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/7/72/Stonehenge%2C_from_Gough%E2%80%99s_edition_of_Britannia%2C_1789.jpg",
+    "pxW": 593,
+    "pxH": 461
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "As shown in Camden's Britannia, edition of 1789. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Richard Gough (1735 – 1809)"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge2007 07 30",
+   "year": null,
+   "image": {
+    "file": "File:Stonehenge2007 07 30.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/960px-Stonehenge2007_07_30.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1920px-Stonehenge2007_07_30.jpg",
+    "pxW": 2816,
+    "pxH": 2112
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury. It consists of an outer ring of vertical sarsen standing stones, each around 13 feet (4.0 m) high, seven feet (2.1 m) wide, and weighing around 25 tons, topped by connecting horizontal lintel stones which are held in place with mortise and tenon joints—a feature unique among contemporary monuments. Inside is a ring of smaller bluestones.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "CC BY 2.0",
+    "credit": "garethwiscombe"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge84",
+   "year": null,
+   "image": {
+    "file": "File:Stonehenge84.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Stonehenge84.jpg/960px-Stonehenge84.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/4/47/Stonehenge84.jpg",
+    "pxW": 1738,
+    "pxH": 1174
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Dancing inside the stones, 1984 Stonehenge Free Festival. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Salix alba"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge - Wiltonia sive Comitatus Wiltoniensis; Anglice Wilshire",
+   "year": null,
+   "image": {
+    "file": "File:Stonehenge - Wiltonia sive Comitatus Wiltoniensis; Anglice Wilshire (Atlas van Loon).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg/960px-Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg/1920px-Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg",
+    "pxW": 2963,
+    "pxH": 2503
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "17th-century depiction of Stonehenge from the Atlas van Loon. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Blaeu, J"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stonehenge 1877",
+   "year": null,
+   "image": {
+    "file": "File:Stonehenge 1877.JPG",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Stonehenge_1877.JPG",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Stonehenge_1877.JPG",
+    "pxW": 635,
+    "pxH": 349
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "An early photograph of Stonehenge taken July 1877. Stonehenge is a prehistoric megalithic structure on Salisbury Plain in Wiltshire, England, two miles (3 km) west of Amesbury.",
+    "source": "https://en.wikipedia.org/wiki/Stonehenge"
+   },
+   "facts": [
+    {
+     "text": "The Oxford English Dictionary cites Ælfric's 10th-century glossary, in which henge-cliff is given the meaning 'precipice', or stone; thus, the stanenges or Stanheng \"not far from Salisbury\" recorded by 11th-century writers are \"stones supported in the air\". In 1740, William Stukeley notes: \"Pendulous rocks are now called henges in Yorkshire ...",
+     "section": "Etymology",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Etymology"
+    },
+    {
+     "text": "Mike Parker Pearson, leader of the Stonehenge Riverside Project based around Durrington Walls, noted that Stonehenge appears to have been associated with burial from the earliest period of its existence: Stonehenge was a place of burial from its beginning to its zenith in the mid third [sic] millennium B.C.",
+     "section": "Early history",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Early_history"
+    },
+    {
+     "text": "Archaeologists have found four, or possibly five, large Mesolithic postholes (one may have been a natural tree throw), which date to around 8000 BC, beneath the site of the tourist car park that was in use until 2013. These held pine posts around two feet six inches (0.75 m) in diameter, which were erected and eventually rotted in place.",
+     "section": "Before the monument (from 8000 BC)",
+     "source": "https://en.wikipedia.org/wiki/Stonehenge#Before_the_monument_%28from_8000_BC%29"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Edwin J. Acott"
+   }
+  }
+ ]
+}

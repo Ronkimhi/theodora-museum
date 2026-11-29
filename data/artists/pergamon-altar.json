@@ -1,0 +1,412 @@
+{
+ "slug": "pergamon-altar",
+ "name": "Pergamon Altar",
+ "qid": "Q158058",
+ "born": -180,
+ "died": -160,
+ "periods": [
+  "hellenistic"
+ ],
+ "oneLiner": "ancient Greek building from Pergamon, today in the Antikensammlung Berlin",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Pergamon_Museum_in_Berlin.jpg/330px-Pergamon_Museum_in_Berlin.jpg"
+ },
+ "bio": {
+  "extract": "The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+  "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Pergamon_Altar",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": null,
+   "title": "2005-12-28 Berlin Pergamon museum",
+   "year": null,
+   "image": {
+    "file": "File:2005-12-28 Berlin Pergamon museum (03).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2005-12-28_Berlin_Pergamon_museum_%2803%29.jpg/960px-2005-12-28_Berlin_Pergamon_museum_%2803%29.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2005-12-28_Berlin_Pergamon_museum_%2803%29.jpg/1920px-2005-12-28_Berlin_Pergamon_museum_%2803%29.jpg",
+    "pxW": 2272,
+    "pxH": 1704
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Three unidentified figures from the altar area, now in the Pergamon Museum. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Magnus Manske"
+   }
+  },
+  {
+   "qid": null,
+   "title": "AltarPergamo",
+   "year": null,
+   "image": {
+    "file": "File:AltarPergamo.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/2/29/AltarPergamo.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/2/29/AltarPergamo.jpg",
+    "pxW": 508,
+    "pxH": 269
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Museum model of the presumed form of the altar in antiquity. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Lourdes Cardenal"
+   }
+  },
+  {
+   "qid": null,
+   "title": "AtaloPergamo",
+   "year": null,
+   "image": {
+    "file": "File:AtaloPergamo.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/7/75/AtaloPergamo.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/7/75/AtaloPergamo.jpg",
+    "pxW": 440,
+    "pxH": 567
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Larger-than-life sculptured head presumably of Attalus I, from early in the reign of Eumenes II. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Nicolás Pérez"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Athena and Nike fight Alkyoneus, Gaia rises up from the ground",
+   "year": null,
+   "image": {
+    "file": "File:Athena and Nike fight Alkyoneus, Gaia rises up from the ground (5336871341).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg/960px-Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg/1920px-Athena_and_Nike_fight_Alkyoneus%2C_Gaia_rises_up_from_the_ground_%285336871341%29.jpg",
+    "pxW": 4032,
+    "pxH": 3024
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Athena and Nike fight Alkyoneus, Gaia rises up from the ground. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0",
+    "credit": "Miia Ranta from Finland"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Berlin - Pergamonmuseum - Altar 01",
+   "year": null,
+   "image": {
+    "file": "File:Berlin - Pergamonmuseum - Altar 01.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Berlin_-_Pergamonmuseum_-_Altar_01.jpg/960px-Berlin_-_Pergamonmuseum_-_Altar_01.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Berlin_-_Pergamonmuseum_-_Altar_01.jpg/1920px-Berlin_-_Pergamonmuseum_-_Altar_01.jpg",
+    "pxW": 4483,
+    "pxH": 1367
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "The reconstructed Pergamon Altar in the Pergamon Museum in Berlin. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Lestat (Jan Mehlich)"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Fundament des Pergamonaltars um 1879",
+   "year": null,
+   "image": {
+    "file": "File:Fundament des Pergamonaltars um 1879.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fundament_des_Pergamonaltars_um_1879.jpg/960px-Fundament_des_Pergamonaltars_um_1879.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Fundament_des_Pergamonaltars_um_1879.jpg/1920px-Fundament_des_Pergamonaltars_um_1879.jpg",
+    "pxW": 2047,
+    "pxH": 1445
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Foundation of the Pergamon Altar after excavation, c. 1880. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Konstantinos Athanasiou"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Grundriss-Aufstellung-Pergamonaltar",
+   "year": null,
+   "image": {
+    "file": "File:Grundriss-Aufstellung-Pergamonaltar.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Grundriss-Aufstellung-Pergamonaltar.jpg/960px-Grundriss-Aufstellung-Pergamonaltar.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/6/64/Grundriss-Aufstellung-Pergamonaltar.jpg",
+    "pxW": 1360,
+    "pxH": 1254
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Ground plan of the altar as modified for presentation in the Pergamon Museum. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "see Source"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Grundriss-Pergamonlatar rotate",
+   "year": null,
+   "image": {
+    "file": "File:Grundriss-Pergamonlatar rotate.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/0/08/Grundriss-Pergamonlatar_rotate.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/0/08/Grundriss-Pergamonlatar_rotate.jpg",
+    "pxW": 927,
+    "pxH": 832
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Reconstructed ground plan of the entire Pergamon Altar. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "see Source"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Humann-Ideenskitze-Pergamonaltar",
+   "year": null,
+   "image": {
+    "file": "File:Humann-Ideenskitze-Pergamonaltar.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Humann-Ideenskitze-Pergamonaltar.jpg/960px-Humann-Ideenskitze-Pergamonaltar.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Humann-Ideenskitze-Pergamonaltar.jpg",
+    "pxW": 1898,
+    "pxH": 874
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "First rough sketch by Carl Humann relating to reconstruction of the Pergamon Altar, c. 1879. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Carl Humann"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Laocoön and his sons group",
+   "year": null,
+   "image": {
+    "file": "File:Laocoön and his sons group.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/960px-Laoco%C3%B6n_and_his_sons_group.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/1920px-Laoco%C3%B6n_and_his_sons_group.jpg",
+    "pxW": 8744,
+    "pxH": 9502
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Laocoön and His Sons in the Vatican Museums. The Pergamon Altar was a monumental construction built during the reign of the Ancient Greek King Eumenes II of the Pergamon Empire in the first half of the 2nd century BC on one of the terraces of the acropolis of Pergamon in Asia Minor. It was described as one of the Seven Wonders of the Ancient World by three known classical lists.",
+    "source": "https://en.wikipedia.org/wiki/Pergamon_Altar"
+   },
+   "facts": [
+    {
+     "text": "The German Empire, which subsidized the excavation not least for reasons of prestige, quickly began to monopolize the altar and other archaeological relics. The \"Jubilee Exhibition of the Berlin Academy of Arts\" in May and June 1886 devoted a 13,000 square meter site to archaeological acquisitions from recent excavations in Olympia and Pergamon.",
+     "section": "Reception",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Reception"
+    },
+    {
+     "text": "The Pergamene kingdom founded by Philetaerus at the beginning of the 3rd century BC was initially part of the Hellenistic Seleucid Empire. Attalus I, successor and nephew of Eumenes I, was the first to achieve full independence for the territory and proclaimed himself king after his victory over the Celtic Galatians in 228 BC.",
+     "section": "Historical background",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Historical_background"
+    },
+    {
+     "text": "Until the second half of the 20th century it had been assumed by some scholars that the altar was endowed in 184 BC by Eumenes II after a victory over the Celtic Tolistoagian tribe and their leader Ortiagon.",
+     "section": "Endowment and dating",
+     "source": "https://en.wikipedia.org/wiki/Pergamon_Altar#Endowment_and_dating"
+    }
+   ],
+   "license": {
+    "name": "CC0",
+    "credit": "Wilfredor"
+   }
+  }
+ ]
+}

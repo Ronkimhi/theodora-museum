@@ -1,0 +1,412 @@
+{
+ "slug": "book-of-the-dead",
+ "name": "Book of the Dead",
+ "qid": "Q174361",
+ "born": -1550,
+ "died": -50,
+ "periods": [
+  "ancient-egypt"
+ ],
+ "oneLiner": "ancient Egyptian funerary text",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg/330px-El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg"
+ },
+ "bio": {
+  "extract": "The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC. \"Book\" is the closest term to describe the loose collection of texts consisting of a number of magic spells intended to assist a dead person's journey through the Duat, or underworld, and into the afterlife and written by many priests over a period of about 1,000 years. In 1842, the Egyptologist Karl Richard Lepsius introduced for these texts the German name Todtenbuch, translated to English as 'Book of the Dead'.",
+  "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Book_of_the_Dead",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": null,
+   "title": "Papyrus of Ani: some of the 42 Judges of Maat are visible, seated and in small…",
+   "year": null,
+   "image": {
+    "file": "File:Ani chap125.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ani_chap125.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ani_chap125.jpg",
+    "pxW": 631,
+    "pxH": 377
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Papyrus of Ani: some of the 42 Judges of Maat are visible, seated and in small size. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Soutekh67"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Egyptian Book of the Dead, painted on a coffin fragment (c. 747–656 BC): Spell…",
+   "year": null,
+   "image": {
+    "file": "File:BOTDSpell7980.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/BOTDSpell7980.jpg/960px-BOTDSpell7980.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/BOTDSpell7980.jpg/1920px-BOTDSpell7980.jpg",
+    "pxW": 3572,
+    "pxH": 4762
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Egyptian Book of the Dead, painted on a coffin fragment (c. 747–656 BC): Spell 79 (attaching the soul to the body); and Spell 80 (preventing incoherent speech). The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "CC BY 4.0",
+    "credit": "Alanscottwalker"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Book of the Dead of Sobekmose, the Goldworker of Amun, 31.1777e, Brooklyn Museum",
+   "year": null,
+   "image": {
+    "file": "File:Book of the Dead of the Goldworker of Amun, Sobekmose, Mummy Chamber, 31.1777e.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Book_of_the_Dead_of_the_Goldworker_of_Amun%2C_Sobekmose%2C_Mummy_Chamber%2C_31.1777e.jpg/960px-Book_of_the_Dead_of_the_Goldworker_of_Amun%2C_Sobekmose%2C_Mummy_Chamber%2C_31.1777e.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/d/df/Book_of_the_Dead_of_the_Goldworker_of_Amun%2C_Sobekmose%2C_Mummy_Chamber%2C_31.1777e.jpg",
+    "pxW": 1536,
+    "pxH": 1152
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Book of the Dead of Sobekmose, the Goldworker of Amun, 31.1777e, Brooklyn Museum. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "No restrictions",
+    "credit": "Unknown authorUnknown author"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Two 'gate spells'",
+   "year": null,
+   "image": {
+    "file": "File:Bookofthedead-144145.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bookofthedead-144145.jpg/960px-Bookofthedead-144145.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Bookofthedead-144145.jpg",
+    "pxW": 1087,
+    "pxH": 359
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Two 'gate spells'. On the top register, Ani and his wife face the 'seven gates of the House of Osiris'. Below, they encounter ten of the 21 'mysterious portals of the House of Osiris in the Field of Reeds'. All are guarded by unpleasant protectors.[40]. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Unknown authorUnknown author"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Bookofthedead-blackbg",
+   "year": null,
+   "image": {
+    "file": "File:Bookofthedead-blackbg.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Bookofthedead-blackbg.jpg/960px-Bookofthedead-blackbg.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Bookofthedead-blackbg.jpg/1920px-Bookofthedead-blackbg.jpg",
+    "pxW": 26555,
+    "pxH": 470
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Complete scan of the 19th-century facsimiles of the Papyrus of Ani, a 78-foot-long papyrus scroll inscribed with the Egyptian Book of the Dead. The scroll is now in the British Museum. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Facsimiles produced by E. A. Wallis Budge; original artist unknown"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Bookofthedeadspell17",
+   "year": null,
+   "image": {
+    "file": "File:Bookofthedeadspell17.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bookofthedeadspell17.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Bookofthedeadspell17.jpg",
+    "pxW": 768,
+    "pxH": 322
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "The mystical Spell 17, from the Papyrus of Ani. The vignette at the top illustrates, from left to right, the god Nu as a representation of the primordial ocean; a gateway to the realm of Osiris; the Eye of Horus; the celestial cow Mehet-Weret; and a human head rising from a coffin, guarded by the four Sons of Horus.[14]. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Unknown authorUnknown author"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Carl Richard Lepsius",
+   "year": null,
+   "image": {
+    "file": "File:Carl Richard Lepsius (1810-1884).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Carl_Richard_Lepsius_%281810-1884%29.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Carl_Richard_Lepsius_%281810-1884%29.jpg",
+    "pxW": 750,
+    "pxH": 1073
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Karl Richard Lepsius, first translator of a complete Book of the Dead manuscript. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Ernst Milster"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Egypt dauingevekten",
+   "year": null,
+   "image": {
+    "file": "File:Egypt dauingevekten.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/7/75/Egypt_dauingevekten.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/7/75/Egypt_dauingevekten.jpg",
+    "pxW": 893,
+    "pxH": 521
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "A vignette in The Papyrus of Ani, from Spell 30B: Spell For Not Letting Ani's Heart Create Opposition Against Him, in the Gods' Domain, which contains a depiction of the ba of the deceased. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "No machine-readable author provided. FinnBjo~commonswiki assumed (based on copyright claims)."
+   }
+  },
+  {
+   "qid": null,
+   "title": "El pesado del corazón en el Papiro de Hunefer",
+   "year": null,
+   "image": {
+    "file": "File:El pesado del corazón en el Papiro de Hunefer.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg/960px-El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/6/63/El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg",
+    "pxW": 1035,
+    "pxH": 651
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "This detailed scene, from the Papyrus of Hunefer (c. 1275 BC), shows the scribe Hunefer's heart being weighed on the scale of Maat against the feather of truth, by the jackal-headed Anubis. The ibis-headed Thoth, scribe of the gods, records the result. If his heart equals exactly the weight of the feather, Hunefer is allowed to pass into the afterlife. If not, he is eaten by the waiting chimeric devouring creature Ammit composed of the deadly crocodile, lion, and hippopotamus. Vignettes such as these were a common illustration in Egyptian books of the dead.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Hunefer"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Hieroglyph Text from Teti I pyramid",
+   "year": null,
+   "image": {
+    "file": "File:Hieroglyph Text from Teti I pyramid.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Hieroglyph_Text_from_Teti_I_pyramid.jpg/960px-Hieroglyph_Text_from_Teti_I_pyramid.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Hieroglyph_Text_from_Teti_I_pyramid.jpg/1920px-Hieroglyph_Text_from_Teti_I_pyramid.jpg",
+    "pxW": 2272,
+    "pxH": 1704
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Part of the Pyramid Texts, a precursor of the Book of the Dead, inscribed on the tomb of Teti. The Book of the Dead is the name given to an ancient Egyptian funerary text generally written on papyrus and used from the beginning of the New Kingdom to around 50 BC.",
+    "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead"
+   },
+   "facts": [
+    {
+     "text": "Papyrus of Ani, British Museum Papyrus of Hunefer, British Museum Papyrus of Pinedjem II, or \"Campbell Papyrus\", British Museum Book of the Dead of Kha, Tomb of Kha and Merit, Museo Egizio, Turin, Italy Book of the Dead of Nehem-es-Rataui, Museum August Kestner in Hanover, Germany Book of the Dead of Amen-em-hat, Royal Ontario Museum Book of the Dead of Qenna, Rijksmuseum van Oudheden, Leiden, Netherlands Book of the Dead (Art Institute of Chicago) Joseph Smith Papyri (Books of the Dead of TaSheritMin, Nefer-ir-nebu, and Amenhotep), fragments, many destroyed in modern times",
+     "section": "Examples in museums",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Examples_in_museums"
+    },
+    {
+     "text": "The Book of the Dead developed from a tradition of funerary manuscripts dating back to the Egyptian Old Kingdom. The first funerary texts were the Pyramid Texts, first used in the Pyramid of King Unas of the 5th Dynasty, around 2400 BC.",
+     "section": "Development",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Development"
+    },
+    {
+     "text": "The Book of the Dead is made up of a number of individual texts and their accompanying illustrations. Most sub-texts begin with the word r(ꜣ), which can mean \"mouth\", \"speech\", \"spell\", \"utterance\", \"incantation\", or \"chapter of a book\".",
+     "section": "Spells",
+     "source": "https://en.wikipedia.org/wiki/Book_of_the_Dead#Spells"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Chipdawes"
+   }
+  }
+ ]
+}

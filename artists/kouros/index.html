@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kouros · The Museum · THEODORA</title>
+<meta name="description" content="Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths.">
+<link rel="canonical" href="https://museum.stavtheodor.com/artists/kouros/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta property="og:title" content="Kouros · The Museum · THEODORA">
+<meta property="og:description" content="Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://museum.stavtheodor.com/artists/kouros/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/3/35/0006MAN-Kouros1.jpg">
+<meta property="og:site_name" content="THEODORA">
+<link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="stylesheet" href="/css/cormorant-garamond.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('museumTheme') || 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<script>
+function workSized(e) {
+  var t = e.target;
+  if (t.tagName === 'IMG' && t.parentNode && t.parentNode.className === 'work') {
+    t.removeAttribute('width'); t.removeAttribute('height');
+  }
+}
+document.addEventListener('load', workSized, true);
+document.addEventListener('error', workSized, true);
+</script>
+<link rel="stylesheet" href="/css/museum-core.css">
+<style>
+  body { max-width: 760px; margin: 0 auto; padding: 92px 24px 80px; }
+  .crumb { font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; }
+  .crumb a { text-decoration: none; color: var(--ink-soft); }
+  .crumb a:hover { color: var(--bronze); }
+  h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 500; letter-spacing: 0.08em;
+       text-transform: uppercase; margin-top: 18px; line-height: 1.15; }
+  .lede { font-style: italic; color: var(--ink-soft); margin-top: 6px; font-size: 18px; }
+  .portrait { width: 132px; height: 156px; object-fit: cover; border: 1px solid var(--hairline);
+              filter: grayscale(55%) sepia(6%); float: right; margin: 8px 0 14px 22px; }
+  .bio { margin-top: 26px; font-size: 17.5px; line-height: 1.65; color: var(--ink-soft); }
+  .ctas { margin: 28px 0 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .cta { display: inline-block; padding: 12px 24px; border: 1px solid var(--bronze);
+         color: var(--bronze); text-decoration: none; font-size: 13.5px;
+         letter-spacing: 0.18em; text-transform: uppercase; }
+  .cta:hover { background: var(--bronze); color: var(--ivory); }
+  button.cta { background: none; font: inherit; font-size: 13.5px; line-height: inherit; cursor: pointer; }
+  .credit { margin: 0 0 10px; font-size: 13px; letter-spacing: 0.08em; }
+  .credit a { color: var(--ink-soft); }
+  .copyright-note { margin-top: 24px; font-style: italic; color: var(--ink-soft); }
+  .work { margin-top: 54px; border-top: 1px solid var(--hairline); padding-top: 34px; }
+  /* width and height are the served file's own (they reserve the space before it loads); content-box with
+     100% less the 2px border keeps every work exactly the size it had without them */
+  .work img { max-width: calc(100% - 2px); height: auto; box-sizing: content-box;
+              border: 1px solid var(--hairline); background: rgba(var(--paper), 1); }
+  .work h2 { font-size: 25px; font-weight: 500; font-style: italic; margin-top: 16px; }
+  .meta { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .work p { margin-top: 12px; font-size: 16.5px; line-height: 1.62; color: var(--ink-soft); }
+  .fact { margin-top: 10px; }
+  .fact a { font-size: 13px; font-style: italic; white-space: nowrap; }
+  .work-attr { font-size: 12px !important; opacity: 0.7; }
+  .work-attr a { color: inherit; }
+  .attr { margin-top: 60px; font-size: 12.5px; color: var(--ink-soft); opacity: 0.8; }
+  .attr a { color: inherit; }
+  /* directory */
+  .period { margin-top: 46px; border-top: 1px solid var(--hairline); padding-top: 26px; }
+  .period h2 { font-size: 20px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+  .period .years { color: var(--bronze); font-size: 14px; letter-spacing: 0.12em; }
+  .period p { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+  .period ul { margin: 14px 0 0 0; padding: 0; list-style: none; }
+  .period li { padding: 7px 0; border-bottom: 1px dotted var(--hairline); font-size: 17px; }
+  .period li a { text-decoration: none; color: var(--ink); }
+  .period li a:hover { color: var(--bronze); }
+  .period li .sub { color: var(--ink-soft); font-size: 14px; font-style: italic; }
+  .crumb .call { float: right; letter-spacing: 0.08em; }
+  .nap-foot { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+  .nap { font-style: normal; font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); }
+  .nap a { color: inherit; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4300MN0Q97"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.webdriver) {
+    gtag('js', new Date());
+    gtag('config', 'G-4300MN0Q97');
+  }
+</script>
+<!-- Microsoft Clarity -->
+<script>
+  if (!navigator.webdriver) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zgafbftl66");
+  }
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://stavtheodor.com/#org", "name": "THEODORA Art Advisory by Stav Theodor", "alternateName": ["THEODORA", "THEODORA Art Advisory", "THEODORA by Stav Theodor"], "description": "Fine art advisory and curation led by Stav Theodor in Tenafly, New Jersey: art concept, sourcing, commissions, framing and installation for homes, interior designers, offices, practices, restaurants and hotels across Tenafly, Bergen County, New Jersey, New York City and California, and online with clients anywhere.", "disambiguatingDescription": "THEODORA Art Advisory by Stav Theodor is based in Tenafly, New Jersey, and is not affiliated with Theadora Art Advisory (Los Angeles) or TSG Art Advisory.", "url": "https://stavtheodor.com/", "logo": {"@type": "ImageObject", "url": "https://stavtheodor.com/images/theodora-logo.png"}, "image": ["https://stavtheodor.com/og-home.jpg", "https://stavtheodor.com/images/stav-portrait.jpg"], "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "founder": {"@id": "https://stavtheodor.com/#stav"}, "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "postalCode": "07670", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Tenafly, New Jersey"}, {"@type": "AdministrativeArea", "name": "Bergen County, New Jersey"}, {"@type": "State", "name": "New Jersey"}, {"@type": "City", "name": "New York City"}, {"@type": "State", "name": "California"}], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "availableLanguage": ["English", "Hebrew"], "areaServed": "US"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art advisory", "Art consulting", "Art curation for private homes", "Art curation for interior designers", "Corporate and office art", "Hospitality art", "Art commissions", "Framing and installation", "Contemporary art", "Israeli art"], "hasMap": "https://www.google.com/maps?cid=607964109580327893", "sameAs": ["https://www.google.com/maps?cid=607964109580327893", "https://www.instagram.com/theodorafineart/", "https://www.facebook.com/profile.php?id=61594952339047", "https://www.youtube.com/@theodorafineart", "https://www.linkedin.com/company/theodora/", "https://www.yelp.com/biz/the-odora-tenafly", "https://www.behance.net/stavtheodor", "https://www.trustpilot.com/review/stavtheodor.com", "https://www.merchantcircle.com/theodora-tenafly-nj", "https://www.alignable.com/tenafly-nj/theodora", "https://www.houzz.com/pro/stav-theodor3/theodora", "https://www.pinterest.com/theodorafineart/", "https://www.manta.com/c/m1hjj31/theodora", "https://nextdoor.com/page/theodora-tenafly-nj/", "https://www.tupalo.co/tenafly-new-jersey/theodora", "https://www.codaworx.com/profile/theodora", "https://artradar.substack.com/"]}, {"@type": "Person", "@id": "https://stavtheodor.com/#stav", "name": "Stav Theodor", "alternateName": ["Stav Theodor-Kimhi", "Stav Theodor Kimhi"], "jobTitle": "Art Curator, Art Advisor and Art Consultant", "description": "Art curator and advisor with more than 15 years of experience across museums, galleries and international hospitality. Founder of THEODORA Art Advisory by Stav Theodor in Tenafly, New Jersey.", "url": "https://stavtheodor.com/", "image": "https://stavtheodor.com/images/stav-portrait.jpg", "email": "stav@stavtheodor.com", "telephone": "+1-201-351-8367", "worksFor": {"@id": "https://stavtheodor.com/#org"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art curation", "Art advisory", "Contemporary art", "Israeli art", "Hospitality art", "Private art collections"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev", "url": "https://www.bgu.ac.il/"}, {"@type": "CollegeOrUniversity", "name": "Tel Aviv University", "url": "https://www.tau.ac.il/"}], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.A. in Art History", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Diploma in Curatorial and Museum Studies", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}}], "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/stavtheodor/", "https://www.instagram.com/theodorafineart/", "https://substack.com/@stavtheodor", "https://www.artconnect.com/stav-theodor-1o1nKO32412m9IX7qUiHS"]}, {"@type": "WebSite", "@id": "https://stavtheodor.com/#site", "name": "THEODORA", "alternateName": ["THEODORA Art Advisory by Stav Theodor", "stavtheodor.com"], "url": "https://stavtheodor.com/", "description": "Art advisory and curation by Stav Theodor in Tenafly, New Jersey, with Art Radar, weekly exhibition picks for New York, New Jersey and Tel Aviv.", "publisher": {"@id": "https://stavtheodor.com/#org"}, "inLanguage": ["en", "he"]}, {"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Kouros", "description": "free-standing ancient Greek sculpture depicting a young man", "birthDate": "", "deathDate": "", "sameAs": "https://en.wikipedia.org/wiki/Kouros", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kouros_anavissos.jpg/330px-Kouros_anavissos.jpg"}, "hasPart": [{"@type": "VisualArtwork", "name": "Kouros[40] from Thera", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/0006MAN-Kouros1.jpg", "description": "Kouros[40] from Thera. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sici"}, {"@type": "VisualArtwork", "name": "Anavysos Kouros", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/0006MAN-Kouros2.jpg", "description": "Anavysos Kouros. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily."}, {"@type": "VisualArtwork", "name": "Piraeus Apollo", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/7262_-_Piraeus_Arch._Museum%2C_Athens_-_The_Piraeus_Apollo_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_14_2009.jpg", "description": "Piraeus Apollo. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily."}, {"@type": "VisualArtwork", "name": "Actium3", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Actium3.jpg", "description": "Actium 3, Louvre[43]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicil"}, {"@type": "VisualArtwork", "name": "Advancing figure of a man, Saite dynasty, E 5345", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Advancing_figure_of_a_man%2C_Saite_dynasty%2C_E_5345.jpg", "description": "Saite sculpture from the Egyptian 26th dynasty, similar in proportion and form to the early kouros type, Louvre[18]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica a"}, {"@type": "VisualArtwork", "name": "Agrigent Museum Statue Young Man", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Agrigent_Museum_Statue_Young_Man.jpg/1920px-Agrigent_Museum_Statue_Young_Man.jpg", "description": "Agrigento ephebe, Richter (1960).[10]: 182. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek ter"}, {"@type": "VisualArtwork", "name": "Apollo of Tenea Glyptothek Munich 168", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Apollo_of_Tenea_Glyptothek_Munich_168.jpg", "description": "Tenea kouros, Munich 168. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as S"}, {"@type": "VisualArtwork", "name": "British Museum, London[42]", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/BM_B474_kouros.jpg", "description": "British Museum, London[42]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as"}, {"@type": "VisualArtwork", "name": "KAMA Kouros Porte Sacrée", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/9/91/KAMA_Kouros_Porte_Sacr%C3%A9e.jpg", "description": "Kouros Porte Sacrée Kerameikos Archaeological Museum, Athens (KAMA). Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in man"}, {"@type": "VisualArtwork", "name": "Kouroi2", "creator": {"@type": "Person", "name": "Kouros"}, "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Kouroi2.jpg", "description": "Kleobis and Biton c. 580 BC (Delphi: Archaeological Museum). Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other "}], "isPartOf": {"@type": "CollectionPage", "name": "The Museum", "url": "https://museum.stavtheodor.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}]}</script>
+</head>
+<body>
+<nav class="crumb"><a class="call" href="tel:+12013518367" data-loc="header" aria-label="Call THEODORA at (201) 351-8367">(201) 351-8367</a><a href="https://stavtheodor.com/">THEODORA</a> · <a href="/">The Museum</a> · <a href="/artists/">The Collection</a> · <span>Kouros</span></nav>
+<img class="portrait" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kouros_anavissos.jpg/330px-Kouros_anavissos.jpg" alt="Portrait of Kouros">
+<h1>Kouros</h1>
+<p class="lede">free-standing ancient Greek sculpture depicting a young man, 615 to 485 BCE</p>
+<div class="bio">Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily. Such statues are found across the Greek-speaking world; the preponderance of these were found in sanctuaries of Apollo with more than one hundred from the sanctuary of Apollo Ptoion, Boeotia, alone. These free-standing sculptures were typically marble, but the form is also rendered in limestone, wood, bronze, ivory and terracotta.</div>
+<div class="ctas"><button type="button" class="cta" data-gallery="/gallery/?artist=kouros">Walk the 3D gallery · 10 works →</button><a class="cta" href="/#artist=kouros">See on the timeline</a></div>
+<section class="work">
+<img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/3/35/0006MAN-Kouros1.jpg" width="750" height="1000" alt="Kouros[40] from Thera">
+<h2>Kouros[40] from Thera</h2>
+<div class="meta"></div>
+<p>Kouros[40] from Thera. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Ricardo André Frantz (User:Tetraktys) · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:0006MAN-Kouros1.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/0/04/0006MAN-Kouros2.jpg" width="371" height="800" alt="Anavysos Kouros">
+<h2>Anavysos Kouros</h2>
+<div class="meta"></div>
+<p>Anavysos Kouros. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:0006MAN-Kouros2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/7262_-_Piraeus_Arch._Museum%2C_Athens_-_The_Piraeus_Apollo_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_14_2009.jpg/960px-7262_-_Piraeus_Arch._Museum%2C_Athens_-_The_Piraeus_Apollo_-_Photo_by_Giovanni_Dall%27Orto%2C_Nov_14_2009.jpg" width="960" height="1438" alt="Piraeus Apollo">
+<h2>Piraeus Apollo</h2>
+<div class="meta"></div>
+<p>Piraeus Apollo. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Attribution · <a href="https://commons.wikimedia.org/wiki/File:7262%20-%20Piraeus%20Arch.%20Museum%2C%20Athens%20-%20The%20Piraeus%20Apollo%20-%20Photo%20by%20Giovanni%20Dall%27Orto%2C%20Nov%2014%202009.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/4/41/Actium3.jpg" width="876" height="1280" alt="Actium3">
+<h2>Actium3</h2>
+<div class="meta"></div>
+<p>Actium 3, Louvre[43]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Original description: (Ed. ne Alinari) N. ° 22544.PARIS - Musée National du Louvre. Apollon. Sculpture ancienne. - Temple d&#x27;Apollon, Actium. · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Actium3.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Advancing_figure_of_a_man%2C_Saite_dynasty%2C_E_5345.jpg/960px-Advancing_figure_of_a_man%2C_Saite_dynasty%2C_E_5345.jpg" width="960" height="1280" alt="Advancing figure of a man, Saite dynasty, E 5345">
+<h2>Advancing figure of a man, Saite dynasty, E 5345</h2>
+<div class="meta"></div>
+<p>Saite sculpture from the Egyptian 26th dynasty, similar in proportion and form to the early kouros type, Louvre[18]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Twospoonfuls · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Advancing%20figure%20of%20a%20man%2C%20Saite%20dynasty%2C%20E%205345.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Agrigent_Museum_Statue_Young_Man.jpg/960px-Agrigent_Museum_Statue_Young_Man.jpg" width="960" height="1278" alt="Agrigent Museum Statue Young Man">
+<h2>Agrigent Museum Statue Young Man</h2>
+<div class="meta"></div>
+<p>Agrigento ephebe, Richter (1960).[10]: 182. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Clemensfranz · CC BY 2.5 · <a href="https://commons.wikimedia.org/wiki/File:Agrigent%20Museum%20Statue%20Young%20Man.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/3/30/Apollo_of_Tenea_Glyptothek_Munich_168.jpg" width="269" height="774" alt="Apollo of Tenea Glyptothek Munich 168">
+<h2>Apollo of Tenea Glyptothek Munich 168</h2>
+<div class="meta"></div>
+<p>Tenea kouros, Munich 168. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Apollo%20of%20Tenea%20Glyptothek%20Munich%20168.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/a/a5/BM_B474_kouros.jpg" width="768" height="1024" alt="British Museum, London[42]">
+<h2>British Museum, London[42]</h2>
+<div class="meta"></div>
+<p>British Museum, London[42]. Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Cubby_t_bear · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:BM%20B474%20kouros.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/9/91/KAMA_Kouros_Porte_Sacr%C3%A9e.jpg" width="800" height="1433" alt="KAMA Kouros Porte Sacrée">
+<h2>KAMA Kouros Porte Sacrée</h2>
+<div class="meta"></div>
+<p>Kouros Porte Sacrée Kerameikos Archaeological Museum, Athens (KAMA). Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Marsyas · CC BY-SA 2.5 · <a href="https://commons.wikimedia.org/wiki/File:KAMA%20Kouros%20Porte%20Sacr%C3%A9e.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/0/04/Kouroi2.jpg" width="444" height="586" alt="Kouroi2">
+<h2>Kouroi2</h2>
+<div class="meta"></div>
+<p>Kleobis and Biton c. 580 BC (Delphi: Archaeological Museum). Kouros is the modern term given to free-standing Ancient Greek sculptures that depict nude male youths. They first appear in the Archaic period in Greece and are prominent in Attica and Boeotia, with a less frequent presence in many other Ancient Greek territories such as Sicily.</p><p class="fact">The Ancient Greek word kouros (κοῦρος) refers to &quot;youth, boy, especially of noble rank.&quot; When a pubescent was received into the body of grown men, as a grown Kouros, he could enter the initiation fest of the brotherhood (phratry, φρατρία). Apellaios was the month of these rites, and Apollo (Apellon) was the &quot;megistos kouros&quot; (the greatest Kouros). <a href="https://en.wikipedia.org/wiki/Kouros#Etymology" target="_blank" rel="noopener">Etymology →</a></p><p class="fact">The kouros type appears to have served several functions. It was previously thought that it was used only to represent the god Apollo, as attested by its depiction on a vase painting in the presence of supplicants. <a href="https://en.wikipedia.org/wiki/Kouros#Purpose" target="_blank" rel="noopener">Purpose →</a></p><p class="fact">The evolution of the kouros type is inevitably linked to that of the overall development of monumental Archaic Greek sculpture. <a href="https://en.wikipedia.org/wiki/Kouros#Origin_and_evolution" target="_blank" rel="noopener">Origin and evolution →</a></p>
+<p class="work-attr">Ricardo André Frantz (User:Tetraktys) · CC BY-SA 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Kouroi2.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section>
+<p class="attr">Text: <a href="https://en.wikipedia.org/wiki/Kouros"
+target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0) ·
+Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>,
+public domain or Creative Commons (attribution with each work) ·
+Part of <a href="/">The Museum</a> at THEODORA</p>
+<footer class="nap-foot"><p class="credit"><a href="https://stavtheodor.com/">Created by THEODORA Art Advisory</a></p><address class="nap">THEODORA · Stav Theodor, art advisor and consultant<br>Tenafly, New Jersey 07670 · Serving Tenafly, Bergen County, New Jersey and New York City, with projects in Tel Aviv, and online with clients anywhere<br><a href="tel:+12013518367" data-loc="footer">(201) 351-8367</a> · <a href="mailto:stav@stavtheodor.com" data-loc="footer">stav@stavtheodor.com</a> · <a href="https://stavtheodor.com/privacy/">Privacy</a></address></footer>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_phone', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_email', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-gallery]') : null;
+  if (b) { location.href = b.getAttribute('data-gallery'); }
+});
+</script>
+</body>
+</html>

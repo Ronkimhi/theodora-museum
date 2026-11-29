@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Juan Gris · The Museum · THEODORA</title>
+<meta name="description" content="José Victoriano González-Pérez , better known as Juan Gris, was a Spanish painter born in Madrid who lived and worked in France for most of his active period.">
+<link rel="canonical" href="https://museum.stavtheodor.com/artists/juan-gris/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta property="og:title" content="Juan Gris · The Museum · THEODORA">
+<meta property="og:description" content="José Victoriano González-Pérez , better known as Juan Gris, was a Spanish painter born in Madrid who lived and worked in France for most of his active period.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://museum.stavtheodor.com/artists/juan-gris/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg/1920px-Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg">
+<meta property="og:site_name" content="THEODORA">
+<link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="stylesheet" href="/css/cormorant-garamond.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('museumTheme') || 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<script>
+function workSized(e) {
+  var t = e.target;
+  if (t.tagName === 'IMG' && t.parentNode && t.parentNode.className === 'work') {
+    t.removeAttribute('width'); t.removeAttribute('height');
+  }
+}
+document.addEventListener('load', workSized, true);
+document.addEventListener('error', workSized, true);
+</script>
+<link rel="stylesheet" href="/css/museum-core.css">
+<style>
+  body { max-width: 760px; margin: 0 auto; padding: 92px 24px 80px; }
+  .crumb { font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; }
+  .crumb a { text-decoration: none; color: var(--ink-soft); }
+  .crumb a:hover { color: var(--bronze); }
+  h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 500; letter-spacing: 0.08em;
+       text-transform: uppercase; margin-top: 18px; line-height: 1.15; }
+  .lede { font-style: italic; color: var(--ink-soft); margin-top: 6px; font-size: 18px; }
+  .portrait { width: 132px; height: 156px; object-fit: cover; border: 1px solid var(--hairline);
+              filter: grayscale(55%) sepia(6%); float: right; margin: 8px 0 14px 22px; }
+  .bio { margin-top: 26px; font-size: 17.5px; line-height: 1.65; color: var(--ink-soft); }
+  .ctas { margin: 28px 0 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .cta { display: inline-block; padding: 12px 24px; border: 1px solid var(--bronze);
+         color: var(--bronze); text-decoration: none; font-size: 13.5px;
+         letter-spacing: 0.18em; text-transform: uppercase; }
+  .cta:hover { background: var(--bronze); color: var(--ivory); }
+  button.cta { background: none; font: inherit; font-size: 13.5px; line-height: inherit; cursor: pointer; }
+  .credit { margin: 0 0 10px; font-size: 13px; letter-spacing: 0.08em; }
+  .credit a { color: var(--ink-soft); }
+  .copyright-note { margin-top: 24px; font-style: italic; color: var(--ink-soft); }
+  .work { margin-top: 54px; border-top: 1px solid var(--hairline); padding-top: 34px; }
+  /* width and height are the served file's own (they reserve the space before it loads); content-box with
+     100% less the 2px border keeps every work exactly the size it had without them */
+  .work img { max-width: calc(100% - 2px); height: auto; box-sizing: content-box;
+              border: 1px solid var(--hairline); background: rgba(var(--paper), 1); }
+  .work h2 { font-size: 25px; font-weight: 500; font-style: italic; margin-top: 16px; }
+  .meta { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .work p { margin-top: 12px; font-size: 16.5px; line-height: 1.62; color: var(--ink-soft); }
+  .fact { margin-top: 10px; }
+  .fact a { font-size: 13px; font-style: italic; white-space: nowrap; }
+  .work-attr { font-size: 12px !important; opacity: 0.7; }
+  .work-attr a { color: inherit; }
+  .attr { margin-top: 60px; font-size: 12.5px; color: var(--ink-soft); opacity: 0.8; }
+  .attr a { color: inherit; }
+  /* directory */
+  .period { margin-top: 46px; border-top: 1px solid var(--hairline); padding-top: 26px; }
+  .period h2 { font-size: 20px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+  .period .years { color: var(--bronze); font-size: 14px; letter-spacing: 0.12em; }
+  .period p { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+  .period ul { margin: 14px 0 0 0; padding: 0; list-style: none; }
+  .period li { padding: 7px 0; border-bottom: 1px dotted var(--hairline); font-size: 17px; }
+  .period li a { text-decoration: none; color: var(--ink); }
+  .period li a:hover { color: var(--bronze); }
+  .period li .sub { color: var(--ink-soft); font-size: 14px; font-style: italic; }
+  .crumb .call { float: right; letter-spacing: 0.08em; }
+  .nap-foot { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+  .nap { font-style: normal; font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); }
+  .nap a { color: inherit; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4300MN0Q97"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.webdriver) {
+    gtag('js', new Date());
+    gtag('config', 'G-4300MN0Q97');
+  }
+</script>
+<!-- Microsoft Clarity -->
+<script>
+  if (!navigator.webdriver) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zgafbftl66");
+  }
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://stavtheodor.com/#org", "name": "THEODORA Art Advisory by Stav Theodor", "alternateName": ["THEODORA", "THEODORA Art Advisory", "THEODORA by Stav Theodor"], "description": "Fine art advisory and curation led by Stav Theodor in Tenafly, New Jersey: art concept, sourcing, commissions, framing and installation for homes, interior designers, offices, practices, restaurants and hotels across Tenafly, Bergen County, New Jersey, New York City and California, and online with clients anywhere.", "disambiguatingDescription": "THEODORA Art Advisory by Stav Theodor is based in Tenafly, New Jersey, and is not affiliated with Theadora Art Advisory (Los Angeles) or TSG Art Advisory.", "url": "https://stavtheodor.com/", "logo": {"@type": "ImageObject", "url": "https://stavtheodor.com/images/theodora-logo.png"}, "image": ["https://stavtheodor.com/og-home.jpg", "https://stavtheodor.com/images/stav-portrait.jpg"], "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "founder": {"@id": "https://stavtheodor.com/#stav"}, "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "postalCode": "07670", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Tenafly, New Jersey"}, {"@type": "AdministrativeArea", "name": "Bergen County, New Jersey"}, {"@type": "State", "name": "New Jersey"}, {"@type": "City", "name": "New York City"}, {"@type": "State", "name": "California"}], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "availableLanguage": ["English", "Hebrew"], "areaServed": "US"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art advisory", "Art consulting", "Art curation for private homes", "Art curation for interior designers", "Corporate and office art", "Hospitality art", "Art commissions", "Framing and installation", "Contemporary art", "Israeli art"], "hasMap": "https://www.google.com/maps?cid=607964109580327893", "sameAs": ["https://www.google.com/maps?cid=607964109580327893", "https://www.instagram.com/theodorafineart/", "https://www.facebook.com/profile.php?id=61594952339047", "https://www.youtube.com/@theodorafineart", "https://www.linkedin.com/company/theodora/", "https://www.yelp.com/biz/the-odora-tenafly", "https://www.behance.net/stavtheodor", "https://www.trustpilot.com/review/stavtheodor.com", "https://www.merchantcircle.com/theodora-tenafly-nj", "https://www.alignable.com/tenafly-nj/theodora", "https://www.houzz.com/pro/stav-theodor3/theodora", "https://www.pinterest.com/theodorafineart/", "https://www.manta.com/c/m1hjj31/theodora", "https://nextdoor.com/page/theodora-tenafly-nj/", "https://www.tupalo.co/tenafly-new-jersey/theodora", "https://www.codaworx.com/profile/theodora", "https://artradar.substack.com/"]}, {"@type": "Person", "@id": "https://stavtheodor.com/#stav", "name": "Stav Theodor", "alternateName": ["Stav Theodor-Kimhi", "Stav Theodor Kimhi"], "jobTitle": "Art Curator, Art Advisor and Art Consultant", "description": "Art curator and advisor with more than 15 years of experience across museums, galleries and international hospitality. Founder of THEODORA Art Advisory by Stav Theodor in Tenafly, New Jersey.", "url": "https://stavtheodor.com/", "image": "https://stavtheodor.com/images/stav-portrait.jpg", "email": "stav@stavtheodor.com", "telephone": "+1-201-351-8367", "worksFor": {"@id": "https://stavtheodor.com/#org"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art curation", "Art advisory", "Contemporary art", "Israeli art", "Hospitality art", "Private art collections"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev", "url": "https://www.bgu.ac.il/"}, {"@type": "CollegeOrUniversity", "name": "Tel Aviv University", "url": "https://www.tau.ac.il/"}], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.A. in Art History", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Diploma in Curatorial and Museum Studies", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}}], "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/stavtheodor/", "https://www.instagram.com/theodorafineart/", "https://substack.com/@stavtheodor", "https://www.artconnect.com/stav-theodor-1o1nKO32412m9IX7qUiHS"]}, {"@type": "WebSite", "@id": "https://stavtheodor.com/#site", "name": "THEODORA", "alternateName": ["THEODORA Art Advisory by Stav Theodor", "stavtheodor.com"], "url": "https://stavtheodor.com/", "description": "Art advisory and curation by Stav Theodor in Tenafly, New Jersey, with Art Radar, weekly exhibition picks for New York, New Jersey and Tel Aviv.", "publisher": {"@id": "https://stavtheodor.com/#org"}, "inLanguage": ["en", "he"]}, {"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Juan Gris", "description": "Spanish artist", "birthDate": "1887", "deathDate": "1927", "sameAs": "https://en.wikipedia.org/wiki/Juan_Gris", "image": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg/330px-Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg"}, "hasPart": [{"@type": "VisualArtwork", "name": "Juan Legua", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg/1920px-Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg", "dateCreated": "1911", "description": "Juan Legua is an oil-on-canvas painting by Spanish cubist Juan Gris, created in 1911. It depicts a male sitter smoking a pipe and is one of Gris' earliest works in the cubist style. The work is in the collection of the Metropolitan Museum of Art, in New York."}, {"@type": "VisualArtwork", "name": "Portrait of Pablo Picasso", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg", "dateCreated": "1912"}, {"@type": "VisualArtwork", "name": "Violin and Playing Cards on a Table", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg/1920px-Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg", "dateCreated": "1913", "description": "Violin and Playing Cards on a Table is an oil on canvas painting by Spanish cubist Juan Gris, from 1913. The work is a still life, a typical motif for the cubists. It is in the collection of the Metropolitan Museum of Art, in New York."}, {"@type": "VisualArtwork", "name": "Still Life with a Guitar", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Juan_Gris_-_Still_Life_with_a_Guitar.jpg/1920px-Juan_Gris_-_Still_Life_with_a_Guitar.jpg", "dateCreated": "1913", "description": "Still Life with a Guitar is an oil on canvas painting by Spanish cubist Juan Gris, from 1913. The work is in the collection of the Metropolitan Museum of Art, in New York, Gallery 905."}, {"@type": "VisualArtwork", "name": "The Bottle of Anís del Mono", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg", "dateCreated": "1914", "description": "The Anisette Bottle is a 1914 painting by Juan Gris, now in the Museo Nacional Centro de Arte Reina Sofía in Madrid. It shows a bottle of anisette, specifically the Spanish brand Anís del Mono, with the names of Badalona, Madrid and Paris, all linked with the leaders of the Cubist movement, namely G"}, {"@type": "VisualArtwork", "name": "Still Life with Checked Tablecloth", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Juan_Gris_-_Nature_morte_%C3%A0_la_nappe_%C3%A0_carreaux.jpg/1920px-Juan_Gris_-_Nature_morte_%C3%A0_la_nappe_%C3%A0_carreaux.jpg", "dateCreated": "1915", "description": "Still Life with Checked Tablecloth is an early 20th century painting by Spanish Cubist artist Juan Gris. Done in oil and graphite on canvas, the painting depicts a table set with grapes, a bottle of red wine, beer, a newspaper and guitar. In addition, the composite image formed from these various ob"}, {"@type": "VisualArtwork", "name": "The Breakfast", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg/1920px-Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg", "dateCreated": "1915", "description": "The Bekfast is a painting by Juan Gris, painted in October 1915. It is in the collection of the Musée National d'Art Moderne, in Paris, purchased in 1947."}, {"@type": "VisualArtwork", "name": "Harlequin with a Guitar", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Juan_Gris_-_Harlequin_with_a_Guitar.jpg", "dateCreated": "1917", "description": "Harlequin with a Guitar is an oil on canvas painting by Spanish cubist Juan Gris, from 1917. The work is in the collection of the Metropolitan Museum of Art, in New York."}, {"@type": "VisualArtwork", "name": "Le Canigou", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Le_Canigou_Juan_Gris.jpeg", "dateCreated": "1921"}, {"@type": "VisualArtwork", "name": "Guitar and Newspaper", "creator": {"@type": "Person", "name": "Juan Gris"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Juan_Gris_-_Guitare_et_journal_-_Google_Art_Project.jpg/1920px-Juan_Gris_-_Guitare_et_journal_-_Google_Art_Project.jpg", "dateCreated": "1925"}], "isPartOf": {"@type": "CollectionPage", "name": "The Museum", "url": "https://museum.stavtheodor.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}]}</script>
+</head>
+<body>
+<nav class="crumb"><a class="call" href="tel:+12013518367" data-loc="header" aria-label="Call THEODORA at (201) 351-8367">(201) 351-8367</a><a href="https://stavtheodor.com/">THEODORA</a> · <a href="/">The Museum</a> · <a href="/artists/">The Collection</a> · <span>Juan Gris</span></nav>
+<img class="portrait" src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg/330px-Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg" alt="Portrait of Juan Gris">
+<h1>Juan Gris</h1>
+<p class="lede">Spanish artist, 1887 to 1927</p>
+<div class="bio">José Victoriano González-Pérez , better known as Juan Gris, was a Spanish painter born in Madrid who lived and worked in France for most of his active period. Closely connected to the innovative artistic genre Cubism, his works are among the movement&#x27;s most distinctive.</div>
+<div class="ctas"><button type="button" class="cta" data-gallery="/gallery/?artist=juan-gris">Walk the 3D gallery · 10 works →</button><a class="cta" href="/#artist=juan-gris">See on the timeline</a></div>
+<section class="work">
+<img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg/960px-Juan_Legua%2C_1911_-_Juan_Gris%2C_MET_DT4462.jpg" width="960" height="1141" alt="Juan Legua">
+<h2>Juan Legua</h2>
+<div class="meta"><span>1911</span><span>55 × 46 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Juan Legua is an oil-on-canvas painting by Spanish cubist Juan Gris, created in 1911. It depicts a male sitter smoking a pipe and is one of Gris&#x27; earliest works in the cubist style. The work is in the collection of the Metropolitan Museum of Art, in New York.</p>
+<p class="work-attr">Juan Gris · CC0 · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Legua%2C%201911%20-%20Juan%20Gris%2C%20MET%20DT4462.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/960px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg" width="960" height="1221" alt="Portrait of Pablo Picasso">
+<h2>Portrait of Pablo Picasso</h2>
+<div class="meta"><span>1912</span><span>93 × 74 cm</span><span>Art Institute of Chicago</span></div>
+
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Portrait%20of%20Pablo%20Picasso%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg/960px-Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg" width="960" height="1472" alt="Violin and Playing Cards on a Table">
+<h2>Violin and Playing Cards on a Table</h2>
+<div class="meta"><span>1913</span><span>100 × 65 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Violin and Playing Cards on a Table is an oil on canvas painting by Spanish cubist Juan Gris, from 1913. The work is a still life, a typical motif for the cubists. It is in the collection of the Metropolitan Museum of Art, in New York.</p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Violin%20and%20Playing%20Cards%20on%20a%20Table.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Juan_Gris_-_Still_Life_with_a_Guitar.jpg/960px-Juan_Gris_-_Still_Life_with_a_Guitar.jpg" width="960" height="626" alt="Still Life with a Guitar">
+<h2>Still Life with a Guitar</h2>
+<div class="meta"><span>1913</span><span>66 × 100 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Still Life with a Guitar is an oil on canvas painting by Spanish cubist Juan Gris, from 1913. The work is in the collection of the Metropolitan Museum of Art, in New York, Gallery 905.</p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Still%20Life%20with%20a%20Guitar.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg/960px-Juan_Gris_-_La_bouteille_d%27anis_-_Google_Art_Project.jpg" width="960" height="1685" alt="The Bottle of Anís del Mono">
+<h2>The Bottle of Anís del Mono</h2>
+<div class="meta"><span>1914</span><span>42 × 24 cm</span><span>Museo Nacional Centro de Arte Reina Sofía</span></div>
+<p>The Anisette Bottle is a 1914 painting by Juan Gris, now in the Museo Nacional Centro de Arte Reina Sofía in Madrid. It shows a bottle of anisette, specifically the Spanish brand Anís del Mono, with the names of Badalona, Madrid and Paris, all linked with the leaders of the Cubist movement, namely Gris himself, Pablo Picasso and Georges Braque.</p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20La%20bouteille%20d%27anis%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Juan_Gris_-_Nature_morte_%C3%A0_la_nappe_%C3%A0_carreaux.jpg/960px-Juan_Gris_-_Nature_morte_%C3%A0_la_nappe_%C3%A0_carreaux.jpg" width="960" height="1265" alt="Still Life with Checked Tablecloth">
+<h2>Still Life with Checked Tablecloth</h2>
+<div class="meta"><span>1915</span><span>116 × 89 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Still Life with Checked Tablecloth is an early 20th century painting by Spanish Cubist artist Juan Gris. Done in oil and graphite on canvas, the painting depicts a table set with grapes, a bottle of red wine, beer, a newspaper and guitar. In addition, the composite image formed from these various objects can be seen as Gris&#x27; take on a bull&#x27;s head.</p><p class="fact">Formerly in the collection of Léonce Rosenberg, Paris (no. 5114), the work was reproduced in Bulletin de &quot;L&#x27;Effort Moderne&quot; no. 16, in June 1925, titled Le compotier. The painting later formed part of the collection of Gottlieb Reber. <a href="https://en.wikipedia.org/wiki/Still_Life_with_Checked_Tablecloth#Background" target="_blank" rel="noopener">Background →</a></p><p class="fact">In 2014, Still Life with Checked Tablecloth was sold at Christie&#x27;s London for £34.8 million ($57.1 million), attaining a world record price for a work by Juan Gris at a public auction. These surpassed previous records of $20.8 million for his 1915 work, Livre, pipe et verres, and $28.6 million for the 1913 painting, Violon et guitare. <a href="https://en.wikipedia.org/wiki/Still_Life_with_Checked_Tablecloth#Art_market" target="_blank" rel="noopener">Art market →</a></p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Nature%20morte%20%C3%A0%20la%20nappe%20%C3%A0%20carreaux.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg/960px-Juan_Gris_-_The_Breakfast_%28Le_Petit_D%C3%A9jeuner%29_%281915%29.jpg" width="960" height="1203" alt="The Breakfast">
+<h2>The Breakfast</h2>
+<div class="meta"><span>1915</span><span>92 × 73 cm</span><span>Musée National d&#x27;Art Moderne</span></div>
+<p>The Bekfast is a painting by Juan Gris, painted in October 1915. It is in the collection of the Musée National d&#x27;Art Moderne, in Paris, purchased in 1947.</p><p class="fact">From 2018 to 2019, it was in the exhibition, Le Cubisme, at the Centre Pompidou, Paris. == References == <a href="https://en.wikipedia.org/wiki/The_Breakfast#History" target="_blank" rel="noopener">History →</a></p><p class="fact">This cubist canvas is executed in oil and charcoal. It is a still life depicting a coffee grinder, a coffee pot and a fruit bowl . <a href="https://en.wikipedia.org/wiki/The_Breakfast#Description" target="_blank" rel="noopener">Description →</a></p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20The%20Breakfast%20%28Le%20Petit%20D%C3%A9jeuner%29%20%281915%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Juan_Gris_-_Harlequin_with_a_Guitar.jpg/960px-Juan_Gris_-_Harlequin_with_a_Guitar.jpg" width="960" height="1474" alt="Harlequin with a Guitar">
+<h2>Harlequin with a Guitar</h2>
+<div class="meta"><span>1917</span><span>101 × 65 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Harlequin with a Guitar is an oil on canvas painting by Spanish cubist Juan Gris, from 1917. The work is in the collection of the Metropolitan Museum of Art, in New York.</p>
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Harlequin%20with%20a%20Guitar.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Le_Canigou_Juan_Gris.jpeg/960px-Le_Canigou_Juan_Gris.jpeg" width="960" height="623" alt="Le Canigou">
+<h2>Le Canigou</h2>
+<div class="meta"><span>1921</span><span>88 × 124 cm</span><span>Buffalo AKG Art Museum</span></div>
+
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Le%20Canigou%20Juan%20Gris.jpeg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Juan_Gris_-_Guitare_et_journal_-_Google_Art_Project.jpg/960px-Juan_Gris_-_Guitare_et_journal_-_Google_Art_Project.jpg" width="960" height="766" alt="Guitar and Newspaper">
+<h2>Guitar and Newspaper</h2>
+<div class="meta"><span>1925</span><span>65 × 81 cm</span><span>Museo Nacional Centro de Arte Reina Sofía</span></div>
+
+<p class="work-attr">Juan Gris · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Juan%20Gris%20-%20Guitare%20et%20journal%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section>
+<p class="attr">Text: <a href="https://en.wikipedia.org/wiki/Juan_Gris"
+target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0) ·
+Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>,
+public domain or Creative Commons (attribution with each work) ·
+Part of <a href="/">The Museum</a> at THEODORA</p>
+<footer class="nap-foot"><p class="credit"><a href="https://stavtheodor.com/">Created by THEODORA Art Advisory</a></p><address class="nap">THEODORA · Stav Theodor, art advisor and consultant<br>Tenafly, New Jersey 07670 · Serving Tenafly, Bergen County, New Jersey and New York City, with projects in Tel Aviv, and online with clients anywhere<br><a href="tel:+12013518367" data-loc="footer">(201) 351-8367</a> · <a href="mailto:stav@stavtheodor.com" data-loc="footer">stav@stavtheodor.com</a> · <a href="https://stavtheodor.com/privacy/">Privacy</a></address></footer>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_phone', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_email', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-gallery]') : null;
+  if (b) { location.href = b.getAttribute('data-gallery'); }
+});
+</script>
+</body>
+</html>

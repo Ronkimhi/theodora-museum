@@ -1,0 +1,412 @@
+{
+ "slug": "akkadian-empire",
+ "name": "Akkadian Empire",
+ "qid": "Q4461035",
+ "born": -2334,
+ "died": -2154,
+ "periods": [
+  "mesopotamia"
+ ],
+ "oneLiner": "ancient empire in the Mesopotamia (2334–2154 BC)",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Empire_akkad.svg/330px-Empire_akkad.svg.png"
+ },
+ "bio": {
+  "extract": "The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer. Centered on the city of Akkad and its surrounding region in modern-day Iraq, the empire united the Semitic Akkadian and Sumerian speakers under one rule and exercised significant influence across Mesopotamia, the Levant, modern-day Iran and Anatolia, sending military expeditions as far south as Dilmun and Magan in the Arabian Peninsula.",
+  "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Akkadian_Empire",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": null,
+   "title": "Akkadian Empire soldiers on the victory stele of Naram-Sin circa 2250 BC",
+   "year": null,
+   "image": {
+    "file": "File:Akkadian Empire soldiers on the victory stele of Naram-Sin circa 2250 BC.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Akkadian_Empire_soldiers_on_the_victory_stele_of_Naram-Sin_circa_2250_BC.jpg/960px-Akkadian_Empire_soldiers_on_the_victory_stele_of_Naram-Sin_circa_2250_BC.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Akkadian_Empire_soldiers_on_the_victory_stele_of_Naram-Sin_circa_2250_BC.jpg",
+    "pxW": 1193,
+    "pxH": 1186
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Akkadian Empire soldiers on the Victory Stele of Naram-Sin, circa 2250 BC. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0 fr",
+    "credit": "Rama"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Akkadian official in the retinue of Sargon of Akkad, holding an axe",
+   "year": null,
+   "image": {
+    "file": "File:Akkadian official in the retinue of Sargon of Akkad, holding an axe.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Akkadian_official_in_the_retinue_of_Sargon_of_Akkad%2C_holding_an_axe.jpg/960px-Akkadian_official_in_the_retinue_of_Sargon_of_Akkad%2C_holding_an_axe.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Akkadian_official_in_the_retinue_of_Sargon_of_Akkad%2C_holding_an_axe.jpg",
+    "pxW": 1108,
+    "pxH": 2002
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Akkadian official in the retinue of Sargon of Akkad, holding an axe. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0",
+    "credit": "ALFGRN"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Akkadkings",
+   "year": null,
+   "image": {
+    "file": "File:Akkadkings.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/8/82/Akkadkings.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/8/82/Akkadkings.jpg",
+    "pxW": 936,
+    "pxH": 672
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Genealogical chart of Akkadian dynasty. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "User:John D. Croft"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Alabaster vase of Dudu of Akkad Louvre Museum AO 31549",
+   "year": null,
+   "image": {
+    "file": "File:Alabaster vase of Dudu of Akkad Louvre Museum AO 31549.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/4/46/Alabaster_vase_of_Dudu_of_Akkad_Louvre_Museum_AO_31549.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/4/46/Alabaster_vase_of_Dudu_of_Akkad_Louvre_Museum_AO_31549.jpg",
+    "pxW": 939,
+    "pxH": 1325
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Alabaster vase of Dudu of Akkad Louvre Museum AO 31549 Louvre Museum data Cdli 𒁺𒁺 𒁕𒈝 𒈗 𒀀𒂵𒉈𒆠 𒀀𒈾 𒀭𒊊𒀕𒃲 𒀀𒉈𒀝𒆠 𒀀𒈬𒊒 du-du da-num lugal a-ga-de3{ki} a-na {d}ne3-iri11-gal a-pi5-ak{ki} a mu-ru \"Dudu, the Great king of Akkad, for Nergal of Apiak has dedicated this\"Site officiel du musée du Louvre. cartelfr.louvre.fr.CDLI-Archival View. cdli.ucla.edu. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0",
+    "credit": "ALFGRN"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Bassetki Statue, Akkadian period, 23rd century BCE, from Bassetki, Iraq. Iraq Museum",
+   "year": null,
+   "image": {
+    "file": "File:Bassetki Statue, Akkadian period, 23rd century BCE, from Bassetki, Iraq. Iraq Museum.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bassetki_Statue%2C_Akkadian_period%2C_23rd_century_BCE%2C_from_Bassetki%2C_Iraq._Iraq_Museum.jpg/960px-Bassetki_Statue%2C_Akkadian_period%2C_23rd_century_BCE%2C_from_Bassetki%2C_Iraq._Iraq_Museum.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Bassetki_Statue%2C_Akkadian_period%2C_23rd_century_BCE%2C_from_Bassetki%2C_Iraq._Iraq_Museum.jpg/1920px-Bassetki_Statue%2C_Akkadian_period%2C_23rd_century_BCE%2C_from_Bassetki%2C_Iraq._Iraq_Museum.jpg",
+    "pxW": 4935,
+    "pxH": 2981
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "The Bassetki statue, another example of Akkadian artistic realism. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Osama Shukir Muhammed Amin FRCP(Glasg)"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Bronze head of an Akkadian ruler, discovered in Nineveh in 1931, presumably…",
+   "year": null,
+   "image": {
+    "file": "File:Bronze head of an Akkadian ruler, discovered in Nineveh in 1931, presumably depicting either Sargon or Sargon's grandson Naram-Sin (Rijksmuseum van Oudheden).jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bronze_head_of_an_Akkadian_ruler%2C_discovered_in_Nineveh_in_1931%2C_presumably_depicting_either_Sargon_or_Sargon%27s_grandson_Naram-Sin_%28Rijksmuseum_van_Oudheden%29.jpg/960px-thumbnail.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Bronze_head_of_an_Akkadian_ruler%2C_discovered_in_Nineveh_in_1931%2C_presumably_depicting_either_Sargon_or_Sargon%27s_grandson_Naram-Sin_%28Rijksmuseum_van_Oudheden%29.jpg/1920px-thumbnail.jpg",
+    "pxW": 2607,
+    "pxH": 3761
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Bronze head of an Akkadian ruler, discovered in Nineveh in 1931, presumably depicting either Sargon or, more probably, Sargon's grandson Naram-Sin.[25][26]. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0",
+    "credit": "Eric de Redelijkheid from Utrecht, Netherlands"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Enheduanna, daughter of Sargon of Akkad",
+   "year": null,
+   "image": {
+    "file": "File:Enheduanna, daughter of Sargon of Akkad.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Enheduanna%2C_daughter_of_Sargon_of_Akkad.jpg/960px-Enheduanna%2C_daughter_of_Sargon_of_Akkad.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Enheduanna%2C_daughter_of_Sargon_of_Akkad.jpg",
+    "pxW": 1138,
+    "pxH": 2044
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Enheduanna, daughter of Sargon of Akkad, circa 2300 BC. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC0",
+    "credit": "Mefman00"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Fragment of the statue of a devotee, with inscription in the name of Naram-Sin",
+   "year": null,
+   "image": {
+    "file": "File:Fragment of the statue of a devotee, with inscription in the name of Naram-Sin.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fragment_of_the_statue_of_a_devotee%2C_with_inscription_in_the_name_of_Naram-Sin.jpg/960px-Fragment_of_the_statue_of_a_devotee%2C_with_inscription_in_the_name_of_Naram-Sin.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fragment_of_the_statue_of_a_devotee%2C_with_inscription_in_the_name_of_Naram-Sin.jpg/1920px-Fragment_of_the_statue_of_a_devotee%2C_with_inscription_in_the_name_of_Naram-Sin.jpg",
+    "pxW": 3744,
+    "pxH": 5616
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Fragment of the statue of a devotee, with inscription in the name of Naram-Sin: \"To the god Erra, for the life of Naram-Sin, the powerful, his companion, the king of the four regions, Shu'astakkal, the scribe, the majordomo, has dedicated his statue\".[121]. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 2.0 fr",
+    "credit": "Rama"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Le dieu de l ete et dumuzi",
+   "year": null,
+   "image": {
+    "file": "File:Le dieu de l ete et dumuzi.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Le_dieu_de_l_ete_et_dumuzi.jpg/960px-Le_dieu_de_l_ete_et_dumuzi.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Le_dieu_de_l_ete_et_dumuzi.jpg/1920px-Le_dieu_de_l_ete_et_dumuzi.jpg",
+    "pxW": 2768,
+    "pxH": 1280
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Summer God and Dumuzi. Louvre Museum. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Applejuice"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Sea shell of a murex bearing the name of Rimush, king of Kish, c. 2270 BC,…",
+   "year": null,
+   "image": {
+    "file": "File:Murex Rimush Louvre AO21404.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Murex_Rimush_Louvre_AO21404.jpg/960px-Murex_Rimush_Louvre_AO21404.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Murex_Rimush_Louvre_AO21404.jpg/1920px-Murex_Rimush_Louvre_AO21404.jpg",
+    "pxW": 1950,
+    "pxH": 1630
+   },
+   "cm": null,
+   "collection": null,
+   "story": {
+    "extract": "Sea shell of a murex bearing the name of Rimush, king of Kish, c. 2270 BC, Louvre, traded from the Mediterranean coast where it was used by Canaanites to make a purple dye. The Akkadian Empire or the Kingdom of Akkad/Agade was an ancient kingdom established around 2334 BCE, and the first empire in world history, succeeding the long-lived city-states of Sumer.",
+    "source": "https://en.wikipedia.org/wiki/Akkadian_Empire"
+   },
+   "facts": [
+    {
+     "text": "Epigraphic sources from the Sargonic (Akkadian Empire) period are uncommon, partly because the capital Akkad, like the capitals of the later Mitanni and Sealand, has not yet been located, though there has been much speculation. Some cuneiform tablets have been excavated at cities under Akkadian Empire control such as Eshnunna and Tell Agrab.",
+     "section": "Contemporary epigraphic sources",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Contemporary_epigraphic_sources"
+    },
+    {
+     "text": "The legacy of the Akkadian Empire, particularly the reigns of Sargon and Narim-Sin, was preserved and elaborated upon for millennia in Mesopotamian literary tradition. This ranged on one end to purported copies of still existing Sargonic period inscriptions to literary tales made up from the whole cloth at the other.",
+     "section": "Later copies and literary compositions",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Later_copies_and_literary_compositions"
+    },
+    {
+     "text": "Identifying architectural remains is hindered by the fact that there are sometimes no clear distinctions between features thought to stem from the preceding Early Dynastic period, and those thought to be Akkadian. Likewise, material that is thought to be Akkadian continues to be in use into the Ur III period.",
+     "section": "Archaeology",
+     "source": "https://en.wikipedia.org/wiki/Akkadian_Empire#Archaeology"
+    }
+   ],
+   "license": {
+    "name": "Public domain",
+    "credit": "Marie-Lan Nguyen"
+   }
+  }
+ ]
+}

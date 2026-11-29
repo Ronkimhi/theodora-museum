@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Duccio · The Museum · THEODORA</title>
+<meta name="description" content="Duccio di Buoninsegna, commonly known as just Duccio, was an Italian painter active in Siena, Tuscany, in the late 13th and early 14th century.">
+<link rel="canonical" href="https://museum.stavtheodor.com/artists/duccio/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta property="og:title" content="Duccio · The Museum · THEODORA">
+<meta property="og:description" content="Duccio di Buoninsegna, commonly known as just Duccio, was an Italian painter active in Siena, Tuscany, in the late 13th and early 14th century.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://museum.stavtheodor.com/artists/duccio/">
+<meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/a/a1/Madone_Gualino.jpg">
+<meta property="og:site_name" content="THEODORA">
+<link rel="preload" href="/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org">
+<link rel="stylesheet" href="/css/cormorant-garamond.css">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('museumTheme') || 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<script>
+function workSized(e) {
+  var t = e.target;
+  if (t.tagName === 'IMG' && t.parentNode && t.parentNode.className === 'work') {
+    t.removeAttribute('width'); t.removeAttribute('height');
+  }
+}
+document.addEventListener('load', workSized, true);
+document.addEventListener('error', workSized, true);
+</script>
+<link rel="stylesheet" href="/css/museum-core.css">
+<style>
+  body { max-width: 760px; margin: 0 auto; padding: 92px 24px 80px; }
+  .crumb { font-size: 12.5px; letter-spacing: 0.18em; text-transform: uppercase; }
+  .crumb a { text-decoration: none; color: var(--ink-soft); }
+  .crumb a:hover { color: var(--bronze); }
+  h1 { font-size: clamp(30px, 5vw, 42px); font-weight: 500; letter-spacing: 0.08em;
+       text-transform: uppercase; margin-top: 18px; line-height: 1.15; }
+  .lede { font-style: italic; color: var(--ink-soft); margin-top: 6px; font-size: 18px; }
+  .portrait { width: 132px; height: 156px; object-fit: cover; border: 1px solid var(--hairline);
+              filter: grayscale(55%) sepia(6%); float: right; margin: 8px 0 14px 22px; }
+  .bio { margin-top: 26px; font-size: 17.5px; line-height: 1.65; color: var(--ink-soft); }
+  .ctas { margin: 28px 0 8px; display: flex; gap: 14px; flex-wrap: wrap; }
+  .cta { display: inline-block; padding: 12px 24px; border: 1px solid var(--bronze);
+         color: var(--bronze); text-decoration: none; font-size: 13.5px;
+         letter-spacing: 0.18em; text-transform: uppercase; }
+  .cta:hover { background: var(--bronze); color: var(--ivory); }
+  button.cta { background: none; font: inherit; font-size: 13.5px; line-height: inherit; cursor: pointer; }
+  .credit { margin: 0 0 10px; font-size: 13px; letter-spacing: 0.08em; }
+  .credit a { color: var(--ink-soft); }
+  .copyright-note { margin-top: 24px; font-style: italic; color: var(--ink-soft); }
+  .work { margin-top: 54px; border-top: 1px solid var(--hairline); padding-top: 34px; }
+  /* width and height are the served file's own (they reserve the space before it loads); content-box with
+     100% less the 2px border keeps every work exactly the size it had without them */
+  .work img { max-width: calc(100% - 2px); height: auto; box-sizing: content-box;
+              border: 1px solid var(--hairline); background: rgba(var(--paper), 1); }
+  .work h2 { font-size: 25px; font-weight: 500; font-style: italic; margin-top: 16px; }
+  .meta { color: var(--ink-soft); font-size: 15px; margin-top: 4px; }
+  .meta span { display: inline-block; margin-right: 16px; }
+  .work p { margin-top: 12px; font-size: 16.5px; line-height: 1.62; color: var(--ink-soft); }
+  .fact { margin-top: 10px; }
+  .fact a { font-size: 13px; font-style: italic; white-space: nowrap; }
+  .work-attr { font-size: 12px !important; opacity: 0.7; }
+  .work-attr a { color: inherit; }
+  .attr { margin-top: 60px; font-size: 12.5px; color: var(--ink-soft); opacity: 0.8; }
+  .attr a { color: inherit; }
+  /* directory */
+  .period { margin-top: 46px; border-top: 1px solid var(--hairline); padding-top: 26px; }
+  .period h2 { font-size: 20px; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; }
+  .period .years { color: var(--bronze); font-size: 14px; letter-spacing: 0.12em; }
+  .period p { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+  .period ul { margin: 14px 0 0 0; padding: 0; list-style: none; }
+  .period li { padding: 7px 0; border-bottom: 1px dotted var(--hairline); font-size: 17px; }
+  .period li a { text-decoration: none; color: var(--ink); }
+  .period li a:hover { color: var(--bronze); }
+  .period li .sub { color: var(--ink-soft); font-size: 14px; font-style: italic; }
+  .crumb .call { float: right; letter-spacing: 0.08em; }
+  .nap-foot { margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+  .nap { font-style: normal; font-size: 14.5px; line-height: 1.7; color: var(--ink-soft); }
+  .nap a { color: inherit; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4300MN0Q97"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.webdriver) {
+    gtag('js', new Date());
+    gtag('config', 'G-4300MN0Q97');
+  }
+</script>
+<!-- Microsoft Clarity -->
+<script>
+  if (!navigator.webdriver) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zgafbftl66");
+  }
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://stavtheodor.com/#org", "name": "THEODORA Art Advisory by Stav Theodor", "alternateName": ["THEODORA", "THEODORA Art Advisory", "THEODORA by Stav Theodor"], "description": "Fine art advisory and curation led by Stav Theodor in Tenafly, New Jersey: art concept, sourcing, commissions, framing and installation for homes, interior designers, offices, practices, restaurants and hotels across Tenafly, Bergen County, New Jersey, New York City and California, and online with clients anywhere.", "disambiguatingDescription": "THEODORA Art Advisory by Stav Theodor is based in Tenafly, New Jersey, and is not affiliated with Theadora Art Advisory (Los Angeles) or TSG Art Advisory.", "url": "https://stavtheodor.com/", "logo": {"@type": "ImageObject", "url": "https://stavtheodor.com/images/theodora-logo.png"}, "image": ["https://stavtheodor.com/og-home.jpg", "https://stavtheodor.com/images/stav-portrait.jpg"], "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "founder": {"@id": "https://stavtheodor.com/#stav"}, "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "postalCode": "07670", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Tenafly, New Jersey"}, {"@type": "AdministrativeArea", "name": "Bergen County, New Jersey"}, {"@type": "State", "name": "New Jersey"}, {"@type": "City", "name": "New York City"}, {"@type": "State", "name": "California"}], "contactPoint": {"@type": "ContactPoint", "contactType": "customer service", "telephone": "+1-201-351-8367", "email": "stav@stavtheodor.com", "availableLanguage": ["English", "Hebrew"], "areaServed": "US"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art advisory", "Art consulting", "Art curation for private homes", "Art curation for interior designers", "Corporate and office art", "Hospitality art", "Art commissions", "Framing and installation", "Contemporary art", "Israeli art"], "hasMap": "https://www.google.com/maps?cid=607964109580327893", "sameAs": ["https://www.google.com/maps?cid=607964109580327893", "https://www.instagram.com/theodorafineart/", "https://www.facebook.com/profile.php?id=61594952339047", "https://www.youtube.com/@theodorafineart", "https://www.linkedin.com/company/theodora/", "https://www.yelp.com/biz/the-odora-tenafly", "https://www.behance.net/stavtheodor", "https://www.trustpilot.com/review/stavtheodor.com", "https://www.merchantcircle.com/theodora-tenafly-nj", "https://www.alignable.com/tenafly-nj/theodora", "https://www.houzz.com/pro/stav-theodor3/theodora", "https://www.pinterest.com/theodorafineart/", "https://www.manta.com/c/m1hjj31/theodora", "https://nextdoor.com/page/theodora-tenafly-nj/", "https://www.tupalo.co/tenafly-new-jersey/theodora", "https://www.codaworx.com/profile/theodora", "https://artradar.substack.com/"]}, {"@type": "Person", "@id": "https://stavtheodor.com/#stav", "name": "Stav Theodor", "alternateName": ["Stav Theodor-Kimhi", "Stav Theodor Kimhi"], "jobTitle": "Art Curator, Art Advisor and Art Consultant", "description": "Art curator and advisor with more than 15 years of experience across museums, galleries and international hospitality. Founder of THEODORA Art Advisory by Stav Theodor in Tenafly, New Jersey.", "url": "https://stavtheodor.com/", "image": "https://stavtheodor.com/images/stav-portrait.jpg", "email": "stav@stavtheodor.com", "telephone": "+1-201-351-8367", "worksFor": {"@id": "https://stavtheodor.com/#org"}, "knowsLanguage": ["en", "he"], "knowsAbout": ["Art curation", "Art advisory", "Contemporary art", "Israeli art", "Hospitality art", "Private art collections"], "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev", "url": "https://www.bgu.ac.il/"}, {"@type": "CollegeOrUniversity", "name": "Tel Aviv University", "url": "https://www.tau.ac.il/"}], "hasCredential": [{"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.A. in Art History", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Ben-Gurion University of the Negev"}}, {"@type": "EducationalOccupationalCredential", "credentialCategory": "certificate", "name": "Diploma in Curatorial and Museum Studies", "recognizedBy": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}}], "address": {"@type": "PostalAddress", "addressLocality": "Tenafly", "addressRegion": "NJ", "addressCountry": "US"}, "sameAs": ["https://www.linkedin.com/in/stavtheodor/", "https://www.instagram.com/theodorafineart/", "https://substack.com/@stavtheodor", "https://www.artconnect.com/stav-theodor-1o1nKO32412m9IX7qUiHS"]}, {"@type": "WebSite", "@id": "https://stavtheodor.com/#site", "name": "THEODORA", "alternateName": ["THEODORA Art Advisory by Stav Theodor", "stavtheodor.com"], "url": "https://stavtheodor.com/", "description": "Art advisory and curation by Stav Theodor in Tenafly, New Jersey, with Art Radar, weekly exhibition picks for New York, New Jersey and Tel Aviv.", "publisher": {"@id": "https://stavtheodor.com/#org"}, "inLanguage": ["en", "he"]}, {"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Duccio", "description": "Italian painter", "birthDate": "1255", "deathDate": "1319", "sameAs": "https://en.wikipedia.org/wiki/Duccio", "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg/330px-Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg"}, "hasPart": [{"@type": "VisualArtwork", "name": "Gualino Madonna", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Madone_Gualino.jpg", "dateCreated": "1280", "description": "The Gualino Madonna is a painting attributed to Cimabue, precursor to the Italian primitives, after having been attributed for some time to one of his contemporaries, Duccio di Buoninsegna. It is housed in the Galleria Sabauda of Turin, northern Italy."}, {"@type": "VisualArtwork", "name": "Madonna di Crevole", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Duccio_%E2%80%94_Crevole_Madonna.jpg/1920px-Duccio_%E2%80%94_Crevole_Madonna.jpg", "dateCreated": "1283", "description": "The Crevole Madonna is a tempera and gold on wood panel painting by the Tuscan painter Duccio di Buoninsegna, created c. 1283 to 1284. Originally located in the Pieve di Santa Cecilia in Crevole, it is now held in the Museo dell'Opera metropolitana del Duomo in Siena. It was one of the artist's first w"}, {"@type": "VisualArtwork", "name": "Rucellai Madonna", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Duccio_-_Maest%C3%A0_-_Google_Art_Project.jpg/1920px-Duccio_-_Maest%C3%A0_-_Google_Art_Project.jpg", "dateCreated": "1285", "description": "The Rucellai Madonna is a panel painting by the Sienese painter Duccio di Buoninsegna showing the Virgin and Child enthroned with Angels. The contract for the work is dated 1285. The painting was probably completed in 1286, and was commissioned by the Laudesi confraternity of Florence to decorate th"}, {"@type": "VisualArtwork", "name": "Original rose window", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_%282%29.jpg/1920px-Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_%282%29.jpg", "dateCreated": "1287"}, {"@type": "VisualArtwork", "name": "Madonna with Child and six Angels", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Duccio_di_Buoninsegna_008.jpg", "dateCreated": "1300", "description": "Madonna with Child and Six Angels, or The Perugia Madonna, is a Madonna painting by Gothic artist Duccio di Buoninsegna."}, {"@type": "VisualArtwork", "name": "Madonna and Child with Saints", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Duccio_The-Madonna-and-Child-with-Saints-138.jpg", "dateCreated": "1300"}, {"@type": "VisualArtwork", "name": "The Nativity with the Prophets Isaiah and Ezekiel", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Duccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg/1920px-Duccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg", "dateCreated": "1308"}, {"@type": "VisualArtwork", "name": "Christ and the Samaritan Woman", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Duccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg/1920px-Duccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg", "dateCreated": "1310"}, {"@type": "VisualArtwork", "name": "Madonna and Child with Saints Polyptych", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Duccio.The-Madonna-and-Child-with-Saints-149.jpg", "dateCreated": "1311", "description": "The Madonna and Child with Saints Polyptych is a five-piece Madonna polyptych by Italian Renaissance artist Duccio di Buoninsegna, also referred to as Polyptych no. 47 by Duccio."}, {"@type": "VisualArtwork", "name": "Madonna and Child", "creator": {"@type": "Person", "name": "Duccio"}, "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Duccio_Di_Buoninsegna_-_Madonna_col_Bambino.jpg/1920px-Duccio_Di_Buoninsegna_-_Madonna_col_Bambino.jpg", "dateCreated": "2000", "description": "Madonna and Child is a depiction of the Virgin and Child painted by Duccio di Buoninsegna, one of the most influential artists of the late 13th and early 14th centuries. The work is celebrated for stylistic innovations that introduced realism into Italian depictions of this subject."}], "isPartOf": {"@type": "CollectionPage", "name": "The Museum", "url": "https://museum.stavtheodor.com/"}, "license": "https://creativecommons.org/licenses/by-sa/4.0/"}]}</script>
+</head>
+<body>
+<nav class="crumb"><a class="call" href="tel:+12013518367" data-loc="header" aria-label="Call THEODORA at (201) 351-8367">(201) 351-8367</a><a href="https://stavtheodor.com/">THEODORA</a> · <a href="/">The Museum</a> · <a href="/artists/">The Collection</a> · <span>Duccio</span></nav>
+<img class="portrait" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg/330px-Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg" alt="Portrait of Duccio">
+<h1>Duccio</h1>
+<p class="lede">Italian painter, 1255 to 1319</p>
+<div class="bio">Duccio di Buoninsegna, commonly known as just Duccio, was an Italian painter active in Siena, Tuscany, in the late 13th and early 14th century. He was hired throughout his life to complete many important works in government and religious buildings around Italy. Duccio is considered one of the greatest Italian painters of the Middle Ages, and is credited with creating the painting styles of Trecento Gothic style and the Sienese school.</div>
+<div class="ctas"><button type="button" class="cta" data-gallery="/gallery/?artist=duccio">Walk the 3D gallery · 10 works →</button><a class="cta" href="/#artist=duccio">See on the timeline</a></div>
+<section class="work">
+<img fetchpriority="high" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Madone_Gualino.jpg/960px-Madone_Gualino.jpg" width="960" height="1700" alt="Gualino Madonna">
+<h2>Gualino Madonna</h2>
+<div class="meta"><span>1280</span><span>157 × 86 cm</span><span>Riccardo Gualino Collection (1910-1930)</span></div>
+<p>The Gualino Madonna is a painting attributed to Cimabue, precursor to the Italian primitives, after having been attributed for some time to one of his contemporaries, Duccio di Buoninsegna. It is housed in the Galleria Sabauda of Turin, northern Italy.</p><p class="fact">The provenance of the panel is unknown. In 1910 it was sold on the Florence antiquary market covered by a 16th-century repainting, which was removed in 1920. <a href="https://en.wikipedia.org/wiki/Gualino_Madonna#History" target="_blank" rel="noopener">History →</a></p>
+<p class="work-attr">Ismoon (talk) 12:30, 8 February 2025 (UTC) · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Madone%20Gualino.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Duccio_%E2%80%94_Crevole_Madonna.jpg/960px-Duccio_%E2%80%94_Crevole_Madonna.jpg" width="960" height="1452" alt="Madonna di Crevole">
+<h2>Madonna di Crevole</h2>
+<div class="meta"><span>1283</span><span>89 × 60 cm</span><span>Museo dell&#x27;Opera Metropolitana del Duomo</span></div>
+<p>The Crevole Madonna is a tempera and gold on wood panel painting by the Tuscan painter Duccio di Buoninsegna, created c. 1283 to 1284. Originally located in the Pieve di Santa Cecilia in Crevole, it is now held in the Museo dell&#x27;Opera metropolitana del Duomo in Siena. It was one of the artist&#x27;s first works.</p><p class="fact">Based on his investigation, Vittorio Lusini believes that the panel was probably made for the Church of Santi Pietro e Paolo of Montepescini and then moved to the Augustinian hermitage of Montespecchio. <a href="https://en.wikipedia.org/wiki/Crevole_Madonna#History" target="_blank" rel="noopener">History →</a></p><p class="fact">The table depicts the Madonna with her head reclined in three quarters and a Child who stretches his right arm to tenderly touch his mother&#x27;s veil. Two small angels appear in the upper corners of the table. <a href="https://en.wikipedia.org/wiki/Crevole_Madonna#Description_and_style" target="_blank" rel="noopener">Description and style →</a></p>
+<p class="work-attr">Gleb Simonov · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20%E2%80%94%20Crevole%20Madonna.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Duccio_-_Maest%C3%A0_-_Google_Art_Project.jpg/960px-Duccio_-_Maest%C3%A0_-_Google_Art_Project.jpg" width="960" height="1568" alt="Rucellai Madonna">
+<h2>Rucellai Madonna</h2>
+<div class="meta"><span>1285</span><span>450 × 290 cm</span><span>Uffizi Gallery</span></div>
+<p>The Rucellai Madonna is a panel painting by the Sienese painter Duccio di Buoninsegna showing the Virgin and Child enthroned with Angels. The contract for the work is dated 1285. The painting was probably completed in 1286, and was commissioned by the Laudesi confraternity of Florence to decorate the chapel they maintained in the Dominican church of Santa Maria Novella.</p><p class="fact">The Rucellai Madonna is the earlier of the two works by Duccio for which there is written documentation (the other is the Maestà of 1308 to 11). <a href="https://en.wikipedia.org/wiki/Rucellai_Madonna#History" target="_blank" rel="noopener">History →</a></p><p class="fact">The Rucellai Madonna is currently displayed in the first gallery of the Galleria degli Uffizi, along with Cimabue&#x27;s Santa Trinità Maestà (c. 1285) and Giotto&#x27;s Ognissanti Madonna (1306). This choice follows Vasari&#x27;s example by locating the originary moment (“i primi lumi”) of Italian Renaissance painting in the works of those artists. <a href="https://en.wikipedia.org/wiki/Rucellai_Madonna#Legacy" target="_blank" rel="noopener">Legacy →</a></p><p class="fact">The work, measuring 4.5 by 2.9 meters, was painted in egg tempera on a five-pieced poplar panel. The panel and frame would have been constructed by a master carpenter and then handed over to Duccio for painting. <a href="https://en.wikipedia.org/wiki/Rucellai_Madonna#Description" target="_blank" rel="noopener">Description →</a></p>
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20-%20Maest%C3%A0%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_%282%29.jpg/960px-Original_rose_window_of_the_Duomo_by_Duccio_-_Museo_dell%27Opera_del_Duomo_-_Siena_2016_%282%29.jpg" width="960" height="960" alt="Original rose window">
+<h2>Original rose window</h2>
+<div class="meta"><span>1287</span><span>560 × 560 cm</span><span>Museo dell&#x27;Opera Metropolitana del Duomo</span></div>
+
+<p class="work-attr">José Luiz · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Original%20rose%20window%20of%20the%20Duomo%20by%20Duccio%20-%20Museo%20dell%27Opera%20del%20Duomo%20-%20Siena%202016%20%282%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Duccio_di_Buoninsegna_008.jpg/960px-Duccio_di_Buoninsegna_008.jpg" width="960" height="1469" alt="Madonna with Child and six Angels">
+<h2>Madonna with Child and six Angels</h2>
+<div class="meta"><span>1300</span><span>97 × 63 cm</span><span>National Gallery of Umbria</span></div>
+<p>Madonna with Child and Six Angels, or The Perugia Madonna, is a Madonna painting by Gothic artist Duccio di Buoninsegna.</p>
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20di%20Buoninsegna%20008.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Duccio_The-Madonna-and-Child-with-Saints-138.jpg/960px-Duccio_The-Madonna-and-Child-with-Saints-138.jpg" width="960" height="560" alt="Madonna and Child with Saints">
+<h2>Madonna and Child with Saints</h2>
+<div class="meta"><span>1300</span><span>128 × 234 cm</span><span>Pinacoteca Nazionale, Siena</span></div>
+
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20The-Madonna-and-Child-with-Saints-138.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Duccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg/960px-Duccio_di_Buoninsegna_-_The_Nativity_with_the_Prophets_Isaiah_and_Ezekiel_-_Google_Art_Project.jpg" width="960" height="534" alt="The Nativity with the Prophets Isaiah and Ezekiel">
+<h2>The Nativity with the Prophets Isaiah and Ezekiel</h2>
+<div class="meta"><span>1308</span><span>48 × 87 cm</span><span>Andrew W. Mellon collection</span></div>
+
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20di%20Buoninsegna%20-%20The%20Nativity%20with%20the%20Prophets%20Isaiah%20and%20Ezekiel%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Duccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg/960px-Duccio_di_Buoninsegna_-_Christ_and_the_Samaritan_Woman_-_Google_Art_Project.jpg" width="960" height="897" alt="Christ and the Samaritan Woman">
+<h2>Christ and the Samaritan Woman</h2>
+<div class="meta"><span>1310</span><span>44 × 46 cm</span><span>Thyssen-Bornemisza Museum</span></div>
+
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20di%20Buoninsegna%20-%20Christ%20and%20the%20Samaritan%20Woman%20-%20Google%20Art%20Project.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Duccio.The-Madonna-and-Child-with-Saints-149.jpg/960px-Duccio.The-Madonna-and-Child-with-Saints-149.jpg" width="960" height="678" alt="Madonna and Child with Saints Polyptych">
+<h2>Madonna and Child with Saints Polyptych</h2>
+<div class="meta"><span>1311</span><span>80 × 60 cm</span><span>Pinacoteca Nazionale, Siena</span></div>
+<p>The Madonna and Child with Saints Polyptych is a five-piece Madonna polyptych by Italian Renaissance artist Duccio di Buoninsegna, also referred to as Polyptych no. 47 by Duccio.</p>
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio.The-Madonna-and-Child-with-Saints-149.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section><section class="work">
+<img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Duccio_Di_Buoninsegna_-_Madonna_col_Bambino.jpg/960px-Duccio_Di_Buoninsegna_-_Madonna_col_Bambino.jpg" width="960" height="1273" alt="Madonna and Child">
+<h2>Madonna and Child</h2>
+<div class="meta"><span>2000</span><span>24 × 16 cm</span><span>Metropolitan Museum of Art</span></div>
+<p>Madonna and Child is a depiction of the Virgin and Child painted by Duccio di Buoninsegna, one of the most influential artists of the late 13th and early 14th centuries. The work is celebrated for stylistic innovations that introduced realism into Italian depictions of this subject.</p><p class="fact">Compared to frescoes and to larger, grander altarpieces, the Madonna and Child, a compact work measuring 11×81⁄8 inches, is understood to be an tranquil devotional image. Intimations of this reading appear in the burnt edges at the bottom of the original engaged frame, likely caused by lit candles positioned directly underneath. <a href="https://en.wikipedia.org/wiki/Madonna_and_Child_%28Duccio%2C_Metropolitan%29#Description_and_influences" target="_blank" rel="noopener">Description and influences →</a></p><p class="fact">The emergent spirit of humanism enlivens this painting in several places, the luminous colors applied to the garments, the gentle folds of the fabric, the fine details showing on the underside of the Virgin&#x27;s veil, and the childish reach of the hand of Christ to the Virgin&#x27;s face, whose sorrowful gaze anticipates His grim future. <a href="https://en.wikipedia.org/wiki/Madonna_and_Child_%28Duccio%2C_Metropolitan%29#Aesthetic_influences" target="_blank" rel="noopener">Aesthetic influences →</a></p><p class="fact">As is common for duecento and trecento paintings, the ownership and location of the Madonna and Child before the mid 19th century is unknown. The earliest known owner of the painting was the Russian Count Gregori Stroganoff (1829 to 1910), who reported having found it, unattributed, in a dealer&#x27;s shop. <a href="https://en.wikipedia.org/wiki/Madonna_and_Child_%28Duccio%2C_Metropolitan%29#History_of_ownership" target="_blank" rel="noopener">History of ownership →</a></p>
+<p class="work-attr">Duccio di Buoninsegna · Public domain · <a href="https://commons.wikimedia.org/wiki/File:Duccio%20Di%20Buoninsegna%20-%20Madonna%20col%20Bambino.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+</section>
+<p class="attr">Text: <a href="https://en.wikipedia.org/wiki/Duccio"
+target="_blank" rel="noopener">Wikipedia</a> (CC BY-SA 4.0) ·
+Images: <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a>,
+public domain or Creative Commons (attribution with each work) ·
+Part of <a href="/">The Museum</a> at THEODORA</p>
+<footer class="nap-foot"><p class="credit"><a href="https://stavtheodor.com/">Created by THEODORA Art Advisory</a></p><address class="nap">THEODORA · Stav Theodor, art advisor and consultant<br>Tenafly, New Jersey 07670 · Serving Tenafly, Bergen County, New Jersey and New York City, with projects in Tel Aviv, and online with clients anywhere<br><a href="tel:+12013518367" data-loc="footer">(201) 351-8367</a> · <a href="mailto:stav@stavtheodor.com" data-loc="footer">stav@stavtheodor.com</a> · <a href="https://stavtheodor.com/privacy/">Privacy</a></address></footer>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_phone', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_email', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+</script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target && e.target.closest ? e.target.closest('[data-gallery]') : null;
+  if (b) { location.href = b.getAttribute('data-gallery'); }
+});
+</script>
+</body>
+</html>

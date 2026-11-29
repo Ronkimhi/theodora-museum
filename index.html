@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Museum · A Walkable Map of Art History · THEODORA</title>
+<meta name="description" content="An interactive map of art history from the painted caves to today: 31 periods and walkable 3D galleries of real artworks, from Wikipedia and Commons.">
+<link rel="canonical" href="https://museum.stavtheodor.com/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="The Museum · A Walkable Map of Art History">
+<meta property="og:description" content="Zoom through 40,000 years of art, from the painted caves to the present, open a placard, and walk a gallery in 3D. Sourced entirely from Wikipedia and Wikimedia Commons.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://museum.stavtheodor.com/">
+<meta property="og:image" content="https://stavtheodor.com/og-image.jpg">
+<meta property="og:site_name" content="THEODORA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('museumTheme') || 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="/css/museum-core.css">
+<link rel="stylesheet" href="/css/timeline.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://stavtheodor.com/#org",
+      "name": "THEODORA Art Advisory by Stav Theodor",
+      "alternateName": [
+        "THEODORA",
+        "THEODORA Art Advisory",
+        "THEODORA by Stav Theodor"
+      ],
+      "description": "Fine art advisory and curation led by Stav Theodor in Tenafly, New Jersey: art concept, sourcing, commissions, framing and installation for homes, interior designers, offices, practices, restaurants and hotels across Tenafly, Bergen County, New Jersey, New York City and California, and online with clients anywhere.",
+      "disambiguatingDescription": "THEODORA Art Advisory by Stav Theodor is based in Tenafly, New Jersey, and is not affiliated with Theadora Art Advisory (Los Angeles) or TSG Art Advisory.",
+      "url": "https://stavtheodor.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://stavtheodor.com/images/theodora-logo.png"
+      },
+      "image": [
+        "https://stavtheodor.com/og-home.jpg",
+        "https://stavtheodor.com/images/stav-portrait.jpg"
+      ],
+      "telephone": "+1-201-351-8367",
+      "email": "stav@stavtheodor.com",
+      "founder": {
+        "@id": "https://stavtheodor.com/#stav"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tenafly",
+        "addressRegion": "NJ",
+        "postalCode": "07670",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Tenafly, New Jersey"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bergen County, New Jersey"
+        },
+        {
+          "@type": "State",
+          "name": "New Jersey"
+        },
+        {
+          "@type": "City",
+          "name": "New York City"
+        },
+        {
+          "@type": "State",
+          "name": "California"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+1-201-351-8367",
+        "email": "stav@stavtheodor.com",
+        "availableLanguage": [
+          "English",
+          "Hebrew"
+        ],
+        "areaServed": "US"
+      },
+      "knowsLanguage": [
+        "en",
+        "he"
+      ],
+      "knowsAbout": [
+        "Art advisory",
+        "Art consulting",
+        "Art curation for private homes",
+        "Art curation for interior designers",
+        "Corporate and office art",
+        "Hospitality art",
+        "Art commissions",
+        "Framing and installation",
+        "Contemporary art",
+        "Israeli art"
+      ],
+      "hasMap": "https://www.google.com/maps?cid=607964109580327893",
+      "sameAs": [
+        "https://www.google.com/maps?cid=607964109580327893",
+        "https://www.instagram.com/theodorafineart/",
+        "https://www.facebook.com/profile.php?id=61594952339047",
+        "https://www.youtube.com/@theodorafineart",
+        "https://www.linkedin.com/company/theodora/",
+        "https://www.yelp.com/biz/the-odora-tenafly",
+        "https://www.behance.net/stavtheodor",
+        "https://www.trustpilot.com/review/stavtheodor.com",
+        "https://www.merchantcircle.com/theodora-tenafly-nj",
+        "https://www.alignable.com/tenafly-nj/theodora",
+        "https://www.houzz.com/pro/stav-theodor3/theodora",
+        "https://www.pinterest.com/theodorafineart/",
+        "https://www.manta.com/c/m1hjj31/theodora",
+        "https://nextdoor.com/page/theodora-tenafly-nj/",
+        "https://www.tupalo.co/tenafly-new-jersey/theodora",
+        "https://www.codaworx.com/profile/theodora",
+        "https://artradar.substack.com/"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://stavtheodor.com/#stav",
+      "name": "Stav Theodor",
+      "alternateName": [
+        "Stav Theodor-Kimhi",
+        "Stav Theodor Kimhi"
+      ],
+      "jobTitle": "Art Curator, Art Advisor and Art Consultant",
+      "description": "Art curator and advisor with more than 15 years of experience across museums, galleries and international hospitality. Founder of THEODORA Art Advisory by Stav Theodor in Tenafly, New Jersey.",
+      "url": "https://stavtheodor.com/",
+      "image": "https://stavtheodor.com/images/stav-portrait.jpg",
+      "email": "stav@stavtheodor.com",
+      "telephone": "+1-201-351-8367",
+      "worksFor": {
+        "@id": "https://stavtheodor.com/#org"
+      },
+      "knowsLanguage": [
+        "en",
+        "he"
+      ],
+      "knowsAbout": [
+        "Art curation",
+        "Art advisory",
+        "Contemporary art",
+        "Israeli art",
+        "Hospitality art",
+        "Private art collections"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Ben-Gurion University of the Negev",
+          "url": "https://www.bgu.ac.il/"
+        },
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Tel Aviv University",
+          "url": "https://www.tau.ac.il/"
+        }
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "degree",
+          "name": "M.A. in Art History",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Ben-Gurion University of the Negev"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "certificate",
+          "name": "Diploma in Curatorial and Museum Studies",
+          "recognizedBy": {
+            "@type": "CollegeOrUniversity",
+            "name": "Tel Aviv University"
+          }
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Tenafly",
+        "addressRegion": "NJ",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/stavtheodor/",
+        "https://www.instagram.com/theodorafineart/",
+        "https://substack.com/@stavtheodor",
+        "https://www.artconnect.com/stav-theodor-1o1nKO32412m9IX7qUiHS"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://stavtheodor.com/#site",
+      "name": "THEODORA",
+      "alternateName": [
+        "THEODORA Art Advisory by Stav Theodor",
+        "stavtheodor.com"
+      ],
+      "url": "https://stavtheodor.com/",
+      "description": "Art advisory and curation by Stav Theodor in Tenafly, New Jersey, with Art Radar, weekly exhibition picks for New York, New Jersey and Tel Aviv.",
+      "publisher": {
+        "@id": "https://stavtheodor.com/#org"
+      },
+      "inLanguage": [
+        "en",
+        "he"
+      ]
+    },
+    {
+      "@type": "CollectionPage",
+      "name": "The Museum · A Walkable Map of Art History",
+      "url": "https://museum.stavtheodor.com/",
+      "description": "An interactive timeline of art history with first-person 3D galleries for each artist. Text from Wikipedia (CC BY-SA 4.0), freely licensed images from Wikimedia Commons (public domain or Creative Commons, attribution with each work).",
+      "isPartOf": {
+        "@id": "https://stavtheodor.com/#site"
+      },
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4300MN0Q97"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.webdriver) {
+    gtag('js', new Date());
+    gtag('config', 'G-4300MN0Q97');
+  }
+</script>
+<!-- Microsoft Clarity -->
+<script>
+  if (!navigator.webdriver) {
+    (function(c,l,a,r,i,t,y){
+      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zgafbftl66");
+  }
+</script>
+</head>
+<body class="timeline-page">
+
+<nav class="m-nav">
+  <a class="m-nav-brand" href="https://stavtheodor.com/">THEODORA</a>
+  <span class="m-nav-title">The&nbsp;Museum</span>
+  <div class="m-nav-links">
+    <a href="/artists/">The&nbsp;Collection</a>
+    <a href="https://stavtheodor.com/about/">About</a>
+    <a href="https://stavtheodor.com/#radar">Art&nbsp;Radar</a>
+    <a href="https://stavtheodor.com/privacy/">Privacy</a>
+  </div>
+  <a class="m-nav-call" href="tel:+12013518367" data-loc="header" aria-label="Call THEODORA at (201) 351-8367"><span class="num">(201) 351-8367</span><span class="short">Call</span></a>
+</nav>
+
+<div id="stage" aria-label="Zoomable map of art history" role="application">
+  <header class="canvas-head" aria-hidden="false">
+    <h1>A Walkable Map of Art History</h1>
+    <p>Forty thousand years, thirty-one periods, from the painted caves to the present.<br>
+    Zoom into a period, open a placard, and step inside a gallery.</p>
+    <p class="credit"><a href="https://stavtheodor.com/">Created by THEODORA Art Advisory</a></p>
+  </header>
+  <div id="world"></div>
+</div>
+
+<div class="hud">
+  <button id="filter-btn" class="hud-pill" aria-haspopup="true" aria-expanded="false">Filter&ensp;✦</button>
+  <div class="hud-zoom">
+    <button id="zoom-out" class="hud-pill hud-sq" aria-label="Zoom out">−</button>
+    <button id="zoom-fit" class="hud-pill hud-sq" aria-label="Fit all" title="Fit all">◻</button>
+    <button id="zoom-in" class="hud-pill hud-sq" aria-label="Zoom in">+</button>
+    <button id="theme-btn" class="hud-pill hud-sq" aria-label="Switch theme">☾</button>
+  </div>
+</div>
+<p class="hint" id="hint">Every dot is an artist · zoom in to meet them · step inside their gallery</p>
+
+<div id="filter-panel" class="filter-panel" hidden></div>
+<div id="placard-root"></div>
+
+<noscript>
+  <div style="max-width:640px;margin:80px auto;padding:0 24px;font-family:Georgia,serif;">
+    <h2>The Museum</h2>
+    <p>This interactive map of art history requires JavaScript, but the entire collection
+    is also available as plain HTML: <a href="/artists/">browse all 31 periods, from
+    prehistory to today</a>, or read the <a href="/data/index.json">machine-readable JSON</a>.</p>
+  </div>
+</noscript>
+
+<script type="module" src="/js/timeline/main.js"></script>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target && e.target.closest ? e.target.closest('a[href^="tel:"]') : null;
+  if (!a || typeof window.gtag !== 'function') { return; }
+  window.gtag('event', 'click_phone', { link_location: a.getAttribute('data-loc') || 'page', page_path: location.pathname });
+});
+</script>
+</body>
+</html>

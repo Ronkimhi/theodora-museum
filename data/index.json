@@ -1,0 +1,2405 @@
+{
+ "generated": "2026-07-02",
+ "license": "Text: Wikipedia, CC BY-SA 4.0. Images: Wikimedia Commons (public domain or Creative Commons; attribution on each work).",
+ "periods": [
+  {
+   "id": "prehistoric-art",
+   "name": "Prehistoric Art",
+   "start": -38000,
+   "end": -2000,
+   "summary": "In the history of art, prehistoric art is all art produced in preliterate, prehistorical cultures beginning somewhere in very late geological history, and generally continuing until that culture either develops writing or other methods of record-keeping, or makes significant contact with another culture that has, and that makes some record of major historical events.",
+   "source": "https://en.wikipedia.org/wiki/Prehistoric_art",
+   "lane": 0
+  },
+  {
+   "id": "mesopotamia",
+   "name": "Mesopotamia",
+   "start": -3500,
+   "end": -539,
+   "summary": "The art of Mesopotamia has survived in the record from early hunter-gatherer societies on to the Bronze Age cultures of the Sumerian, Akkadian, Babylonian and Assyrian empires. These empires were later replaced in the Iron Age by the Neo-Assyrian and Neo-Babylonian empires.",
+   "source": "https://en.wikipedia.org/wiki/Art_of_Mesopotamia",
+   "lane": 1
+  },
+  {
+   "id": "ancient-egypt",
+   "name": "Ancient Egypt",
+   "start": -3100,
+   "end": -30,
+   "summary": "Ancient Egyptian art refers to art produced in ancient Egypt between the 6th millennium BC and the 4th century AD, spanning from Prehistoric Egypt until the Christianization of Roman Egypt. It includes paintings, sculptures, drawings on papyrus, faience, jewelry, ivories, architecture, and other art media.",
+   "source": "https://en.wikipedia.org/wiki/Art_of_ancient_Egypt",
+   "lane": 2
+  },
+  {
+   "id": "aegean",
+   "name": "Aegean Art",
+   "start": -3000,
+   "end": -1100,
+   "summary": "Aegean art is art that was created in the lands surrounding, and the islands within, the Aegean Sea during the Bronze Age, that is, until the 11th century BC, before Ancient Greek art.",
+   "source": "https://en.wikipedia.org/wiki/Aegean_art",
+   "lane": 3
+  },
+  {
+   "id": "etruscan",
+   "name": "Etruscan Civilization",
+   "start": -900,
+   "end": -264,
+   "summary": "Etruscan art was produced by the Etruscan civilization in central Italy between the 10th and 1st centuries BC. From around 750 BC it was heavily influenced by Greek art, which was imported by the Etruscans, but always retained distinct characteristics.",
+   "source": "https://en.wikipedia.org/wiki/Etruscan_art",
+   "lane": 0
+  },
+  {
+   "id": "archaic-greece",
+   "name": "Archaic Greece",
+   "start": -700,
+   "end": -480,
+   "summary": "Archaic Greece was the period in Greek history lasting from c. 800 BC to the second Persian invasion of Greece in 480 BC, following the Greek Dark Ages and succeeded by the Classical period.",
+   "source": "https://en.wikipedia.org/wiki/Archaic_Greece",
+   "lane": 3
+  },
+  {
+   "id": "republican-rome",
+   "name": "Republican Rome",
+   "start": -509,
+   "end": -27,
+   "summary": "The Roman Republic was the era of classical Roman civilisation beginning with the overthrow of the Roman Kingdom and ending in 27 BC with the establishment of the Roman Empire following the War of Actium.",
+   "source": "https://en.wikipedia.org/wiki/Roman_Republic",
+   "lane": 1
+  },
+  {
+   "id": "classical-greece",
+   "name": "Classical Greece",
+   "start": -480,
+   "end": -400,
+   "summary": "Classical Greece was a period of around 200 years in Ancient Greece, marked by much of the eastern Aegean and northern regions of Greek culture gaining increased autonomy from the Persian Empire; the peak flourishing of democratic Athens; the First and Second Peloponnesian Wars; the Spartan and then Theban hegemonies; and the expansion of Macedonia under Philip II.",
+   "source": "https://en.wikipedia.org/wiki/Classical_Greece",
+   "lane": 3
+  },
+  {
+   "id": "late-classical-greece",
+   "name": "Late Classical Greece",
+   "start": -400,
+   "end": -323,
+   "summary": "The sculpture of ancient Greece is the main surviving type of fine ancient Greek art as, with the exception of painted ancient Greek pottery, almost no ancient Greek painting survives.",
+   "source": "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture",
+   "lane": 3
+  },
+  {
+   "id": "hellenistic",
+   "name": "Hellenistic Period",
+   "start": -323,
+   "end": -31,
+   "summary": "Hellenistic art is the art of the Hellenistic period generally taken to begin with the death of Alexander the Great in 323 BC and end with the conquest of the Greek world by the Romans, a process well underway by 146 BC, when the Greek mainland was taken, and essentially ending in 30 BC with the conquest of Ptolemaic Egypt following the Battle of Actium.",
+   "source": "https://en.wikipedia.org/wiki/Hellenistic_art",
+   "lane": 3
+  },
+  {
+   "id": "imperial-rome",
+   "name": "Imperial Rome",
+   "start": -27,
+   "end": 130,
+   "summary": "The art of Ancient Rome, and the territories of its Republic and later Empire, includes architecture, painting, sculpture and mosaic work. Luxury objects in metal-work, gem engraving, ivory carvings, and glass are sometimes considered to be minor forms of Roman art, although they were not considered as such at the time.",
+   "source": "https://en.wikipedia.org/wiki/Roman_art",
+   "lane": 0
+  },
+  {
+   "id": "medieval-gothic",
+   "name": "Medieval & Gothic",
+   "start": 1200,
+   "end": 1400,
+   "summary": "Gothic art was a style of medieval art that developed in Northern France out of Romanesque art in the 12th century, led by the concurrent development of Gothic architecture. It spread to all of Western Europe, and much of Northern, Southern and Central Europe, never quite effacing more classical styles in Italy.",
+   "source": "https://en.wikipedia.org/wiki/Gothic_art",
+   "lane": 0
+  },
+  {
+   "id": "early-renaissance",
+   "name": "Early Renaissance",
+   "start": 1400,
+   "end": 1490,
+   "summary": "Italian Renaissance painting is the painting of the period beginning in the late 13th century and flourishing from the early 15th to late 16th centuries, occurring in the Italian Peninsula, which was at that time divided into many political states, some independent but others controlled by external powers.",
+   "source": "https://en.wikipedia.org/wiki/Italian_Renaissance_painting",
+   "lane": 0
+  },
+  {
+   "id": "northern-renaissance",
+   "name": "Northern Renaissance",
+   "start": 1430,
+   "end": 1570,
+   "summary": "The Northern Renaissance was the Renaissance that occurred in Europe north of the Alps, developing later than the Italian Renaissance, and in most respects only beginning in the last years of the 15th century.",
+   "source": "https://en.wikipedia.org/wiki/Northern_Renaissance",
+   "lane": 1
+  },
+  {
+   "id": "high-renaissance",
+   "name": "High Renaissance",
+   "start": 1490,
+   "end": 1530,
+   "summary": "In art history, the High Renaissance was a short period of the most exceptional artistic production in the Italian states, particularly Rome, capital of the Papal States, and in Florence, during the Italian Renaissance.",
+   "source": "https://en.wikipedia.org/wiki/High_Renaissance",
+   "lane": 0
+  },
+  {
+   "id": "mannerism",
+   "name": "Mannerism",
+   "start": 1520,
+   "end": 1600,
+   "summary": "Mannerism is a style in European art that emerged in the later years of the Italian High Renaissance around 1520, spreading by about 1530 and lasting until about the end of the 16th century in Italy, when the Baroque style largely replaced it. Northern Mannerism continued into the early 17th century.",
+   "source": "https://en.wikipedia.org/wiki/Mannerism",
+   "lane": 2
+  },
+  {
+   "id": "baroque",
+   "name": "Baroque",
+   "start": 1600,
+   "end": 1720,
+   "summary": "The Baroque is a Western style of architecture, music, dance, painting, sculpture, poetry, and other arts that flourished from the early 1600s until the 1750s. It followed Renaissance art and Mannerism and preceded the Rococo and Neoclassical styles.",
+   "source": "https://en.wikipedia.org/wiki/Baroque",
+   "lane": 0
+  },
+  {
+   "id": "rococo",
+   "name": "Rococo",
+   "start": 1715,
+   "end": 1780,
+   "summary": "Rococo, less commonly Roccoco, is a Western style of architecture, art, and decoration that emerged in France in the 1730s as a reaction against the Louis XIV style. It is characterized by extensive ornamentation, fluid curves, asymmetry, and a smaller scale designed to foster intimacy.",
+   "source": "https://en.wikipedia.org/wiki/Rococo",
+   "lane": 1
+  },
+  {
+   "id": "neoclassicism",
+   "name": "Neoclassicism",
+   "start": 1760,
+   "end": 1830,
+   "summary": "Neoclassicism, also spelled Neo-classicism, emerged as a Western cultural movement in the decorative and visual arts, literature, theatre, music, and architecture that drew inspiration from the art and culture of classical antiquity.",
+   "source": "https://en.wikipedia.org/wiki/Neoclassicism",
+   "lane": 0
+  },
+  {
+   "id": "romanticism",
+   "name": "Romanticism",
+   "start": 1790,
+   "end": 1850,
+   "summary": "Romanticism was an artistic and intellectual movement that originated in Europe towards the end of the 18th century.",
+   "source": "https://en.wikipedia.org/wiki/Romanticism",
+   "lane": 1
+  },
+  {
+   "id": "realism",
+   "name": "Realism",
+   "start": 1840,
+   "end": 1880,
+   "summary": "Realism was an artistic movement that emerged in France in the 1840s. Realists rejected Romanticism, which had dominated French literature and art since the early 19th century.",
+   "source": "https://en.wikipedia.org/wiki/Realism_%28art_movement%29",
+   "lane": 0
+  },
+  {
+   "id": "impressionism",
+   "name": "Impressionism",
+   "start": 1860,
+   "end": 1890,
+   "summary": "Impressionism was a 19th-century art movement characterised by visible brush strokes, open composition, emphasis on accurate depiction of light in its changing qualities, ordinary subject matter, unusual visual angles, and inclusion of movement as a crucial element of human perception and experience.",
+   "source": "https://en.wikipedia.org/wiki/Impressionism",
+   "lane": 1
+  },
+  {
+   "id": "symbolism-art-nouveau",
+   "name": "Symbolism & Art Nouveau",
+   "start": 1880,
+   "end": 1915,
+   "summary": "Symbolism was a late 19th-century art movement of French and Belgian origin in poetry and other arts seeking to represent absolute truths symbolically through language and metaphorical images, mainly as a reaction against naturalism and realism.",
+   "source": "https://en.wikipedia.org/wiki/Symbolism_%28movement%29",
+   "lane": 0
+  },
+  {
+   "id": "post-impressionism",
+   "name": "Post-Impressionism",
+   "start": 1885,
+   "end": 1910,
+   "summary": "Post-Impressionism was a predominantly French art movement which developed roughly between 1886 and 1905, from the last Impressionist exhibition to the birth of Fauvism. Post-Impressionism emerged as a reaction against Impressionists' concern for the naturalistic depiction of light and colour.",
+   "source": "https://en.wikipedia.org/wiki/Post-Impressionism",
+   "lane": 2
+  },
+  {
+   "id": "expressionism",
+   "name": "Expressionism",
+   "start": 1905,
+   "end": 1935,
+   "summary": "Expressionism is a modernist movement, initially in poetry and painting, originating in Northern Europe around the beginning of the 20th century. Its typical trait is to present the world solely from a subjective perspective, distorting it radically for emotional effect in order to evoke moods or ideas.",
+   "source": "https://en.wikipedia.org/wiki/Expressionism",
+   "lane": 1
+  },
+  {
+   "id": "cubism",
+   "name": "Cubism",
+   "start": 1907,
+   "end": 1925,
+   "summary": "Cubism is an early-20th-century avant-garde art movement which began in Paris. It revolutionized painting and the visual arts, and sparked artistic innovations in music, ballet, literature, and architecture.",
+   "source": "https://en.wikipedia.org/wiki/Cubism",
+   "lane": 3
+  },
+  {
+   "id": "early-abstraction",
+   "name": "Early Abstraction",
+   "start": 1910,
+   "end": 1944,
+   "summary": "Abstract art uses visual language of shape, form, color, and line to create a composition which may exist with a degree of independence from visual references in the world. Abstract art, non-figurative art, non-objective art, and non-representational art are all closely related terms.",
+   "source": "https://en.wikipedia.org/wiki/Abstract_art",
+   "lane": 2
+  },
+  {
+   "id": "surrealism",
+   "name": "Surrealism",
+   "start": 1924,
+   "end": 1966,
+   "summary": "Surrealism is an art and cultural movement that developed in Europe in the aftermath of World War I in which artists aimed to allow the unconscious mind to express itself, often resulting in the depiction of illogical or dreamlike scenes and ideas.",
+   "source": "https://en.wikipedia.org/wiki/Surrealism",
+   "lane": 0
+  },
+  {
+   "id": "abstract-expressionism",
+   "name": "Abstract Expressionism",
+   "start": 1943,
+   "end": 1965,
+   "summary": "Abstract expressionism in the United States emerged as a distinct art movement in the aftermath of World War II and gained mainstream acceptance in the 1950s, a shift from the American social realism of the 1930s influenced by the Great Depression and Mexican muralists.",
+   "source": "https://en.wikipedia.org/wiki/Abstract_expressionism",
+   "lane": 1
+  },
+  {
+   "id": "pop-art",
+   "name": "Pop Art",
+   "start": 1955,
+   "end": 1975,
+   "summary": "Pop art is an art movement that emerged in the United Kingdom and the United States during the mid-to late 1950s.",
+   "source": "https://en.wikipedia.org/wiki/Pop_art",
+   "lane": 2
+  },
+  {
+   "id": "contemporary",
+   "name": "Contemporary",
+   "start": 1975,
+   "end": 2026,
+   "summary": "Contemporary art is generally art created from the 1970s onwards. Contemporary artists work in a globally influenced, culturally diverse, and technologically advancing world.",
+   "source": "https://en.wikipedia.org/wiki/Contemporary_art",
+   "lane": 0
+  }
+ ],
+ "artists": [
+  {
+   "slug": "chauvet-cave",
+   "name": "Chauvet Cave",
+   "born": -34500,
+   "died": null,
+   "activeStart": -34500,
+   "activeEnd": -34500,
+   "periods": [
+    "prehistoric-art"
+   ],
+   "oneLiner": "cave in France",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg/330px-Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg"
+  },
+  {
+   "slug": "cave-of-altamira",
+   "name": "Cave of Altamira",
+   "born": -34000,
+   "died": -13000,
+   "activeStart": -34000,
+   "activeEnd": -13000,
+   "periods": [
+    "prehistoric-art"
+   ],
+   "oneLiner": "cave with prehistoric paintings in Spain",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/330px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+  },
+  {
+   "slug": "venus-of-willendorf",
+   "name": "Venus of Willendorf",
+   "born": -28000,
+   "died": null,
+   "activeStart": -28000,
+   "activeEnd": -28000,
+   "periods": [
+    "prehistoric-art"
+   ],
+   "oneLiner": "prehistoric figurine from Austria",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Venus_von_Willendorf_01.jpg/330px-Venus_von_Willendorf_01.jpg"
+  },
+  {
+   "slug": "lascaux",
+   "name": "Lascaux",
+   "born": -15000,
+   "died": null,
+   "activeStart": -15000,
+   "activeEnd": -15000,
+   "periods": [
+    "prehistoric-art"
+   ],
+   "oneLiner": "cave in southwestern France famous for its Paleolithic cave paintings",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Lascaux_painting.jpg/330px-Lascaux_painting.jpg"
+  },
+  {
+   "slug": "stonehenge",
+   "name": "Stonehenge",
+   "born": -3000,
+   "died": -2000,
+   "activeStart": -3000,
+   "activeEnd": -2000,
+   "periods": [
+    "prehistoric-art"
+   ],
+   "oneLiner": "Neolithic henge monument in Amesbury, Wiltshire, England, UK",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/330px-Stonehenge2007_07_30.jpg"
+  },
+  {
+   "slug": "sumer",
+   "name": "Sumer",
+   "born": -4500,
+   "died": -1900,
+   "activeStart": -3500,
+   "activeEnd": -1900,
+   "periods": [
+    "mesopotamia"
+   ],
+   "oneLiner": "ancient Mesopotamian civilization from 5500 to 1800 BC",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sumer_satellite_map.jpg/330px-Sumer_satellite_map.jpg"
+  },
+  {
+   "slug": "akkadian-empire",
+   "name": "Akkadian Empire",
+   "born": -2334,
+   "died": -2154,
+   "activeStart": -2334,
+   "activeEnd": -2154,
+   "periods": [
+    "mesopotamia"
+   ],
+   "oneLiner": "ancient empire in the Mesopotamia (2334–2154 BC)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Empire_akkad.svg/330px-Empire_akkad.svg.png"
+  },
+  {
+   "slug": "babylon",
+   "name": "Babylon",
+   "born": -1894,
+   "died": -539,
+   "activeStart": -1894,
+   "activeEnd": -539,
+   "periods": [
+    "mesopotamia"
+   ],
+   "oneLiner": "capital city of Babylonia and an archaeological site in modern-day Iraq",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Ishtar_Gate.jpg/330px-Ishtar_Gate.jpg"
+  },
+  {
+   "slug": "assyria",
+   "name": "Assyria",
+   "born": -2025,
+   "died": -609,
+   "activeStart": -2025,
+   "activeEnd": -609,
+   "periods": [
+    "mesopotamia"
+   ],
+   "oneLiner": "major Mesopotamian East Semitic kingdom",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Ashur_symbol_Nimrud.png/330px-Ashur_symbol_Nimrud.png"
+  },
+  {
+   "slug": "giza-pyramids",
+   "name": "Giza pyramid complex",
+   "born": -2600,
+   "died": -2500,
+   "activeStart": -2600,
+   "activeEnd": -2500,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "archaeological site on the Giza Plateau, Egypt",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/330px-Pyramids_of_the_Giza_Necropolis.jpg"
+  },
+  {
+   "slug": "khafre-enthroned",
+   "name": "Khafre Enthroned",
+   "born": -2570,
+   "died": null,
+   "activeStart": -2570,
+   "activeEnd": -2570,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "funerary statue in the Egyptian Museum in Cairo",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kairo_Museum_Sitzstatue_Chephren_06.jpg/330px-Kairo_Museum_Sitzstatue_Chephren_06.jpg"
+  },
+  {
+   "slug": "the-seated-scribe",
+   "name": "The Seated Scribe",
+   "born": -2450,
+   "died": null,
+   "activeStart": -2450,
+   "activeEnd": -2450,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "statue depicting a scribe with crossed legs and writing tools ready",
+   "hasGallery": true,
+   "paintingCount": 8,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg/330px-Le_Scribe_accroupi_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_%C3%A9gyptiennes_E_3023.jpg"
+  },
+  {
+   "slug": "karnak",
+   "name": "Karnak",
+   "born": -2000,
+   "died": -300,
+   "activeStart": -2000,
+   "activeEnd": -300,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "ancient Egyptian temple complex",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Temple_de_Louxor_68.jpg/330px-Temple_de_Louxor_68.jpg"
+  },
+  {
+   "slug": "book-of-the-dead",
+   "name": "Book of the Dead",
+   "born": -1550,
+   "died": -50,
+   "activeStart": -1550,
+   "activeEnd": -50,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "ancient Egyptian funerary text",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg/330px-El_pesado_del_coraz%C3%B3n_en_el_Papiro_de_Hunefer.jpg"
+  },
+  {
+   "slug": "nefertiti-bust",
+   "name": "Nefertiti Bust",
+   "born": -1345,
+   "died": null,
+   "activeStart": -1345,
+   "activeEnd": -1345,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "Bust of Queen Nefertiti from the Amarna Period in the Neues Museum, Berlin",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Nofretete_Neues_Museum.jpg/330px-Nofretete_Neues_Museum.jpg"
+  },
+  {
+   "slug": "abu-simbel",
+   "name": "Abu Simbel",
+   "born": -1264,
+   "died": -1244,
+   "activeStart": -1264,
+   "activeEnd": -1244,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "UNESCO World Heritage Site in southern Egypt",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/330px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg"
+  },
+  {
+   "slug": "statue-of-ramesses-ii",
+   "name": "Statue of Ramesses II",
+   "born": -1250,
+   "died": null,
+   "activeStart": -1250,
+   "activeEnd": -1250,
+   "periods": [
+    "ancient-egypt"
+   ],
+   "oneLiner": "ancient Egyptian red granite statue found in 1882 which is presented nowadays in the Grand Egyptian Museum of al-Giza, Egypt",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Grand_Egyptian_Museum_2019-11-07d.jpg/330px-Grand_Egyptian_Museum_2019-11-07d.jpg"
+  },
+  {
+   "slug": "minoan-civilization",
+   "name": "Minoan civilization",
+   "born": -3100,
+   "died": -1100,
+   "activeStart": -3100,
+   "activeEnd": -1450,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "Bronze Age civilization flourishing on Crete and other Aegean islands from c. 2600 to 1100 BC",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Map_Minoan_Crete-en.svg/330px-Map_Minoan_Crete-en.svg.png"
+  },
+  {
+   "slug": "knossos",
+   "name": "Knossos",
+   "born": -1950,
+   "died": -1350,
+   "activeStart": -1950,
+   "activeEnd": -1350,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "ancient Minoan through Roman administrative center and city",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Crete_integrated_map-en.svg/330px-Crete_integrated_map-en.svg.png"
+  },
+  {
+   "slug": "mycenaean-greece",
+   "name": "Mycenaean Greece",
+   "born": -1750,
+   "died": -1050,
+   "activeStart": -1750,
+   "activeEnd": -1050,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "late Bronze Age Greek civilization",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Mycenaean_World_en.png/330px-Mycenaean_World_en.png"
+  },
+  {
+   "slug": "mask-of-agamemnon",
+   "name": "Mask of Agamemnon",
+   "born": -1550,
+   "died": null,
+   "activeStart": -1550,
+   "activeEnd": -1550,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "gold funeral mask discovered at the ancient Greek site of Mycenae",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Athens_%E2%80%94_Mask_of_Agamemnon.jpg/330px-Athens_%E2%80%94_Mask_of_Agamemnon.jpg"
+  },
+  {
+   "slug": "bull-leaping-fresco",
+   "name": "Bull-Leaping Fresco",
+   "born": -1450,
+   "died": null,
+   "activeStart": -1450,
+   "activeEnd": -1450,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "Minoan mural painting from Knossos, Crete",
+   "hasGallery": true,
+   "paintingCount": 9,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Knossos_bull_leaping_fresco.jpg/330px-Knossos_bull_leaping_fresco.jpg"
+  },
+  {
+   "slug": "lion-gate",
+   "name": "Lion Gate",
+   "born": -1250,
+   "died": null,
+   "activeStart": -1250,
+   "activeEnd": -1250,
+   "periods": [
+    "aegean"
+   ],
+   "oneLiner": "main entrance of the Bronze Age citadel of Mycenae",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Lion_Gate_-_Mycenae_by_Joy_of_Museums.jpg/330px-Lion_Gate_-_Mycenae_by_Joy_of_Museums.jpg"
+  },
+  {
+   "slug": "sarcophagus-of-the-spouses",
+   "name": "Sarcophagus of the Spouses",
+   "born": -530,
+   "died": -520,
+   "activeStart": -530,
+   "activeEnd": -520,
+   "periods": [
+    "etruscan"
+   ],
+   "oneLiner": "Etruscan sarcophagus in the National Etruscan Museum",
+   "hasGallery": true,
+   "paintingCount": 8,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Sarcophagus_of_the_Spouses_from_Villa_Giulia_in_Rome.jpg/330px-Sarcophagus_of_the_Spouses_from_Villa_Giulia_in_Rome.jpg"
+  },
+  {
+   "slug": "apollo-of-veii",
+   "name": "Apollo of Veii",
+   "born": -510,
+   "died": -500,
+   "activeStart": -510,
+   "activeEnd": -500,
+   "periods": [
+    "etruscan"
+   ],
+   "oneLiner": "Late 6th century BC painted terracotta Etruscan statue of Apollo",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/6/69/GiorcesVeiiApollo1.jpg"
+  },
+  {
+   "slug": "tomb-of-the-leopards",
+   "name": "Tomb of the Leopards",
+   "born": -473,
+   "died": null,
+   "activeStart": -473,
+   "activeEnd": -473,
+   "periods": [
+    "etruscan"
+   ],
+   "oneLiner": "Etruscan burial complex",
+   "hasGallery": true,
+   "paintingCount": 8,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Monterozzi_necropolis_%E2%80%94_Tomb_of_the_Leopards.jpg/330px-Monterozzi_necropolis_%E2%80%94_Tomb_of_the_Leopards.jpg"
+  },
+  {
+   "slug": "chimera-of-arezzo",
+   "name": "Chimera of Arezzo",
+   "born": -400,
+   "died": null,
+   "activeStart": -400,
+   "activeEnd": -400,
+   "periods": [
+    "etruscan"
+   ],
+   "oneLiner": "ancient Etruscan artwork",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Chimera_d%27arezzo%2C_fi%2C_04.JPG/330px-Chimera_d%27arezzo%2C_fi%2C_04.JPG"
+  },
+  {
+   "slug": "kouros",
+   "name": "Kouros",
+   "born": -615,
+   "died": -485,
+   "activeStart": -615,
+   "activeEnd": -485,
+   "periods": [
+    "archaic-greece"
+   ],
+   "oneLiner": "free-standing ancient Greek sculpture depicting a young man",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Kouros_anavissos.jpg/330px-Kouros_anavissos.jpg"
+  },
+  {
+   "slug": "kore",
+   "name": "Kore (sculpture)",
+   "born": -600,
+   "died": -480,
+   "activeStart": -600,
+   "activeEnd": -480,
+   "periods": [
+    "archaic-greece"
+   ],
+   "oneLiner": "ancient Greek statue of a woman of the Archaic period",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": null
+  },
+  {
+   "slug": "black-figure-pottery",
+   "name": "Black-figure pottery",
+   "born": -700,
+   "died": -530,
+   "activeStart": -700,
+   "activeEnd": -530,
+   "periods": [
+    "archaic-greece"
+   ],
+   "oneLiner": "style of painting on ancient Greek vases",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Herakles_Geryon_Staatliche_Antikensammlungen_1379.jpg/330px-Herakles_Geryon_Staatliche_Antikensammlungen_1379.jpg"
+  },
+  {
+   "slug": "red-figure-pottery",
+   "name": "Red-figure pottery",
+   "born": -520,
+   "died": -300,
+   "activeStart": -520,
+   "activeEnd": -480,
+   "periods": [
+    "archaic-greece"
+   ],
+   "oneLiner": "ancient Greek pottery style",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Cup_Apatouria_Louvre_G138.jpg/330px-Cup_Apatouria_Louvre_G138.jpg"
+  },
+  {
+   "slug": "phidias",
+   "name": "Phidias",
+   "born": -480,
+   "died": -430,
+   "activeStart": -480,
+   "activeEnd": -430,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "Greek sculptor, painter and architect (c.480–430 BC)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg/330px-The_Sculptor_Phidias-Ny_Carlsberg_Glyptotek.jpg"
+  },
+  {
+   "slug": "polykleitos",
+   "name": "Polykleitos",
+   "born": -490,
+   "died": -420,
+   "activeStart": -460,
+   "activeEnd": -410,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "fifth century BCE Greek sculptor",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": null
+  },
+  {
+   "slug": "myron",
+   "name": "Myron",
+   "born": -500,
+   "died": -500,
+   "activeStart": -470,
+   "activeEnd": -440,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "Athenian sculptor, 5th century BC",
+   "hasGallery": true,
+   "paintingCount": 9,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Discobolus_side_2.jpg/330px-Discobolus_side_2.jpg"
+  },
+  {
+   "slug": "parthenon",
+   "name": "Parthenon",
+   "born": -447,
+   "died": -432,
+   "activeStart": -447,
+   "activeEnd": -432,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "former temple of Athena on the Athenian Acropolis, Greece",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/The_Parthenon_in_Athens.jpg/330px-The_Parthenon_in_Athens.jpg"
+  },
+  {
+   "slug": "discobolus",
+   "name": "Discobolus",
+   "born": -460,
+   "died": null,
+   "activeStart": -460,
+   "activeEnd": -460,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "lost sculpture by Myron known through several copies",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos%2C_2nd_century_CE_%28Glyptothek_Munich%29.jpg/330px-Roman_bronze_copy_of_Myron%E2%80%99s_Discobolos%2C_2nd_century_CE_%28Glyptothek_Munich%29.jpg"
+  },
+  {
+   "slug": "doryphoros",
+   "name": "Doryphoros",
+   "born": -440,
+   "died": null,
+   "activeStart": -440,
+   "activeEnd": -440,
+   "periods": [
+    "classical-greece"
+   ],
+   "oneLiner": "lost statue by Polykleitos / type of statue",
+   "hasGallery": true,
+   "paintingCount": 7,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/02_10_2024_Photo_Paolo_Villa-Napoli-mann-Museo_Archeologico-FO232526tris-Arte_Greca_copia_romana-Policleto_Doriforo_Polykleitos_Doryphoros_from_Pompeii-marmo_marble_carrara.jpg/330px-thumbnail.jpg"
+  },
+  {
+   "slug": "praxiteles",
+   "name": "Praxiteles",
+   "born": -395,
+   "died": -330,
+   "activeStart": -375,
+   "activeEnd": -335,
+   "periods": [
+    "late-classical-greece"
+   ],
+   "oneLiner": "Attic sculptor",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Leaning_satyr_Musei_Capitolini_MC739.jpg/330px-Leaning_satyr_Musei_Capitolini_MC739.jpg"
+  },
+  {
+   "slug": "scopas",
+   "name": "Scopas",
+   "born": -395,
+   "died": -350,
+   "activeStart": -380,
+   "activeEnd": -330,
+   "periods": [
+    "late-classical-greece"
+   ],
+   "oneLiner": "Greek sculptor (394 BC–349 BC)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/NAMA_Hygie.jpg/330px-NAMA_Hygie.jpg"
+  },
+  {
+   "slug": "lysippos",
+   "name": "Lysippos",
+   "born": -390,
+   "died": -300,
+   "activeStart": -365,
+   "activeEnd": -325,
+   "periods": [
+    "late-classical-greece"
+   ],
+   "oneLiner": "4th-century BC Greek sculptor",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Statue_base_with_signature_of_Lysippos%2C_Corinth_%28inv._I_29%3B_Corinth_VIII.1%2C_34%29.jpg/330px-Statue_base_with_signature_of_Lysippos%2C_Corinth_%28inv._I_29%3B_Corinth_VIII.1%2C_34%29.jpg"
+  },
+  {
+   "slug": "aphrodite-of-knidos",
+   "name": "Aphrodite of Knidos",
+   "born": -360,
+   "died": null,
+   "activeStart": -360,
+   "activeEnd": -360,
+   "periods": [
+    "late-classical-greece"
+   ],
+   "oneLiner": "lost sculpture by the Greek sculptor Praxiteles of Athens",
+   "hasGallery": true,
+   "paintingCount": 8,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Cnidus_Aphrodite_Altemps_Inv8619.jpg/330px-Cnidus_Aphrodite_Altemps_Inv8619.jpg"
+  },
+  {
+   "slug": "apoxyomenos",
+   "name": "Apoxyomenos",
+   "born": -330,
+   "died": null,
+   "activeStart": -330,
+   "activeEnd": -330,
+   "periods": [
+    "late-classical-greece"
+   ],
+   "oneLiner": "sculpture by Lysippos",
+   "hasGallery": true,
+   "paintingCount": 4,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Apoxyomenos_Pio-Clementino_Inv1185_n2.jpg/330px-Apoxyomenos_Pio-Clementino_Inv1185_n2.jpg"
+  },
+  {
+   "slug": "dying-gaul",
+   "name": "Dying Gaul",
+   "born": -230,
+   "died": -220,
+   "activeStart": -230,
+   "activeEnd": -220,
+   "periods": [
+    "hellenistic"
+   ],
+   "oneLiner": "sculpture",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dying_gaul.jpg/330px-Dying_gaul.jpg"
+  },
+  {
+   "slug": "winged-victory-of-samothrace",
+   "name": "Winged Victory of Samothrace",
+   "born": -200,
+   "died": -190,
+   "activeStart": -200,
+   "activeEnd": -190,
+   "periods": [
+    "hellenistic"
+   ],
+   "oneLiner": "statue from Samothrace, Greece in the Louvre, Paris, France",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg/330px-Victoire_de_Samothrace_-_Musee_du_Louvre_-_20190812.jpg"
+  },
+  {
+   "slug": "pergamon-altar",
+   "name": "Pergamon Altar",
+   "born": -180,
+   "died": -160,
+   "activeStart": -180,
+   "activeEnd": -160,
+   "periods": [
+    "hellenistic"
+   ],
+   "oneLiner": "ancient Greek building from Pergamon, today in the Antikensammlung Berlin",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Pergamon_Museum_in_Berlin.jpg/330px-Pergamon_Museum_in_Berlin.jpg"
+  },
+  {
+   "slug": "venus-de-milo",
+   "name": "Venus de Milo",
+   "born": -150,
+   "died": -125,
+   "activeStart": -150,
+   "activeEnd": -125,
+   "periods": [
+    "hellenistic"
+   ],
+   "oneLiner": "ancient Greek marble statue of a woman",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Front_views_of_the_Venus_de_Milo.jpg/330px-Front_views_of_the_Venus_de_Milo.jpg"
+  },
+  {
+   "slug": "laocoon-and-his-sons",
+   "name": "Laocoön and His Sons",
+   "born": null,
+   "died": null,
+   "activeStart": -100,
+   "activeEnd": -31,
+   "periods": [
+    "hellenistic"
+   ],
+   "oneLiner": "sculpture in the Museo Pio-Clementino",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Laoco%C3%B6n_and_his_sons_group.jpg/330px-Laoco%C3%B6n_and_his_sons_group.jpg"
+  },
+  {
+   "slug": "verism",
+   "name": "Verism",
+   "born": null,
+   "died": null,
+   "activeStart": -150,
+   "activeEnd": -27,
+   "periods": [
+    "republican-rome"
+   ],
+   "oneLiner": "artistic preference of contemporary everyday subject matter",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Head_old_Roman_Glyptothek_Munich_320.jpg/330px-Head_old_Roman_Glyptothek_Munich_320.jpg"
+  },
+  {
+   "slug": "capitoline-brutus",
+   "name": "Capitoline Brutus",
+   "born": -300,
+   "died": null,
+   "activeStart": -300,
+   "activeEnd": -300,
+   "periods": [
+    "republican-rome"
+   ],
+   "oneLiner": "ancient Roman bronze bust",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Capitoline_Brutus_Musei_Capitolini_MC1183_04.jpg/330px-Capitoline_Brutus_Musei_Capitolini_MC1183_04.jpg"
+  },
+  {
+   "slug": "togatus-barberini",
+   "name": "Togatus Barberini",
+   "born": -75,
+   "died": null,
+   "activeStart": -75,
+   "activeEnd": -75,
+   "periods": [
+    "republican-rome"
+   ],
+   "oneLiner": "Roman marble sculpture",
+   "hasGallery": true,
+   "paintingCount": 2,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Togato_Barberini.jpg/330px-Togato_Barberini.jpg"
+  },
+  {
+   "slug": "augustus-of-prima-porta",
+   "name": "Augustus of Prima Porta",
+   "born": 15,
+   "died": null,
+   "activeStart": 15,
+   "activeEnd": 15,
+   "periods": [
+    "imperial-rome"
+   ],
+   "oneLiner": "Ancient Roman sculpture of the emperor Augustus",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Augustus_of_Prima_Porta.jpg/330px-Augustus_of_Prima_Porta.jpg"
+  },
+  {
+   "slug": "ara-pacis",
+   "name": "Ara Pacis",
+   "born": -13,
+   "died": -9,
+   "activeStart": -13,
+   "activeEnd": -9,
+   "periods": [
+    "imperial-rome"
+   ],
+   "oneLiner": "ancient Roman monument in Rome",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Ara_Pacis_%28SW%29.jpg/330px-Ara_Pacis_%28SW%29.jpg"
+  },
+  {
+   "slug": "colosseum",
+   "name": "Colosseum",
+   "born": 70,
+   "died": 80,
+   "activeStart": 70,
+   "activeEnd": 80,
+   "periods": [
+    "imperial-rome"
+   ],
+   "oneLiner": "ancient Roman amphitheatre, a landmark of Rome, Italy",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/330px-Colosseo_2020.jpg"
+  },
+  {
+   "slug": "trajans-column",
+   "name": "Trajan's Column",
+   "born": 107,
+   "died": 113,
+   "activeStart": 107,
+   "activeEnd": 113,
+   "periods": [
+    "imperial-rome"
+   ],
+   "oneLiner": "ancient Roman victory column, a landmark of Rome, Italy",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Trajan%27s_Column_HD.jpg/330px-Trajan%27s_Column_HD.jpg"
+  },
+  {
+   "slug": "pantheon-rome",
+   "name": "Pantheon, Rome",
+   "born": 113,
+   "died": 125,
+   "activeStart": 113,
+   "activeEnd": 125,
+   "periods": [
+    "imperial-rome"
+   ],
+   "oneLiner": "ancient Roman temple in Rome, Italy",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Pantheon_%28Rome%29_-_Right_side_and_front.jpg/330px-Pantheon_%28Rome%29_-_Right_side_and_front.jpg"
+  },
+  {
+   "slug": "cimabue",
+   "name": "Cimabue",
+   "born": 1240,
+   "died": 1302,
+   "activeStart": 1260,
+   "activeEnd": 1302,
+   "periods": [
+    "medieval-gothic"
+   ],
+   "oneLiner": "Italian artist (1240–1302)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/ce/CimabueSantaMariaNovella.jpg"
+  },
+  {
+   "slug": "duccio",
+   "name": "Duccio",
+   "born": 1255,
+   "died": 1319,
+   "activeStart": 1275,
+   "activeEnd": 1319,
+   "periods": [
+    "medieval-gothic"
+   ],
+   "oneLiner": "Italian painter",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg/330px-Duccio_di_Buoninsegna%2C_Rucellai_Madonna%2C_after_1285%2C_Uffiz.jpg"
+  },
+  {
+   "slug": "giotto",
+   "name": "Giotto",
+   "born": 1267,
+   "died": 1337,
+   "activeStart": 1287,
+   "activeEnd": 1337,
+   "periods": [
+    "medieval-gothic"
+   ],
+   "oneLiner": "Italian painter and architect (c. 1267–1337)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Giotto%2C_Santa_Maria_Novella.jpg/330px-Giotto%2C_Santa_Maria_Novella.jpg"
+  },
+  {
+   "slug": "simone-martini",
+   "name": "Simone Martini",
+   "born": 1284,
+   "died": 1344,
+   "activeStart": 1304,
+   "activeEnd": 1344,
+   "periods": [
+    "medieval-gothic"
+   ],
+   "oneLiner": "Italian painter",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Simone_Martini_-_Frontispice_du_Virgile.jpg/330px-Simone_Martini_-_Frontispice_du_Virgile.jpg"
+  },
+  {
+   "slug": "fra-angelico",
+   "name": "Fra Angelico",
+   "born": 1400,
+   "died": 1455,
+   "activeStart": 1420,
+   "activeEnd": 1455,
+   "periods": [
+    "early-renaissance"
+   ],
+   "oneLiner": "Italian Early Renaissance painter",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Fra_Angelico_portrait.jpg/330px-Fra_Angelico_portrait.jpg"
+  },
+  {
+   "slug": "masaccio",
+   "name": "Masaccio",
+   "born": 1401,
+   "died": 1428,
+   "activeStart": 1421,
+   "activeEnd": 1428,
+   "periods": [
+    "early-renaissance"
+   ],
+   "oneLiner": "Italian painter (1401-1428)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/9/96/Masaccio_Self_Portrait.jpg"
+  },
+  {
+   "slug": "piero-della-francesca",
+   "name": "Piero della Francesca",
+   "born": 1415,
+   "died": 1492,
+   "activeStart": 1435,
+   "activeEnd": 1492,
+   "periods": [
+    "early-renaissance"
+   ],
+   "oneLiner": "Italian painter and mathematician (c. 1416–1492)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Delle_vite_de%27_pi%C3%B9_eccellenti_pittori%2C_scultori%2C_et_architetti_%281648%29_%2814799608033%29.jpg/330px-Delle_vite_de%27_pi%C3%B9_eccellenti_pittori%2C_scultori%2C_et_architetti_%281648%29_%2814799608033%29.jpg"
+  },
+  {
+   "slug": "sandro-botticelli",
+   "name": "Sandro Botticelli",
+   "born": 1445,
+   "died": 1510,
+   "activeStart": 1465,
+   "activeEnd": 1510,
+   "periods": [
+    "early-renaissance"
+   ],
+   "oneLiner": "Italian painter (1445–1510)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Sandro_Botticelli_083.jpg/330px-Sandro_Botticelli_083.jpg"
+  },
+  {
+   "slug": "jan-van-eyck",
+   "name": "Jan van Eyck",
+   "born": 1390,
+   "died": 1441,
+   "activeStart": 1410,
+   "activeEnd": 1441,
+   "periods": [
+    "northern-renaissance"
+   ],
+   "oneLiner": "Flemish painter (c.1390–1441)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/330px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg"
+  },
+  {
+   "slug": "hieronymus-bosch",
+   "name": "Hieronymus Bosch",
+   "born": 1450,
+   "died": 1516,
+   "activeStart": 1470,
+   "activeEnd": 1516,
+   "periods": [
+    "northern-renaissance"
+   ],
+   "oneLiner": "Dutch painter (c. 1450–1516)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Jheronimus_Bosch_%28cropped%29.jpg/330px-Jheronimus_Bosch_%28cropped%29.jpg"
+  },
+  {
+   "slug": "albrecht-durer",
+   "name": "Albrecht Dürer",
+   "born": 1471,
+   "died": 1528,
+   "activeStart": 1491,
+   "activeEnd": 1528,
+   "periods": [
+    "northern-renaissance"
+   ],
+   "oneLiner": "German painter, printmaker, mathematician, and theorist (1471-1528)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/330px-D%C3%BCrer_Alte_Pinakothek.jpg"
+  },
+  {
+   "slug": "hans-holbein",
+   "name": "Hans Holbein the Younger",
+   "born": 1497,
+   "died": 1543,
+   "activeStart": 1517,
+   "activeEnd": 1543,
+   "periods": [
+    "northern-renaissance"
+   ],
+   "oneLiner": "German artist and printmaker (1497–1543)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Hans_Holbein_the_Younger%2C_self-portrait.jpg/330px-Hans_Holbein_the_Younger%2C_self-portrait.jpg"
+  },
+  {
+   "slug": "pieter-bruegel",
+   "name": "Pieter Bruegel the Elder",
+   "born": 1525,
+   "died": 1569,
+   "activeStart": 1545,
+   "activeEnd": 1569,
+   "periods": [
+    "northern-renaissance"
+   ],
+   "oneLiner": "Flemish painter (1526–1569)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer%2C_ca._1566_-_Google_Art_Project.jpg/330px-Pieter_Bruegel_the_Elder_-_The_Painter_and_the_Buyer%2C_ca._1566_-_Google_Art_Project.jpg"
+  },
+  {
+   "slug": "leonardo-da-vinci",
+   "name": "Leonardo da Vinci",
+   "born": 1452,
+   "died": 1519,
+   "activeStart": 1472,
+   "activeEnd": 1519,
+   "periods": [
+    "high-renaissance"
+   ],
+   "oneLiner": "Italian Renaissance polymath (1452−1519)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Francesco_Melzi_-_Portrait_of_Leonardo.png/330px-Francesco_Melzi_-_Portrait_of_Leonardo.png"
+  },
+  {
+   "slug": "michelangelo",
+   "name": "Michelangelo",
+   "born": 1475,
+   "died": 1564,
+   "activeStart": 1495,
+   "activeEnd": 1564,
+   "periods": [
+    "high-renaissance"
+   ],
+   "oneLiner": "Italian artist and architect (1475-1564)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/330px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg"
+  },
+  {
+   "slug": "raphael",
+   "name": "Raphael",
+   "born": 1483,
+   "died": 1520,
+   "activeStart": 1503,
+   "activeEnd": 1520,
+   "periods": [
+    "high-renaissance"
+   ],
+   "oneLiner": "Italian painter and architect (1483–1520)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Raffaello_Sanzio.jpg/330px-Raffaello_Sanzio.jpg"
+  },
+  {
+   "slug": "titian",
+   "name": "Titian",
+   "born": 1488,
+   "died": 1576,
+   "activeStart": 1508,
+   "activeEnd": 1576,
+   "periods": [
+    "high-renaissance",
+    "mannerism"
+   ],
+   "oneLiner": "Italian painter (c.1490–1576)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Titian_-_Self-portrait_%28Museo_del_Prado%29.jpg/330px-Titian_-_Self-portrait_%28Museo_del_Prado%29.jpg"
+  },
+  {
+   "slug": "parmigianino",
+   "name": "Parmigianino",
+   "born": 1503,
+   "died": 1540,
+   "activeStart": 1523,
+   "activeEnd": 1540,
+   "periods": [
+    "mannerism"
+   ],
+   "oneLiner": "Italian Mannerist painter and printmaker (1503–1540)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Parmigianino_Selfportrait.jpg/330px-Parmigianino_Selfportrait.jpg"
+  },
+  {
+   "slug": "bronzino",
+   "name": "Bronzino",
+   "born": 1503,
+   "died": 1572,
+   "activeStart": 1523,
+   "activeEnd": 1572,
+   "periods": [
+    "mannerism"
+   ],
+   "oneLiner": "Italian Mannerist painter (1503-1572)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Alessandro_Allori%2C_santissima_trinit%C3%A0%2C_1567-1571_circa%2C_ritratto_dei_maestri%2C_bronzino_%28cropped%29.jpg/330px-Alessandro_Allori%2C_santissima_trinit%C3%A0%2C_1567-1571_circa%2C_ritratto_dei_maestri%2C_bronzino_%28cropped%29.jpg"
+  },
+  {
+   "slug": "tintoretto",
+   "name": "Tintoretto",
+   "born": 1518,
+   "died": 1594,
+   "activeStart": 1538,
+   "activeEnd": 1594,
+   "periods": [
+    "mannerism"
+   ],
+   "oneLiner": "Renaissance painter (1518/1519–1594)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Tintoretto-selfport.jpg/330px-Tintoretto-selfport.jpg"
+  },
+  {
+   "slug": "el-greco",
+   "name": "El Greco",
+   "born": 1541,
+   "died": 1614,
+   "activeStart": 1561,
+   "activeEnd": 1614,
+   "periods": [
+    "mannerism"
+   ],
+   "oneLiner": "Greek artist, painter, sculptor and architect (1541–1614)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg/330px-El_Greco_-_Portrait_of_a_Man_-_WGA10554.jpg"
+  },
+  {
+   "slug": "caravaggio",
+   "name": "Caravaggio",
+   "born": 1571,
+   "died": 1610,
+   "activeStart": 1591,
+   "activeEnd": 1610,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Italian painter (1571–1610)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Bild-Ottavio_Leoni%2C_Caravaggio.jpg/330px-Bild-Ottavio_Leoni%2C_Caravaggio.jpg"
+  },
+  {
+   "slug": "peter-paul-rubens",
+   "name": "Peter Paul Rubens",
+   "born": 1577,
+   "died": 1640,
+   "activeStart": 1597,
+   "activeEnd": 1640,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Flemish painter (1577–1640)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg/330px-Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_%28after_restoration%29.jpg"
+  },
+  {
+   "slug": "artemisia-gentileschi",
+   "name": "Artemisia Gentileschi",
+   "born": 1593,
+   "died": 1653,
+   "activeStart": 1613,
+   "activeEnd": 1653,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Italian Baroque painter (1593-1651)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg/330px-Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg"
+  },
+  {
+   "slug": "diego-velazquez",
+   "name": "Diego Velázquez",
+   "born": 1599,
+   "died": 1660,
+   "activeStart": 1619,
+   "activeEnd": 1660,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Spanish painter (1599-1660)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg/330px-Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg"
+  },
+  {
+   "slug": "rembrandt",
+   "name": "Rembrandt",
+   "born": 1606,
+   "died": 1669,
+   "activeStart": 1626,
+   "activeEnd": 1669,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Dutch painter and printmaker (1606–1669)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/330px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
+  },
+  {
+   "slug": "johannes-vermeer",
+   "name": "Johannes Vermeer",
+   "born": 1632,
+   "died": 1675,
+   "activeStart": 1652,
+   "activeEnd": 1675,
+   "periods": [
+    "baroque"
+   ],
+   "oneLiner": "Dutch painter (1632–1675)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg/330px-Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg"
+  },
+  {
+   "slug": "antoine-watteau",
+   "name": "Antoine Watteau",
+   "born": 1684,
+   "died": 1721,
+   "activeStart": 1704,
+   "activeEnd": 1721,
+   "periods": [
+    "rococo"
+   ],
+   "oneLiner": "French painter (1684-1721)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/%28Treviso%29_The_painter_Antoine_Watteau_by_Rosalba_Carriera_-_Museo_civico_di_Santa_Caterina.jpg/330px-%28Treviso%29_The_painter_Antoine_Watteau_by_Rosalba_Carriera_-_Museo_civico_di_Santa_Caterina.jpg"
+  },
+  {
+   "slug": "giovanni-battista-tiepolo",
+   "name": "Giovanni Battista Tiepolo",
+   "born": 1696,
+   "died": 1770,
+   "activeStart": 1716,
+   "activeEnd": 1770,
+   "periods": [
+    "rococo"
+   ],
+   "oneLiner": "Italian painter (1696–1770)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tiepolo%2C_Giovanni_Battista_-_Fresken_Treppenhaus_des_W%C3%BCrzburger_Residenzschlosses%2C_Szenen_zur_Apotheose_des_F%C3%BCrstbischofs%2C_Detail_Giovanni_Battista_Tiepolo_-_1750-1753.jpg/330px-thumbnail.jpg"
+  },
+  {
+   "slug": "francois-boucher",
+   "name": "François Boucher",
+   "born": 1703,
+   "died": 1770,
+   "activeStart": 1723,
+   "activeEnd": 1770,
+   "periods": [
+    "rococo"
+   ],
+   "oneLiner": "French painter (1703–1770)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Boucher_par_Gustav_Lundberg_1741.jpg/330px-Boucher_par_Gustav_Lundberg_1741.jpg"
+  },
+  {
+   "slug": "jean-honore-fragonard",
+   "name": "Jean-Honoré Fragonard",
+   "born": 1732,
+   "died": 1806,
+   "activeStart": 1752,
+   "activeEnd": 1806,
+   "periods": [
+    "rococo"
+   ],
+   "oneLiner": "French painter (1732–1806)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Jean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg/330px-Jean-Honor%C3%A9_Fragonard_-_Self-portrait_with_smiling_face.jpg"
+  },
+  {
+   "slug": "angelica-kauffman",
+   "name": "Angelica Kauffman",
+   "born": 1741,
+   "died": 1807,
+   "activeStart": 1761,
+   "activeEnd": 1807,
+   "periods": [
+    "neoclassicism"
+   ],
+   "oneLiner": "Swiss artist (1741–1807)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/en/thumb/c/c1/Portrait_of_Angelica_Kauffman_%281764%29.jpg/330px-Portrait_of_Angelica_Kauffman_%281764%29.jpg"
+  },
+  {
+   "slug": "jacques-louis-david",
+   "name": "Jacques-Louis David",
+   "born": 1748,
+   "died": 1825,
+   "activeStart": 1768,
+   "activeEnd": 1825,
+   "periods": [
+    "neoclassicism"
+   ],
+   "oneLiner": "French painter (1748–1825)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/David_Self_Portrait.jpg/330px-David_Self_Portrait.jpg"
+  },
+  {
+   "slug": "jean-auguste-dominique-ingres",
+   "name": "Jean-Auguste-Dominique Ingres",
+   "born": 1780,
+   "died": 1867,
+   "activeStart": 1800,
+   "activeEnd": 1867,
+   "periods": [
+    "neoclassicism"
+   ],
+   "oneLiner": "French painter (1780–1867)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Portrait_de_Jean-Auguste-Dominique_Ingres_%281780-1867%29%2C_peintre._PH10351_%28Cropped%29.jpg/330px-Portrait_de_Jean-Auguste-Dominique_Ingres_%281780-1867%29%2C_peintre._PH10351_%28Cropped%29.jpg"
+  },
+  {
+   "slug": "francisco-goya",
+   "name": "Francisco Goya",
+   "born": 1746,
+   "died": 1828,
+   "activeStart": 1766,
+   "activeEnd": 1828,
+   "periods": [
+    "romanticism"
+   ],
+   "oneLiner": "Spanish painter and printmaker (1746–1828)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg/330px-Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg"
+  },
+  {
+   "slug": "caspar-david-friedrich",
+   "name": "Caspar David Friedrich",
+   "born": 1774,
+   "died": 1840,
+   "activeStart": 1794,
+   "activeEnd": 1840,
+   "periods": [
+    "romanticism"
+   ],
+   "oneLiner": "German Romantic landscape painter (1774–1840)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg/330px-Gerhard_von_K%C3%BCgelgen_portrait_of_Friedrich.jpg"
+  },
+  {
+   "slug": "jmw-turner",
+   "name": "J. M. W. Turner",
+   "born": 1775,
+   "died": 1851,
+   "activeStart": 1795,
+   "activeEnd": 1851,
+   "periods": [
+    "romanticism"
+   ],
+   "oneLiner": "English painter and draftsman (c.1775–1851)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Joseph_Mallord_William_Turner_auto-retrato.jpg/330px-Joseph_Mallord_William_Turner_auto-retrato.jpg"
+  },
+  {
+   "slug": "theodore-gericault",
+   "name": "Théodore Géricault",
+   "born": 1791,
+   "died": 1824,
+   "activeStart": 1811,
+   "activeEnd": 1824,
+   "periods": [
+    "romanticism"
+   ],
+   "oneLiner": "French painter (1791–1824)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Horace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg/330px-Horace_Vernet%2C_Jean-Louis-Andr%C3%A9-Th%C3%A9odore_Gericault%2C_probably_1822_or_1823%2C_1998.84%2C_MET.jpg"
+  },
+  {
+   "slug": "eugene-delacroix",
+   "name": "Eugène Delacroix",
+   "born": 1798,
+   "died": 1863,
+   "activeStart": 1818,
+   "activeEnd": 1863,
+   "periods": [
+    "romanticism"
+   ],
+   "oneLiner": "French painter (1798–1863)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/F%C3%A9lix_Nadar_1820-1910_portraits_Eug%C3%A8ne_Delacroix_restored.jpg/330px-F%C3%A9lix_Nadar_1820-1910_portraits_Eug%C3%A8ne_Delacroix_restored.jpg"
+  },
+  {
+   "slug": "jean-francois-millet",
+   "name": "Jean-François Millet",
+   "born": 1814,
+   "died": 1875,
+   "activeStart": 1834,
+   "activeEnd": 1875,
+   "periods": [
+    "realism"
+   ],
+   "oneLiner": "French painter (1814–1875)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Jean-Fran%C3%A7ois_Millet_by_Nadar%2C_Metropolitan_Museum_copy.jpg/330px-Jean-Fran%C3%A7ois_Millet_by_Nadar%2C_Metropolitan_Museum_copy.jpg"
+  },
+  {
+   "slug": "rosa-bonheur",
+   "name": "Rosa Bonheur",
+   "born": 1822,
+   "died": 1899,
+   "activeStart": 1842,
+   "activeEnd": 1899,
+   "periods": [
+    "realism"
+   ],
+   "oneLiner": "French artist (1822-1899)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Rosa_Bonheur_agee.jpg/330px-Rosa_Bonheur_agee.jpg"
+  },
+  {
+   "slug": "gustave-courbet",
+   "name": "Gustave Courbet",
+   "born": 1819,
+   "died": 1877,
+   "activeStart": 1839,
+   "activeEnd": 1877,
+   "periods": [
+    "realism"
+   ],
+   "oneLiner": "French painter (1819–1877)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Gustave_Courbet%2C_photograph_Atelier_Nadar%2C_c._1860s.jpg/330px-Gustave_Courbet%2C_photograph_Atelier_Nadar%2C_c._1860s.jpg"
+  },
+  {
+   "slug": "edouard-manet",
+   "name": "Édouard Manet",
+   "born": 1832,
+   "died": 1883,
+   "activeStart": 1852,
+   "activeEnd": 1883,
+   "periods": [
+    "impressionism",
+    "realism"
+   ],
+   "oneLiner": "French painter (1832–1883)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg/330px-%C3%89douard_Manet%2C_en_buste%2C_de_face_-_Nadar.jpg"
+  },
+  {
+   "slug": "camille-pissarro",
+   "name": "Camille Pissarro",
+   "born": 1830,
+   "died": 1903,
+   "activeStart": 1850,
+   "activeEnd": 1903,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "Danish-French painter (1830-1903)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Pissarro-portrait.jpg/330px-Pissarro-portrait.jpg"
+  },
+  {
+   "slug": "edgar-degas",
+   "name": "Edgar Degas",
+   "born": 1834,
+   "died": 1917,
+   "activeStart": 1854,
+   "activeEnd": 1917,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "French Impressionist artist (1834–1917)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Self-portrait_by_Edgar_Degas.jpg/330px-Self-portrait_by_Edgar_Degas.jpg"
+  },
+  {
+   "slug": "claude-monet",
+   "name": "Claude Monet",
+   "born": 1840,
+   "died": 1926,
+   "activeStart": 1860,
+   "activeEnd": 1926,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "French painter (1840–1926)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/330px-Claude_Monet_1899_Nadar_crop.jpg"
+  },
+  {
+   "slug": "pierre-auguste-renoir",
+   "name": "Pierre-Auguste Renoir",
+   "born": 1841,
+   "died": 1919,
+   "activeStart": 1861,
+   "activeEnd": 1919,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "French painter and sculptor (1841–1919)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Pierre_Auguste_Renoir%2C_uncropped_image.jpg/330px-Pierre_Auguste_Renoir%2C_uncropped_image.jpg"
+  },
+  {
+   "slug": "berthe-morisot",
+   "name": "Berthe Morisot",
+   "born": 1841,
+   "died": 1895,
+   "activeStart": 1861,
+   "activeEnd": 1895,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "French painter (1841-1895)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Morisot_berthe_photo.jpg/330px-Morisot_berthe_photo.jpg"
+  },
+  {
+   "slug": "mary-cassatt",
+   "name": "Mary Cassatt",
+   "born": 1844,
+   "died": 1926,
+   "activeStart": 1864,
+   "activeEnd": 1926,
+   "periods": [
+    "impressionism"
+   ],
+   "oneLiner": "American painter and printmaker (1844—1926)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Mary_Cassatt_photograph_1913.jpg/330px-Mary_Cassatt_photograph_1913.jpg"
+  },
+  {
+   "slug": "paul-cezanne",
+   "name": "Paul Cézanne",
+   "born": 1839,
+   "died": 1906,
+   "activeStart": 1859,
+   "activeEnd": 1906,
+   "periods": [
+    "post-impressionism"
+   ],
+   "oneLiner": "French painter (1839–1906)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Paul-Cezanne.jpg"
+  },
+  {
+   "slug": "paul-gauguin",
+   "name": "Paul Gauguin",
+   "born": 1848,
+   "died": 1903,
+   "activeStart": 1868,
+   "activeEnd": 1903,
+   "periods": [
+    "post-impressionism"
+   ],
+   "oneLiner": "French painter and printmaker (1848–1903)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Paul_Gauguin_1891.png/330px-Paul_Gauguin_1891.png"
+  },
+  {
+   "slug": "vincent-van-gogh",
+   "name": "Vincent van Gogh",
+   "born": 1853,
+   "died": 1890,
+   "activeStart": 1873,
+   "activeEnd": 1890,
+   "periods": [
+    "post-impressionism"
+   ],
+   "oneLiner": "Dutch painter (1853–1890)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg/330px-Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_%28454045%29.jpg"
+  },
+  {
+   "slug": "georges-seurat",
+   "name": "Georges Seurat",
+   "born": 1859,
+   "died": 1891,
+   "activeStart": 1879,
+   "activeEnd": 1891,
+   "periods": [
+    "post-impressionism"
+   ],
+   "oneLiner": "French painter (1859-1891)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Georges_Seurat_1888.jpg/330px-Georges_Seurat_1888.jpg"
+  },
+  {
+   "slug": "henri-de-toulouse-lautrec",
+   "name": "Henri de Toulouse-Lautrec",
+   "born": 1864,
+   "died": 1901,
+   "activeStart": 1884,
+   "activeEnd": 1901,
+   "periods": [
+    "post-impressionism"
+   ],
+   "oneLiner": "French painter and illustrator (1864–1901)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Photolautrec.jpg/330px-Photolautrec.jpg"
+  },
+  {
+   "slug": "odilon-redon",
+   "name": "Odilon Redon",
+   "born": 1840,
+   "died": 1916,
+   "activeStart": 1860,
+   "activeEnd": 1916,
+   "periods": [
+    "symbolism-art-nouveau"
+   ],
+   "oneLiner": "French painter (1840–1916)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Odilon_Redon_vers_1880.jpg/330px-Odilon_Redon_vers_1880.jpg"
+  },
+  {
+   "slug": "henri-rousseau",
+   "name": "Henri Rousseau",
+   "born": 1844,
+   "died": 1910,
+   "activeStart": 1864,
+   "activeEnd": 1910,
+   "periods": [
+    "symbolism-art-nouveau"
+   ],
+   "oneLiner": "French painter (1844–1910)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Rousseau_Joyeux_Farceurs_Dornac_crop.jpg/330px-Rousseau_Joyeux_Farceurs_Dornac_crop.jpg"
+  },
+  {
+   "slug": "gustav-klimt",
+   "name": "Gustav Klimt",
+   "born": 1862,
+   "died": 1918,
+   "activeStart": 1882,
+   "activeEnd": 1918,
+   "periods": [
+    "symbolism-art-nouveau"
+   ],
+   "oneLiner": "Austrian symbolist painter (1862–1918)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Klimt.jpg/330px-Klimt.jpg"
+  },
+  {
+   "slug": "alphonse-mucha",
+   "name": "Alphonse Mucha",
+   "born": 1860,
+   "died": 1939,
+   "activeStart": 1880,
+   "activeEnd": 1939,
+   "periods": [
+    "symbolism-art-nouveau"
+   ],
+   "oneLiner": "Czech painter, illustrator and graphic artist (1860–1939)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Photographic_selfportrait_of_Alfons_Mucha%2C_1928_%282%29.jpg/330px-Photographic_selfportrait_of_Alfons_Mucha%2C_1928_%282%29.jpg"
+  },
+  {
+   "slug": "edvard-munch",
+   "name": "Edvard Munch",
+   "born": 1863,
+   "died": 1944,
+   "activeStart": 1883,
+   "activeEnd": 1944,
+   "periods": [
+    "expressionism"
+   ],
+   "oneLiner": "Norwegian painter (1863–1944)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Portrait_of_Edvard_Munch_%28cropped%29.png/330px-Portrait_of_Edvard_Munch_%28cropped%29.png"
+  },
+  {
+   "slug": "ernst-ludwig-kirchner",
+   "name": "Ernst Ludwig Kirchner",
+   "born": 1880,
+   "died": 1938,
+   "activeStart": 1900,
+   "activeEnd": 1938,
+   "periods": [
+    "expressionism"
+   ],
+   "oneLiner": "German painter, sculptor, engraver and printmaker (1880–1938)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_%281913-15%29.jpg/330px-Ernst_Ludwig_Kirchner_-_Selbstportr%C3%A4t_in_der_Atelierwohnung_in_Berlin-Friedenau_%281913-15%29.jpg"
+  },
+  {
+   "slug": "franz-marc",
+   "name": "Franz Marc",
+   "born": 1880,
+   "died": 1916,
+   "activeStart": 1900,
+   "activeEnd": 1916,
+   "periods": [
+    "expressionism"
+   ],
+   "oneLiner": "German artist (1880–1916)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Marc_autograph.png"
+  },
+  {
+   "slug": "amedeo-modigliani",
+   "name": "Amedeo Modigliani",
+   "born": 1884,
+   "died": 1920,
+   "activeStart": 1904,
+   "activeEnd": 1920,
+   "periods": [
+    "expressionism"
+   ],
+   "oneLiner": "Italian painter and sculptor (1884–1920)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Amedeo_Modigliani_in_his_studio.jpg/330px-Amedeo_Modigliani_in_his_studio.jpg"
+  },
+  {
+   "slug": "egon-schiele",
+   "name": "Egon Schiele",
+   "born": 1890,
+   "died": 1918,
+   "activeStart": 1910,
+   "activeEnd": 1918,
+   "periods": [
+    "expressionism"
+   ],
+   "oneLiner": "Austrian painter (1890-1918)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg/330px-Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg"
+  },
+  {
+   "slug": "pablo-picasso",
+   "name": "Pablo Picasso",
+   "born": 1881,
+   "died": 1973,
+   "activeStart": 1901,
+   "activeEnd": 1973,
+   "periods": [
+    "cubism"
+   ],
+   "oneLiner": "Spanish painter and sculptor (1881–1973)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Pablo_picasso_1.jpg/330px-Pablo_picasso_1.jpg"
+  },
+  {
+   "slug": "georges-braque",
+   "name": "Georges Braque",
+   "born": 1882,
+   "died": 1963,
+   "activeStart": 1902,
+   "activeEnd": 1963,
+   "periods": [
+    "cubism"
+   ],
+   "oneLiner": "French painter and sculptor (1882-1963)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Georges_Braque%2C_1908%2C_photograph_published_in_Gelett_Burgess%2C_The_Wild_Men_of_Paris%2C_Architectural_Record%2C_May_1910.jpg/330px-Georges_Braque%2C_1908%2C_photograph_published_in_Gelett_Burgess%2C_The_Wild_Men_of_Paris%2C_Architectural_Record%2C_May_1910.jpg"
+  },
+  {
+   "slug": "juan-gris",
+   "name": "Juan Gris",
+   "born": 1887,
+   "died": 1927,
+   "activeStart": 1907,
+   "activeEnd": 1927,
+   "periods": [
+    "cubism"
+   ],
+   "oneLiner": "Spanish artist (1887–1927)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/en/thumb/4/4f/Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg/330px-Juan_Gris%2C_1922%2C_photograph_by_Man_Ray%2C_Paris._Gelatin_silver_print.jpg"
+  },
+  {
+   "slug": "fernand-leger",
+   "name": "Fernand Léger",
+   "born": 1881,
+   "died": 1955,
+   "activeStart": 1901,
+   "activeEnd": 1955,
+   "periods": [
+    "cubism"
+   ],
+   "oneLiner": "French painter (1881–1955)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/en/d/db/Fernand_L%C3%A9ger%2C_c._1916.jpg"
+  },
+  {
+   "slug": "wassily-kandinsky",
+   "name": "Wassily Kandinsky",
+   "born": 1866,
+   "died": 1944,
+   "activeStart": 1886,
+   "activeEnd": 1944,
+   "periods": [
+    "early-abstraction"
+   ],
+   "oneLiner": "avant-garde painter of Russian origin (1866-1944)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg/330px-Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg"
+  },
+  {
+   "slug": "kazimir-malevich",
+   "name": "Kazimir Malevich",
+   "born": 1878,
+   "died": 1935,
+   "activeStart": 1898,
+   "activeEnd": 1935,
+   "periods": [
+    "early-abstraction"
+   ],
+   "oneLiner": "Russian avant-garde artist of Polish ancestry. Founder of the Suprematist movement (1879–1935)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Casimir_Malevich_photo.jpg/330px-Casimir_Malevich_photo.jpg"
+  },
+  {
+   "slug": "piet-mondrian",
+   "name": "Piet Mondrian",
+   "born": 1872,
+   "died": 1944,
+   "activeStart": 1892,
+   "activeEnd": 1944,
+   "periods": [
+    "early-abstraction"
+   ],
+   "oneLiner": "Dutch painter (1872–1944)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Piet_Mondriaan.jpg/330px-Piet_Mondriaan.jpg"
+  },
+  {
+   "slug": "paul-klee",
+   "name": "Paul Klee",
+   "born": 1879,
+   "died": 1940,
+   "activeStart": 1899,
+   "activeEnd": 1940,
+   "periods": [
+    "early-abstraction"
+   ],
+   "oneLiner": "German-Swiss artist (1879–1940)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Paul_Klee_by_Hugo_Erfurth%2C_1922.jpg/330px-Paul_Klee_by_Hugo_Erfurth%2C_1922.jpg"
+  },
+  {
+   "slug": "max-ernst",
+   "name": "Max Ernst",
+   "born": 1891,
+   "died": 1976,
+   "activeStart": 1911,
+   "activeEnd": 1976,
+   "periods": [
+    "surrealism"
+   ],
+   "oneLiner": "German artist (1891–1976)",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Max_Ernst_1968.jpg/330px-Max_Ernst_1968.jpg"
+  },
+  {
+   "slug": "joan-miro",
+   "name": "Joan Miró",
+   "born": 1893,
+   "died": 1983,
+   "activeStart": 1913,
+   "activeEnd": 1983,
+   "periods": [
+    "surrealism"
+   ],
+   "oneLiner": "Spanish painter, sculptor, and ceramicist (1893–1983)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Portrait_of_Joan_Miro%2C_Barcelona_1935_June_13.jpg/330px-Portrait_of_Joan_Miro%2C_Barcelona_1935_June_13.jpg"
+  },
+  {
+   "slug": "rene-magritte",
+   "name": "René Magritte",
+   "born": 1898,
+   "died": 1967,
+   "activeStart": 1918,
+   "activeEnd": 1967,
+   "periods": [
+    "surrealism"
+   ],
+   "oneLiner": "Belgian surrealist (1898–1967)",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_%281898-1967%29_le_18_octobre_1961_devant_une_de_ses_toiles%2C_PH19994.jpg/330px-Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_%281898-1967%29_le_18_octobre_1961_devant_une_de_ses_toiles%2C_PH19994.jpg"
+  },
+  {
+   "slug": "salvador-dali",
+   "name": "Salvador Dalí",
+   "born": 1904,
+   "died": 1989,
+   "activeStart": 1924,
+   "activeEnd": 1989,
+   "periods": [
+    "surrealism"
+   ],
+   "oneLiner": "Spanish artist (1904–1989)",
+   "hasGallery": true,
+   "paintingCount": 10,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Salvador_Dal%C3%AD_1939.jpg/330px-Salvador_Dal%C3%AD_1939.jpg"
+  },
+  {
+   "slug": "frida-kahlo",
+   "name": "Frida Kahlo",
+   "born": 1907,
+   "died": 1954,
+   "activeStart": 1927,
+   "activeEnd": 1954,
+   "periods": [
+    "surrealism"
+   ],
+   "oneLiner": "Mexican painter (1907–1954)",
+   "hasGallery": true,
+   "paintingCount": 8,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg/330px-Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg"
+  },
+  {
+   "slug": "jackson-pollock",
+   "name": "Jackson Pollock",
+   "born": 1912,
+   "died": 1956,
+   "activeStart": 1932,
+   "activeEnd": 1956,
+   "periods": [
+    "abstract-expressionism"
+   ],
+   "oneLiner": "American painter (1912–1956)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Jackson_Pollock%27s_passport_%28cropped%29.jpg/330px-Jackson_Pollock%27s_passport_%28cropped%29.jpg"
+  },
+  {
+   "slug": "mark-rothko",
+   "name": "Mark Rothko",
+   "born": 1903,
+   "died": 1970,
+   "activeStart": 1923,
+   "activeEnd": 1970,
+   "periods": [
+    "abstract-expressionism"
+   ],
+   "oneLiner": "American painter of Latvian-Jewish descent (1903–1970)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Consuelo_Kanaga%2C_Mark_Rothko%2C_Yorktown_Heights%2C_ca._1949.jpg/330px-Consuelo_Kanaga%2C_Mark_Rothko%2C_Yorktown_Heights%2C_ca._1949.jpg"
+  },
+  {
+   "slug": "willem-de-kooning",
+   "name": "Willem de Kooning",
+   "born": 1904,
+   "died": 1997,
+   "activeStart": 1924,
+   "activeEnd": 1997,
+   "periods": [
+    "abstract-expressionism"
+   ],
+   "oneLiner": "Dutch-American abstract expressionist artist (1904–1997)",
+   "hasGallery": true,
+   "paintingCount": 7,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Willem_de_Kooning_in_his_studio.jpg/330px-Willem_de_Kooning_in_his_studio.jpg"
+  },
+  {
+   "slug": "lee-krasner",
+   "name": "Lee Krasner",
+   "born": 1908,
+   "died": 1984,
+   "activeStart": 1928,
+   "activeEnd": 1984,
+   "periods": [
+    "abstract-expressionism"
+   ],
+   "oneLiner": "American abstract expressionist painter (1908–1984)",
+   "hasGallery": true,
+   "paintingCount": 4,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Lee_Krasner%2C_artist%2C_cropped.jpg/330px-Lee_Krasner%2C_artist%2C_cropped.jpg"
+  },
+  {
+   "slug": "andy-warhol",
+   "name": "Andy Warhol",
+   "born": 1928,
+   "died": 1987,
+   "activeStart": 1948,
+   "activeEnd": 1987,
+   "periods": [
+    "pop-art"
+   ],
+   "oneLiner": "American artist, film director, and producer (1928–1987)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg/330px-Andy_Warhol_at_the_Jewish_Museum_%28by_Bernard_Gotfryd%29_%E2%80%93_LOC.jpg"
+  },
+  {
+   "slug": "roy-lichtenstein",
+   "name": "Roy Lichtenstein",
+   "born": 1923,
+   "died": 1997,
+   "activeStart": 1943,
+   "activeEnd": 1997,
+   "periods": [
+    "pop-art"
+   ],
+   "oneLiner": "American pop artist (1923–1997)",
+   "hasGallery": true,
+   "paintingCount": 4,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Roy_Lichtenstein%2C_painter_1969_%28cropped%29.jpg/330px-Roy_Lichtenstein%2C_painter_1969_%28cropped%29.jpg"
+  },
+  {
+   "slug": "david-hockney",
+   "name": "David Hockney",
+   "born": 1937,
+   "died": 2026,
+   "activeStart": 1957,
+   "activeEnd": 2026,
+   "periods": [
+    "pop-art",
+    "contemporary"
+   ],
+   "oneLiner": "English painter and printmaker (1937–2026)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/David_Hockney_in_Washington_Square_Park_%281977%29.jpg/330px-David_Hockney_in_Washington_Square_Park_%281977%29.jpg"
+  },
+  {
+   "slug": "jean-michel-basquiat",
+   "name": "Jean-Michel Basquiat",
+   "born": 1960,
+   "died": 1988,
+   "activeStart": 1980,
+   "activeEnd": 1988,
+   "periods": [
+    "contemporary"
+   ],
+   "oneLiner": "American artist (1960–1988)",
+   "hasGallery": true,
+   "paintingCount": 5,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Jean-Michel_Basquiat_passport_%28cropped%29.jpg"
+  },
+  {
+   "slug": "gerhard-richter",
+   "name": "Gerhard Richter",
+   "born": 1932,
+   "died": null,
+   "activeStart": 1952,
+   "activeEnd": 2026,
+   "periods": [
+    "contemporary"
+   ],
+   "oneLiner": "German visual artist (b. 1932)",
+   "hasGallery": true,
+   "paintingCount": 6,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Gerhard_Richter%2C_Prague_%282017%29.jpg/330px-Gerhard_Richter%2C_Prague_%282017%29.jpg"
+  },
+  {
+   "slug": "yayoi-kusama",
+   "name": "Yayoi Kusama",
+   "born": 1929,
+   "died": null,
+   "activeStart": 1949,
+   "activeEnd": 2026,
+   "periods": [
+    "contemporary"
+   ],
+   "oneLiner": "Japanese artist (born 1929)",
+   "hasGallery": true,
+   "paintingCount": 9,
+   "portrait": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Yayoi_Kusama_wax_model_at_Louis_Vitton.jpg/330px-Yayoi_Kusama_wax_model_at_Louis_Vitton.jpg"
+  }
+ ]
+}

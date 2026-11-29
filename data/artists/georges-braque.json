@@ -1,0 +1,145 @@
+{
+ "slug": "georges-braque",
+ "name": "Georges Braque",
+ "qid": "Q153793",
+ "born": 1882,
+ "died": 1963,
+ "periods": [
+  "cubism"
+ ],
+ "oneLiner": "French painter and sculptor (1882-1963)",
+ "portrait": {
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Georges_Braque%2C_1908%2C_photograph_published_in_Gelett_Burgess%2C_The_Wild_Men_of_Paris%2C_Architectural_Record%2C_May_1910.jpg/330px-Georges_Braque%2C_1908%2C_photograph_published_in_Gelett_Burgess%2C_The_Wild_Men_of_Paris%2C_Architectural_Record%2C_May_1910.jpg"
+ },
+ "bio": {
+  "extract": "Georges Braque was a major 20th-century French painter, collagist, draughtsman, printmaker and sculptor. His most notable contributions were in his alliance with Fauvism from 1905, and the role he played in the development of Cubism. Braque's work between 1908 and 1912 is closely associated with that of his colleague Pablo Picasso. Their respective Cubist works were indistinguishable for many years, yet the quiet nature of Braque was partially eclipsed by the fame and notoriety of Picasso.",
+  "source": "https://en.wikipedia.org/wiki/Georges_Braque"
+ },
+ "wikipedia": "https://en.wikipedia.org/wiki/Georges_Braque",
+ "hasGallery": true,
+ "paintings": [
+  {
+   "qid": "Q19882452",
+   "title": "Landscape near Antwerp",
+   "year": 1906,
+   "image": {
+    "file": "File:Aerrapc Guggenheim art photo (157).png",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Aerrapc_Guggenheim_art_photo_%28157%29.png/960px-Aerrapc_Guggenheim_art_photo_%28157%29.png",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Aerrapc_Guggenheim_art_photo_%28157%29.png",
+    "pxW": 1556,
+    "pxH": 1225
+   },
+   "cm": null,
+   "collection": "Solomon R. Guggenheim Museum",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Aerra Carnicom"
+   }
+  },
+  {
+   "qid": "Q20426820",
+   "title": "Trees at l'Estaque",
+   "year": 1908,
+   "image": {
+    "file": "File:GeorgesBraqueTreesAtEstaque.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/GeorgesBraqueTreesAtEstaque.jpg/960px-GeorgesBraqueTreesAtEstaque.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/c/c1/GeorgesBraqueTreesAtEstaque.jpg",
+    "pxW": 1600,
+    "pxH": 1938
+   },
+   "cm": {
+    "w": 60,
+    "h": 73
+   },
+   "collection": "Statens Museum for Kunst",
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "Public domain",
+    "credit": "Agnes Weinrich"
+   }
+  },
+  {
+   "qid": null,
+   "title": "The Cubist room at the Armory Show",
+   "year": 1913,
+   "image": {
+    "file": "File:Armory Show, International Exhibition of Modern Art, Chicago, 1913. The Cubist room.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Armory_Show%2C_International_Exhibition_of_Modern_Art%2C_Chicago%2C_1913._The_Cubist_room.jpg/960px-Armory_Show%2C_International_Exhibition_of_Modern_Art%2C_Chicago%2C_1913._The_Cubist_room.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Armory_Show%2C_International_Exhibition_of_Modern_Art%2C_Chicago%2C_1913._The_Cubist_room.jpg/1920px-Armory_Show%2C_International_Exhibition_of_Modern_Art%2C_Chicago%2C_1913._The_Cubist_room.jpg",
+    "pxW": 5652,
+    "pxH": 3923
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "Public domain",
+    "credit": "Anonymous photographer. Shot 100 years ago."
+   }
+  },
+  {
+   "qid": null,
+   "title": "The Georges Braque window, Church of Saint-Valery, Varengeville-sur-Mer",
+   "year": null,
+   "image": {
+    "file": "File:Varengeville-sur-Mer - l'Église Saint-Valéry - Side Nave - View East from Church Entrance towards the Georges Braque Window.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Varengeville-sur-Mer_-_l%27%C3%89glise_Saint-Val%C3%A9ry_-_Side_Nave_-_View_East_from_Church_Entrance_towards_the_Georges_Braque_Window.jpg/960px-Varengeville-sur-Mer_-_l%27%C3%89glise_Saint-Val%C3%A9ry_-_Side_Nave_-_View_East_from_Church_Entrance_towards_the_Georges_Braque_Window.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Varengeville-sur-Mer_-_l%27%C3%89glise_Saint-Val%C3%A9ry_-_Side_Nave_-_View_East_from_Church_Entrance_towards_the_Georges_Braque_Window.jpg/1920px-Varengeville-sur-Mer_-_l%27%C3%89glise_Saint-Val%C3%A9ry_-_Side_Nave_-_View_East_from_Church_Entrance_towards_the_Georges_Braque_Window.jpg",
+    "pxW": 6048,
+    "pxH": 4032
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 4.0",
+    "credit": "Txllxt TxllxT"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Stained glass by Braque, Varengeville-sur-Mer",
+   "year": null,
+   "image": {
+    "file": "File:Vitrail de l'Eglise de Varengeville.jpg",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Vitrail_de_l%27Eglise_de_Varengeville.jpg/960px-Vitrail_de_l%27Eglise_de_Varengeville.jpg",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Vitrail_de_l%27Eglise_de_Varengeville.jpg/1920px-Vitrail_de_l%27Eglise_de_Varengeville.jpg",
+    "pxW": 2304,
+    "pxH": 3072
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Elisecoline"
+   }
+  },
+  {
+   "qid": null,
+   "title": "Braque's tomb with his dove mosaic, Varengeville-sur-Mer",
+   "year": null,
+   "image": {
+    "file": "File:Varengeville-sur-Mer Cimetiere-Georges Braque 1.JPG",
+    "thumb640": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Varengeville-sur-Mer_Cimetiere-Georges_Braque_1.JPG/960px-Varengeville-sur-Mer_Cimetiere-Georges_Braque_1.JPG",
+    "thumb1600": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Varengeville-sur-Mer_Cimetiere-Georges_Braque_1.JPG/1920px-Varengeville-sur-Mer_Cimetiere-Georges_Braque_1.JPG",
+    "pxW": 3648,
+    "pxH": 2736
+   },
+   "cm": null,
+   "collection": null,
+   "story": null,
+   "facts": [],
+   "license": {
+    "name": "CC BY-SA 3.0",
+    "credit": "Provencale"
+   }
+  }
+ ]
+}
